@@ -1,0 +1,43 @@
+{
+  "checkpoint_date": "2026-11-30",
+  "status": "mapping_proposal_only",
+  "branch": "leo/giannis",
+  "last_committed_checkpoint": "d457fa0",
+  "new_git_commit_created": false,
+  "expanded_acquisition_run": false,
+  "new_model_run": false,
+  "baseline": {
+    "trial_rows": 112938,
+    "saved_columns": 89,
+    "distinct_raw_sponsor_names": 12687,
+    "industry_trial_rows": 45957,
+    "finance_mapped_trial_rows": 4127,
+    "cash_observed_trial_rows": 2636,
+    "annual_rd_observed_trial_rows": 1047,
+    "latest_recorded_test_status": "ORG1: 760 passed, 2 known B35 failures",
+    "sha256": {
+      "data/processed/b38_features_2026-11-27_v1/manifest.json": "25e35d6e20420350867ecb70b670e04b0326e1f46db9f86da9503e381a6fafad",
+      "data/processed/b38_features_2026-11-27_v1/feature_rows.parquet": "bca8ba106722b7560a0bd63bb77ece57c0a432879cbda0daba61ce22ca04f86c",
+      "data/processed/b38_full_2026-11-27_v1/manifest.json": "a9cd4bcc0aa3c19a1ffed77ec64219318893a761f035d4a4ed0221005173b708",
+      "data/processed/b36_finance_four_issuers_2026-11-27_v1/manifest.json": "7cf45e9ec86e18dd94cd5cfc3d73e20a1d4f3c6bc314e39d4e902b8d646b2fb7",
+      "harness/B38_INDEPENDENT_EVALUATION.md": "17790b87ed3da540d0a2177a01b19e8307dbeda3c8aaad7bc2d77b18e2dfd64e",
+      "src/phase_by_phase/sec_finance_b36.py": "fa4740438b5ffbc94f247851fae2c51ad0c29b12770f71a3857502ccdb99a98c"
+    }
+  },
+  "sources": {
+    "nih_awards": "https://report.nih.gov/award/index.cfm?ot=&fy=2006&state=&ic=&fm=&orgid=&distr=&rfa=&om=n&pid=",
+    "nih_dictionary": "https://report.nih.gov/exporter-data-dictionary",
+    "sec_api_documentation": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+    "sec_plugin_available": false,
+    "historical_nih_release_dates_verified": false
+  },
+  "invariants": {
+    "preserve_existing_rows_labels_splits": true,
+    "retain_unmatched_as_unknown": true,
+    "strict_public_availability_before_checkpoint": true,
+    "no_automatic_parent_or_acquisition_merge": true,
+    "no_paid_service_authorized": true,
+    "final_holdout_sealed": true,
+    "b35_repair_budget_unchanged": true
+  }
+}

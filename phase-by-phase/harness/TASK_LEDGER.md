@@ -1,5 +1,1012 @@
 # Task ledger
 
+## Requested Git checkpoint and B46 execution recovery (2026-11-30)
+
+Latest user explicitly requests push then finish SEC/new comparisons on current
+branch only. Commit/sync instructions read; origin confirmed
+https://github.com/jbajaj6/DrugTrialPredictor.git, branch leo/giannis, initial
+fetch exit0 and ahead/behind0/0. No main write/forcepush/raw data/token upload.
+Phase data remain ignored. Three local resource-page layout-review captures
+are specifically ignored rather than included as deliverables; no deletion.
+Secret-pattern scan of non-data project files returned no matches (exit1).
+Current scientific pages/plots, code/tests, failure history and pending work
+will be checkpointed honestly rather than called fully completed.
+
+Whole-suite actual command `PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=phase-by-phase/src
+.venv/bin/python -m pytest phase-by-phase/tests -q` exited1:978passed,2known
+B35UnboundLocalError failures,5warnings,73.82seconds. No new task test failure.
+
+B46combined attempt1 actual log has3completed2016RF cells, then periodic live
+usage reader raised `supervisor.GateError: App Server rate-limit request failed`
+while fourth fit worker was running. This is not the ordinary preceding30s
+poll timeout or3600s taskcap. Unchanged code terminates worker, and parent
+recordedexit1; after intentional conversation interruption, no owned training
+process remained. Original partialv1 and alllogs preserved. Supervisor db
+attempt_id2/taskB46_RETROSPECTIVE_COMBINED_MODELS recordedfailed. SECcomplete
+attempt_id1 not rerun. Fresh unchanged usage read/check exited0 with18%USED,
+saved as `recovered_usage_read_retry1.json` beside supervisor logs. Quota guard
+is not disabled. Independent freshv2 retryapproval requested with exact old
+failure/recovered-monitor evidence; no source/code/scientific change. Existing
+unchanged runner cannot resume3cells, so fresh rerun may repeat these3only;
+they are not new scientific replications. This is execution recovery retry1/3,
+not a new B40 repair budget. Fullmodelnumerical review remains required.
+
+B45 independent final prefitdecision SHA
+`bdfa9782f2d04c3b2794806e21e46d380a6794885595154b0a3be788e3ddd594`
+binds repaired modelcode/tests/freshv3data.36weightedfixture tests pass and
+exhaustive actualsource/pair/label/fold replay passes. No cross-phase fit yet;
+user prioritizesP1→P3, all6completioncells remain authorized. Independent
+decision is not a model-performance result. See[B45review](B45_INDEPENDENT_EVALUATION.md).
+
+### Active execution checkpoint (B44/B45/B46, 2026-11-30)
+
+B45 independent model-prefit gate **FAIL** before any real-data fit:
+approval verifier accepted a hash-bound PASS without requiring a named
+independent reviewer, and18focused tests had not actually fitted both weighted
+estimators. Authorize repair1/3 limited to explicit independent:true/named
+non-author reviewer provenance and negative self/unnamed/tamper tests; actually
+fit both fixed RF1000/HGB200 on weighted synthetic missing/Boolean/category
+fixtures, including validation-only categories. No scientific label/link/fold/
+support/feature/model changes. Preserve old data outputs; independently bind
+final repaired code/tests/data before real fits. Actual full data replay PASS
+(20input/158output hashes,139007pairs,37138supportpaths,70813targetlabels,
+68623diagonals, all48folds/weights/purges) is separate and does not waive this
+model gate. One reviewer-checker date/Timestamp encoding correction was not a
+product repair. User's requested P1→P3 remains first after the fixed gate.
+
+B44 presentation accepted independently:26tests exit0/18.47s;20score rows/
+120numeric cells,2pinnedsourcefiles and6outputs authenticated. Both actual
+PNG/SVG plots visually checked; page390px fits viewport and images load.
+[Phase graphs](../visualizations/phase-auc-2026-11-30-v1.html) are accepted
+presentation of old own-phase completion and separately labeled historical
+registration scores, not new cross-phase completion scores.
+
+B45 full data pilot/build exited0 in23.54s, manifest
+`1151ba72d162c64b9aec94f59866edfbdcbd324f57fe941aa44f2ea72762f46b` at
+`data/processed/b45_data_full_2026-11-30_v1`. It preserves68623purephase
+indices/14373noarm indices, extends exact candidate-name linkage to179234
+pre2024name-trial rows (40004registered2020–23), with zero oldB26 replay
+differences. Selected70813targetNCTs include1438registered2020–23. Only
+1091542strictly-pre2024status versions are projected for these targets.
+All24primary foldcells meet frozen support,23/24component; component2016
+P1→P3has92trainingindices and is explicitly notestimable. P1→P3 validation
+known-index counts302/272/190/160 include shared target programs and are not
+independent drug counts; only17linkedcomponents in2016validation. Linkage,
+selection bias, class conflicts among ties and clustered uncertainty remain
+mandatory caveats. Source/label/model-code independent gate is pending;
+NO cross-phase model score exists at this checkpoint. User prioritizes P1→P3
+first after the gate, then remaining5cells. Keep all existing outputs.
+
+B46 new retrospective-only execution approvals passed unchanged APIs and
+65focusedchecks, independent of production authors. SECdecisionSHA
+`97c6beaf5d00a4643a62243fa53b806f295f58c78bf0b06b14191a195a356424`,
+combineddecisionSHA
+`dba2dfbb58a177273a5ff6ca25f229b3614dc4b01e0619107848aa84798f3694`.
+Both retain strict_original_asof_approved=false, retrospective_only=true,
+incomplete source/identity flags and all13/9/15290limitations. Original strict
+decision bytes remain unchanged. [Approval review](B46_CURRENT_IDENTITY_EVALUATION.md).
+
+Existing supervisor state APIs record B46_RETROSPECTIVE_SEC_MODELS attempt1,
+strategy `frozen_B40_under_B46_retrospective_scope`, in new
+`data/processed/b46_supervisor_2026-11-30_v1/state.sqlite`.
+Engine metadata is `deterministic-python-no-LLM-launch`, not a nested model.
+An initial coordinator API diagnostic called nonexistent `open_db` and exited1
+before creating a task/attempt; corrected existing `connect` API exited0.
+This is recorded, not a source/model repair or attempt-budget reset.
+Live quota gate16%USED (~84%remaining),8GiB disk floor for new B45fits.
+
+Actually launched unchanged SEC command below (ongoing at checkpoint):
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=phase-by-phase/src OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 \
+  .venv/bin/python -u -m phase_by_phase.sec_expansion_b40 models \
+  --features phase-by-phase/data/processed/b40_features_staged_2026-11-30_v1 \
+  --sources phase-by-phase/data/processed/b40_sources_staged_2026-11-30_v2 \
+  --approval phase-by-phase/data/processed/b46_current_identity_approval_2026-11-30_v1/sec_approval.json \
+  --out phase-by-phase/data/processed/b40_b46_current_identity_models_2026-11-30_v1
+```
+
+Parent deterministic subprocess logs exact arguments/stdout/stderr in
+`b46_supervisor_2026-11-30_v1/sec_attempt1.log`; parenttimeout3650s and existing
+worker monitor/3600s cap remain active. No result is accepted from mere log
+progress. Numerical postfit evaluator is prepared and awaits exit0 artifacts.
+
+## B46: user-authorized current-identity SEC sensitivity (prospective amendment)
+
+2026-11-30 user explicitly directs “ignore and run it” after discussion of the
+current-directory `sec_mapped` flag. This authorizes a distinct, clearly labeled
+**retrospective/current-company-identity sensitivity**, not a finding that the
+strict historical gate was wrong or a repair to frozen B40. Preserve the
+original FAIL_TEMPORAL_IDENTITY_NO_FITS decision unchanged. New execution may
+retain current-directory mapping flags and their known13pre-incorporation
+counterexamples. It must not claim strict original-asof or leakage-free
+performance, clinical efficacy, financial causality, complete SEC coverage or
+prospective deployment validity. This amendment is recorded after exposure to
+existing B38/B43 scores but before any expanded SEC/combined model score.
+
+Sources/features remain unchanged and hash-bound: B40 stagedv2 source
+cabcf2b9cd5a38ec44b7403f4034739725e449d32defb6e37a946d377d7d53c6,
+features62d0981e4a94336bcf8478c02a3400a5dfdf7077167dd4025d8a718a7191e11c.
+Nine schema rejections remain unknown;15,290unattempted identity candidates
+remain a coverage limitation. No ID coercion, identity override, source
+download, rejoin, new predictor or fourth B40 engineering repair. Financial
+values still require pre-checkpoint filing/period/unit guards. Trial results,
+future target designs and final holdout remain forbidden predictors.
+
+Independent reviewer must explicitly authorize execution only under this
+retrospective/partial-coverage amendment, bind exact code/manifests, retain
+strict_original_asof_approved=false and source_complete=false, then issue a
+fresh immutable sensitivity decision. Never edit/relabel the old no-fit JSON.
+Use unchanged B40 evaluator with fixed RF1000/HGB200, rolling2016–19,
+20,128identical known validation NCTs, train-only preprocessing, baseline
+versus coverage versus financial values. If separately independently approved,
+unchanged B43 runner may add policy institutional features under the same
+explicit retrospective limitation. Every new freeze includes this amendment
+and the bounded approval. Unchanged existing output-scope guards require fresh
+`data/processed/b40_b46_current_identity_models_2026-11-30_v1` and
+`data/processed/b43_b46_current_identity_combined_models_2026-11-30_v1`
+directories; B46 identity is explicit in each immutable approval/freeze.
+Approval evidence uses a fresh `b46_current_identity_approval_*` directory.
+No tuning, best-score selection or holdout opening. Existing supervisor/quota/
+runtime/$0 safeguards apply. Reviewer cannot self-approve code they authored.
+
+## B45: six completion forecast cells (target clarified, prospective data pilot)
+
+User clarification: at Phase1 start predict own Phase1 completion and later
+Phase2/Phase3 completion; at Phase2 start predict own Phase2/laterPhase3;
+at Phase3 start predict own Phase3. Six upper-triangle completion questions,
+not next-phase registration, efficacy, FDA approval, or prediction of an
+already-known label. Earlier phases can overlap, but backwards cells are not
+part of this clarified primary matrix. No claim that a later phase's start
+proves an earlier trial completed.
+
+Before new models, implement/audit a bounded historical pair dataset. Preserve
+each existing eligible pure-phase first-public checkpoint as the input. Own-
+phase targets are the same NCT. For higher-phase cells, target the **first later
+registered linked trial(s) in that phase**, retaining all date ties, not
+selecting whichever eventually succeeds. Only recorded exact-name candidate
+links are available initially; do not claim verified molecule/program identity.
+Deduplicate index-NCT/target-NCT pairs when multiple recorded names connect
+them; retain all support paths and ambiguity flags in sidecars. No future
+target design, name/count/fanout, status, registration date or result can be
+an input. The model features are the index's authenticated first-public design
+and strictly dated sponsor history, without new SEC/resource sensitivities.
+
+The question is explicitly conditional on an observed later linked trial with
+a known outcome. No linked trial / ongoing / unreported / censored cases stay
+unknown and remain in the coverage funnel, never automatic failures. Completion
+means registry COMPLETED; TERMINATED/WITHDRAWN are the existing negative class.
+Later labels are separated from inputs and available strictly before each
+training cutoff; validation evaluation cutoff remains2024-01-01. Later
+versions/labels at or after2024-01-01 are never projected. Reversals remain
+unknown under the existing B33 label policy. Prefer source/clean projections
+that can include pre2024target registrations, not assume the pre2020 B26 graph
+has complete later coverage. Hash before projection; label builder must filter
+dates/NCT scope before selecting status. No new efficacy/NLP work.
+
+Rolling validation2016–19; each cell will report exact known/unknown support,
+drug-name and shared-NCT purging plus connected-name-component sensitivity
+where estimable. Shared index/targetNCTs cannot appear across train/validation
+within a cell, including transitive name links. Repeated tied targets require
+explicit per-index normalization and grouped uncertainty, not a pretend
+independent-sample count. Establish feasible dates/support without changing
+labels after seeing scores. Freeze cohort/weights/features/folds/RF1000/HGB200/
+support thresholds before fitting; at least100training,50validation and10each
+class or report not estimable. Existing independently accepted diagonal scores
+remain valid separate comparators; do not imply the new purged trial-pair
+cohort has identical denominators. Independent data/model gates required.
+
+Builder first owns new `src/phase_by_phase/cross_phase_completion_b45.py`,
+`tests/test_cross_phase_completion_b45.py`, `harness/B45_CROSS_PHASE_COMPLETION.md`,
+and fresh `data/processed/b45_*` artifacts. First delivery is executable
+synthetic tests plus real-data source/pair/label audit, not a model score.
+Coordinator owns ledger/shared docs; independent reviewer must inspect before
+full fits. Initial attempt+3repairs per bounded task, no reset of old budgets.
+
+## B44: phase-specific score graphs (2026-11-30, prospective presentation task)
+
+User requests graphs and scores for Phase1/2/3 completion and cross-phase
+progression, plus clarification of sponsor resource comparisons. This task
+only renders authenticated accepted development outputs: B43 institution
+policy-only subgroups and B34 broad registry-name progression metrics.
+No acquisition, training, model selection, new endpoint or holdout access.
+Completion and progression must be separate panels, with different cohort/
+date/target definitions explicit. Show baseline versus added institutional
+values for completion, design versus design+history for progression, fixed
+RF/HGB, support counts, fullprecision sidecar and input/output hashes. Never
+present AUC as accuracy or significance, nor named-drug registration as
+verified clinical identity. P1→P3 is currently unestimated: show no zero bar.
+
+Builder owns only new `src/phase_by_phase/phase_auc_report_b44.py`,
+`tests/test_phase_auc_report_b44.py`, `harness/B44_PHASE_AUC_REPORT.md`, fresh
+`data/processed/b44_phase_auc_report_*` and `visualizations/phase-auc-2026-11-30*`
+outputs. Coordinator owns shared docs. Independent evaluator inspects code,
+runs focused checks, authenticates chart numbers against both source manifests
+and checks all labels/denominators. Initial attempt plus at most3repairs.
+Frozen text/resource outputs and exhausted source repair budgets unchanged.
+
+New user request to actually train P1→P3 is a separate scientific task, not a
+missing chart value. Clarification requested before training: later Phase3
+registration vs Phase3 completion vs supported efficacy. Graph work continues
+while that material target decision is pending. No endpoint is silently chosen
+and no whole-project pause is implied by an explanatory user question.
+
+## Resource acquisition continuation and B43 institutional model comparison
+
+### Final actual acquisition and safety checkpoint
+
+Final independent source/feature replay exited0, verifying3763used raw source
+bodies and reproducing mapping/neededyears/allnormalizedfacts/selectedfacts/
+all112938feature rows and unchanged baseline columns. Bound decision
+`data/processed/b43_sec_final_audit_2026-11-30_v1/decision.json` SHA
+`b93973e8153e2ce717fbd370629b4ba0dc72c1f3ff9a123e12c9e1e7d1f6a9cb`
+is **FAIL_TEMPORAL_IDENTITY_NO_FITS**. Source engineering partial checks pass,
+but expanded SEC/combined fits are BLOCKED by the proven future-entity flag,
+not a poor model score. No expanded SEC/combined fit was launched. Scope
+cannot be called complete:15290candidate metadata remain unattempted and9
+CompanyFacts sources remain strict-schema unknowns. Independent full findings
+are in [resource evaluation](B43_RESOURCE_INDEPENDENT_EVALUATION.md).
+
+Executed actual report command (exit0,6institutional/baseline metric rows):
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=phase-by-phase/src .venv/bin/python \
+  -m phase_by_phase.resource_report_b43 \
+  --sec-sources phase-by-phase/data/processed/b40_sources_staged_2026-11-30_v2 \
+  --sec-features phase-by-phase/data/processed/b40_features_staged_2026-11-30_v1 \
+  --institution phase-by-phase/data/processed/b43institutionprocessed_features_2026-11-30_v1 \
+  --institution-facts phase-by-phase/data/processed/b43institutionprocessed_assembly_2026-11-30_v1 \
+  --institution-models phase-by-phase/data/processed/b43_institution_models_2026-11-30_v1 \
+  --audit-evidence phase-by-phase/data/processed/b43_sec_final_audit_2026-11-30_v1/decision.json \
+  --out phase-by-phase/visualizations/resource-expansion-2026-11-30.html
+```
+
+HTML SHA `74d300a78b610d824afc9d25fecc4bd75204eccc17597acc29a7816fc52fe563`;
+JSON SHA `60a5e0124addbd1124142f276fab9dcd36cc6b12cee49679983dba382ea7f5bb`.
+Independent read-only actual report check exited0:5manifest bindings+audit
+hash, DuckDB coverage counts,6metric rows and parsed HTML match. Strict0,
+policy-only, incomplete source and SEC no-fit warnings are present. “Institution
+/ combined” is a generic report label, not an assertion combined models ran.
+NSF has zero training observations; no learned spending contribution is
+established. Final user handoff must make this qualification prominent.
+
+Coordinator opened a new dedicated resource page without navigating the
+frozen text gallery. Browser1440px/390px DOM widths match viewport with no
+page-level horizontal overflow. Actual screenshot captures were inspected;
+the initial desktop capture had stale narrow-viewport paint, so a fresh-v2
+capture was retained after animation-frame layout synchronization. This did
+not modify report code or consume a new repair. Frozen B42 viewer/examples
+hashes still match the accepted output manifest. New page code remains at
+repair3/3;29fixtures PASS plus actual-report accuracy is not a green fullsuite.
+
+To continue SEC/combined fitting, request a separately authorized safety repair
+of timestamped legal identity/as-of mapping coverage and validated source
+schema handling. No fourth B40 repair, silent predictor removal or alias-date
+backfill is authorized by this checkpoint. No commit/push occurred this turn.
+
+Staged SEC v2 exited0 in278.3127s; final source manifest
+`cabcf2b9cd5a38ec44b7403f4034739725e449d32defb6e37a946d377d7d53c6`.
+All569 needed Company Facts URLs accounted:221compatible,339404,
+9strict schema rejected,36557normalized facts/21896eligible. Source and
+acquisition completeness FALSE; full candidate identity review incomplete.
+Source continuation made425newrequests with3620cachehits (not whole-project
+request totals). Official Form D HTTP200 body SHA
+`8d3fc930f9712ff9e971fa3ddd87da53d94d8d252f05ea9ca813ea3fb39390b4`
+states issuer Biosplice Therapeutics Inc., year of incorporation2021.
+Frozen VALID_AT/dated_join map13targets from2014–19 to this registrant.
+Evidence is preserved under
+`data/processed/b40_temporal_evidence_2026-11-30_v1/`.
+
+Coordinator audit-only command (exit0,6.517s,632176640BpeakRSS,0spill):
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=phase-by-phase/src .venv/bin/python -u \
+  -m phase_by_phase.sec_expansion_b40 features \
+  --scope phase-by-phase/data/processed/b40_scope_identity_repair3_2026-11-30_v2 \
+  --sources phase-by-phase/data/processed/b40_sources_staged_2026-11-30_v2 \
+  --out phase-by-phase/data/processed/b40_features_staged_2026-11-30_v1
+```
+
+Feature manifest SHA
+`62d0981e4a94336bcf8478c02a3400a5dfdf7077167dd4025d8a718a7191e11c`;
+112938rows retained,4251assets/2424annualR&D. No expanded SEC or combined
+model fit: final independent source/feature gate is requested and the concrete
+future-entity flag counterexample blocks fitting. This is not permission to
+silently normalize IDs, remove the flag, or reset B40's exhausted budget.
+
+Executed institutional model command (exit0;16new fits,327.961556s):
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=phase-by-phase/src .venv/bin/python -u \
+  -m phase_by_phase.resource_models_b43 models \
+  --institution phase-by-phase/data/processed/b43institutionprocessed_features_2026-11-30_v1 \
+  --approval phase-by-phase/data/processed/b43_institution_policy_approval_2026-11-30_v1/approval.json \
+  --out phase-by-phase/data/processed/b43_institution_models_2026-11-30_v1
+```
+
+Its manifest is
+`2ad34318707def58e0a8aeb6ed204c4682b260761506722833da2e952f000ce2`;
+independent inference/metrics replay exited0 in38.53s, not another training
+run. RF values-minus-coverage AUC+.001031,95%interval[-.001118,.002626];
+HGB-.000012,interval[-.001888,.001386]. Neither shows a clear ranking gain.
+RF probability-error Brier improves modestly, but these development-adaptive
+comparisons and revised historical files do not establish causal benefit or
+strict original-asof validity. NSF spending has no observed training values.
+
+Final whole-suite actual command below exited1 in71.93s: **916passed,
+2knownB35failures,5warnings**. Both known failures are UnboundLocalError for
+`upper` in `checkpoint_audit`; no skip or fourth B35 repair. New report29tests
+pass2.97s, staged source43checks pass4.36s; focused passes are not a green
+whole suite. Institutional actual numerical evaluation remains accepted by
+the existing supervisor for policy-only execution (attempt1), not strict
+original-vintage validity. Earlier interim states below remain as history.
+
+Staged SEC execution v1 stopped exit1 after143CompanyFacts because CIK1400118
+returned JSON `cik` as string `0001400118`; the frozen int identity/schema
+gate rejects it. Source bodySHA
+`b196862062bc5d3e4f2659f9880d0140a1d40367033eb37ba4c56ea7e86590c8`.
+No access-stop occurred. New orchestration repair1/3 is prospectively limited
+to per-source schema/JSON failure isolation: retain rejected bytes/unknown
+state, keep source_complete/acquisition_completeFALSE, preserve every target,
+continue independent companies in freshv2. No ID coercion, B40 code change,
+mapping override or fourth B40 parser repair. Independent reviewer concurred;
+access-stop/quota/disk/wall/hash/identity/global errors must still stop the run.
+
+Institution-only model command completed exit0:16newcells,327.961556seconds,
+with strict0 explicitly skipped. Independent actual replay passed67focused
+tests plus all16serialized-model predictions,342hashes,534subgroups and
+180paired differences. [Model evaluation](B43_INSTITUTION_MODEL_EVALUATION.md)
+is numerical execution approval of a policy/revised-vintage comparison, NOT
+unqualified original-asof scientific validity. RF AUC .669743→.669887,
+HGB .671986→.672367; ranking gain over coverage controls is uncertain.
+NSF has zero observed training values in allfolds; no learned NSF effect.
+
+New temporal concern is being evaluated BEFORE any SEC/combinedfit: unbounded
+`sec_mapped` can reveal later SEC entity presence despite strictly dated
+financial values. Frozen-function replay emits1 for13Biosplice2014–19targets;
+official filing verification is pending. Literal sponsor names trace to raw
+archive, not a local join error. Today's official registry history UI also
+shows Biosplice in the first2014version; that agreement does not prove original
+2014name availability or historical legal/CIK continuity. Do not blanket-
+invalidate baseline artifacts without evidence, or call any model universally
+leakage-free. Expanded SEC/combined source/feature gates remain unapproved.
+
+Prospective execution-only SEC recovery, before changes2026-11-30: unchanged
+B40 acquisition generated18822candidateCIKs and remained in broad metadata
+search after25minutes. All observed requests were200; no access-stop occurred.
+Preserve its cache and unfinished output, stop only its known process, and
+compose the unchanged final B40 functions into staged acquisition: full
+candidate_map/resolve, all cached candidate submissions, inherited/reviewed
+alias ordering, dated reconcile, metadata for every finally mappedCIK,
+needed_cik_years, all needed CompanyFacts, normalize_facts with actual maximum
+checkpoint, and finish into a fresh directory. This is orchestration recovery,
+not a fourth B40 parser/mapping repair or relaxed source gate. Do not alter
+B40 code/POLICY. Identity research across all18822candidates remains incomplete
+and explicitly false; source acquisition completion only concerns resolved
+neededCIKs. Preserve404/foreign/access failures as unknown, never zeros.
+
+Independent reviewer conditionally endorsed the execution route before use;
+no assembled-source approval yet. Pin assembly-script hash, scope/auth,
+index/submissions/facts/reviews bytes and exact cached-selection lineage.
+Reviewer must reproduce mapping/windows/needs/facts/datedfeatures with frozen
+functions before models. No simultaneous SEC clients, access-stop bypass,
+old-output mutation, new paid request, or scientific model change. An actual
+frozen-function-derived new mapping/window is re-evaluated in fresh outputs,
+never patched manually. If these criteria fail, retain the precise blocker.
+
+Later checkpoint: unchanged-source assembly preserves all23NSFarchives across
+16years despite the rejected NIH2016table; NIH14years accepted. Final facts
+100243numeric rows, final exact112938wide rows,579matched sponsor names,
+18795policy-observed trials,0strict. Facts/features remain pending independent
+actual-data approval. Source assembly and exact commands are in
+[B43 annual-source handoff](B43_INSTITUTION_COLLECTION.md). No fourth parser
+repair was made. All original raw and failed directories remain intact.
+
+Whole project command `PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=phase-by-phase/src
+.venv/bin/python -m pytest phase-by-phase/tests -q` exited1:895passed,
+2knownB35failures,5warnings,70.12seconds. Both failures remain the previously
+blocked `checkpoint_audit` local `upper` shadowing error. They are neither
+skipped nor repaired by this resource task. Final focused adapter+new runner
+suite42passed/2.98s; independent report extension19passed/2.15s.
+
+New model execution state uses existing supervisor state APIs in
+`data/processed/b43_supervisor_2026-11-30_v1/state.sqlite`:
+B43_INSTITUTION_POLICY_MODELS is pending actual source approval. It is a new
+scientific institution-only comparison, not a new repair budget for any
+collector. Engine metadata explicitly says deterministic Python/no LLM child
+launch; coordinator executes fixed modules, and evaluator acceptance remains
+separate. Existing failed worker/DNS evidence and repair histories are retained.
+
+Execution checkpoint2026-11-30: official annual acquisition returned exit0,
+39 NIH/NSF annual sources (FY2003–18),126132926bytes. Raw pilot independent
+gate passed for acquisition only. NIH2006 project XLS fails reconciliation;
+it remains raw audit evidence, not features. New direct-organization-table
+adapter verifies each year's location control and isolates failed annuals;
+FY2007 failure is preserved, not relaxed into a pass. NSF2018 availability
+remains unknown. FY2010–16 have only a conservative2018 year-end prior-release
+bound from catalog evidence; revised-vintage policy is separate from strict.
+Full source/features and fits are not yet independently approved.
+
+New coverage-report task: independent fixtures initially failed4 checks
+(sidecar overwrite, stale model binding, validation count, null coverage).
+Repair1 fixed those; repair2 removed visually false zero bars and qualified
+revised-vintage language. Independent final report fixtures15passed/1.91s;
+combined SEC/annual-adapter/model/report suite88passed/6.21s (synthetic/code
+evidence only). Actual coverage page and real model scores remain pending.
+Unchanged B40 metadata acquisition is running in working root network context;
+over1378 cached requests observed, not a claim of1378 matched companies.
+
+User instruction2026-11-30 explicitly requests expanded downloads, independent
+agent source reviews, full RF/boosting comparisons for SEC and NIH/university,
+and a complete coverage/report page. Frozen B42 viewer/screenshots must not
+change. This is real acquisition/model execution, not another plan.
+
+Resume unchanged final B40 code after its exhausted three-repair history:
+use the already working authorized coordinator network context, fresh caches
+and output directories, preserve old DNS stop evidence. Do not reset B40/B41
+or B35 budgets by task renaming. An independent reviewer checks final B40
+identity repairs and acquired source/feature evidence before full fits.
+
+NIH route change: source discovery and explicit per-year official-table
+acquisition replaces the failed nested DNS and guessed legacy HERD URL route.
+Preserve B41 code and its known multipage limitation; reuse only separately
+verified components. Any new collection adapter is scoped to real downloaded
+official schema/year/release evidence, not a disguised repair of the old
+parser. Record source gaps and publication-vintage uncertainty; do not claim
+original historical values from today's revised files. Required years derive
+from all112938 exact target keys, not pertrial HTTP. NIH fundingreceived and
+NSF HERD/Academic R&Dexpense remain different metrics; disjoint institutional
+boundaries, no hospital/parent doublecounts or fuzzy autoacceptance.
+
+B43 is a new scientific model experiment because B41 previously delivered
+background only. Freeze before any new scores: same B38/B33 rolling2016–19
+folds, exact20128knownvalidationNCTs, strict train-label availability, seed42,
+RF1000leaf5/HGB200lr.05leaves15leaf20L2=1, train-only preprocessing, no tuning.
+Compare authenticated design+sponsor baseline against institution coverage
+only and institution coverage+dated values. Also compare combined SEC+
+institution coverage/values if both source gates pass. Same IDs for all cells;
+metrics AUC/AP bothclasses/Brier/logloss/calibration and sponsor-cluster paired
+development uncertainty. If strict institutional publication/vintage evidence
+is absent, mark that branch non-informative/not-estimable; any documented
+annual-release-policy/revised-vintage model is a separate explicit sensitivity,
+never silently mixed with strict as-of results. Holdout2024+ remains sealed.
+
+Assignments: coordinator runs SEC acquisition and owns shared state/models/
+coverage report; institutional builder owns new acquisition adapter/test/
+source handoff and fresh b43 caches; independent agent owns read-only review
+and evaluation evidence. Max3 targeted repairs for genuinely new bounded
+adapter/model tasks, not for old unresolved logic. Fresh livequota4%used,
+reserve7/conservative10,projected4+margin2 passes; $0newspend, max8h current
+assignment. Use deterministic processes for fetching, joins and fits.
+
+## B42 read-only historical-text examples (2026-11-30)
+
+User requested real text examples, screenshots and possible embedding links
+while B40/B41 continue. Scope: six deterministic examples (two per pure phase,
+2016–18 first-public development checkpoints), selected by NCT hash, not labels
+or scores. Authenticate pinned baseline/core and exact-version child sources;
+project only original design text, arms/interventions, links, conditions and
+planned primary endpoints. No results/overall-status/why-stopped fields, no
+2024+ outcomes, model fit, text cleaning overwrite or embedding downloads.
+Viewer preserves full verbatim text/provenance and marks excerpts. Screenshots
+are rendered from those exact local records, not fabricated trial reports.
+Own new B42 module/tests, ignored output and dedicated visualization assets.
+This does not reopen blocked B35 or alter the financial model protocol.
+
+## B40 targeted identity repair2/3 (2026-11-30)
+
+Initial supervised worker exited0/awaiting_evaluation but independent source
+review [rejected the implementation](B40_SOURCE_INDEPENDENT_EVALUATION.md):
+exact official-name matches bypass known former-name validity; nonexact/
+renamed candidates have no evidence-reviewed import/research route. Prior
+fixture correction consumed repair1/3; this is repair2, not a new budget.
+Expanded full models remain prohibited. Nested DNS was environment-specific;
+root official connectivity passed. Initial inherited-four-company replay is
+partial, not the requested full SEC result. Preserve every prior output.
+
+Concrete builder assignment: apply official former-name validity even when
+CIK already resolved; handle conflicting/multiple intervals explicitly rather
+than discarding known bounds. Add executable, hash/evidence-bound reviewed
+alias/candidate import including dates and official source evidence; retrieval
+must permit nonexact/abbreviated/delisted names beyond suffix equivalence, but
+never autoaccept fuzzy scores. Investigate high-coverage candidates against
+official evidence without outcome reads; unknown/unattempted review stays
+distinct from exhausted/no source. Separate acquisition completion from
+identity-review completion. Regression-test the auditor's exact-name interval
+bypass and disjoint-name rename; keep all keys, period/availability rules and
+frozen model comparisons unchanged. Use apply_patch for edits. Do not launch
+nested agents; the coordinator's independent resource auditor is available.
+
+Run focused tests, freeze final repaired code and provide exact root scope/
+acquire/features commands. No repeated sandbox DNS retries or selfapproval.
+Root can execute unchanged deterministic acquisition in the working authorized
+context and return artifact evidence for independent gate review. User has
+asked to keep this track working while coordinator prepares a separate
+read-only historical-text example viewer; that viewer does not authorize B35
+recovery, embedding training, new models or changes to B40 acceptance criteria.
+
+## B40 and B41 parallel resource implementation (2026-11-30)
+
+Launch evidence: both `supervisor.py --db <separate state.sqlite> run <task>`
+commands started initial attempts with `--strategy initial --reserve-percent 10
+--margin-percent 2` and individual JSONL attempt logs under the run directories
+in the parallel contract. Fresh quota check returned 1% used and exact-model
+authentication preflight passed. Independent read-only resource auditor was
+assigned source-pin/scope/date/matching gates. Workers are running, not accepted;
+source pilot inspection is required before any expanded full-model fit.
+
+Independent initial audit: all six proposal pins and 17 inherited B38 hashes
+match. Exact keys112938, nullcheckpoint0, date range2005-06-24–2019-12-30;
+33472 inherited sponsor-key/checkpoint-year needs. Raw12687names collapse to
+12686 inheritedkeys (LI CHEN/Li Chen); one key crosses sponsor classes.
+Preserve row-level class and inherited key normalization: SQLlower differs
+from Pythoncasefold for sixUnicode rows. Earliest targets need pre2005 source
+periods; don't constrain acquisition to FY2006 or FY2005–19. Source/model gate
+remains BLOCKED/PARTIAL until actual artifacts exist.
+
+Environment check: B41 nested acquisition recorded NIH FY2006 DNSgaierror in
+`data/raw/b41_access_2026-11-30_v1/request.json`; no annual data was downloaded.
+Root authorized `urllib.request` connectivity check with verifiedcertifiTLS
+and identifiedacademicUserAgent exited0: SECcompany_tickers HTTP200/0.338s,
+NIHFY2006 HTTP200/2.332s. Do not infer nonfunding from that workerDNSerror.
+After tested acquisition code is ready, coordinator may run the same bounded
+deterministic command in the working project context without changing gates.
+
+User now authorizes actual parallel agent execution: expanded SEC through full
+completion predictions (not a pilot-only endpoint), and separate NIH matching
+plus higher-education R&D. [Parallel run contract](PARALLEL_RESOURCES_2026-11-30.md)
+and [B40](B40_SEC_BUILDER_PROMPT.md)/[B41](B41_NIH_BUILDER_PROMPT.md) freeze scope,
+file ownership, budgets and gates before acquisition/model changes. They amend
+the preceding proposal's status prospectively, not its frozen baseline hashes.
+
+Required optimization: scope allnames/neededyearsfirst, deduplicateCIKs, fetch
+onceperCIK/NIHyear,retainseparatefinancialfactsthenboundedDuckDBasofjoin.
+Read-onlycountcommandexit0:112938rows,12687rawnames,45957INDUSTRYrows/4356names;
+normalizedindustrycountalso4356. Not verifieduniquecompanycounts. Newsource
+matchingmustcoverallcandidatesorreportunknowns,includingnonindustrycandidates,
+aliases/delistedcompanies;no modernsurvivor-onlyuniverse or pertrialHTTP.
+
+Matching amendment: research likely fuzzy/abbreviation matches and document
+evidence; preserve direct entity and separate affiliated-university features.
+Unclearfamilylinks may enter explicitly assumed sensitivity only, never become
+verifiedidentitybyassertion. No parent-childdoublecount. Fiscalyearrulemeans
+informationavailableinpredictionyear,notthatyear'seventualtotal. Keep reportedFY,
+releaseyear/dateandassumptionbasis;strictvsannualpolicysensitivityseparate.
+UniversityHERD R&Dspending isnotNIH awardsreceived. No combinedmodelyet.
+
+B40comparison frozen: exactB38baselineIDs/labels;RF1000/HGB200design+sponsor
+baselinevsSECcoveragevscoverage+values/R&D,allrolling2016–19 withtrainonly
+preprocessing,pre2024validationlabels,sealedfinalholdout,no tuning. No new
+scientificscoresseen when recorded. B41 delivers resourcefacts/features only.
+Sourcepilot/independentchecks are internalgates before fullfit,not permission
+to call apilot complete. Max3repairs each, B35unchanged. Newtaskmax8hours total,
+eachworker3600s,$0,weeklyreserve7/conservative10. Freshusage1%used; exact
+subscriptionmodelgpt-6.1-sol/highauthentication/catalogpreflightPASS.
+
+## NIH and SEC expansion mapping checkpoint (2026-11-30)
+
+User requested a mapping walkthrough and new checkpoint before the next harness
+implementation, using frozen NIH Awards by Location and Organization and wider
+SEC coverage/R&D. [Mapping proposal](NIH_SEC_EXPANSION_2026-11-30.md) and
+[machine-readable baseline](NIH_SEC_EXPANSION_2026-11-30.json) preserve the
+112,938-row B38 baseline, existing labels, source/model hashes and matched
+validation rules. This is proposal/source-discovery work, not a new model or
+independent implementation acceptance. No expanded sources were downloaded.
+
+Actual read-only baseline check exited 0: SHA matched the B38 manifest;
+112,938 unique rows, 89 columns, 12,687 distinct raw sponsor names,
+45,957 INDUSTRY trial rows, 4,127 mapped finance rows and 1,047 observed
+annual R&D rows. R&D already exists in the four-company pilot. Source research
+confirmed NIH's frozen-year notes and possible corrections; publication-date
+evidence and source-scope reconciliation remain required. No callable SEC
+plugin was found in capability inventory or two searches; official free SEC
+API is the proposed acquisition route, not an assumed paid connector.
+
+Next execution must freeze bounded tasks, queue and exact feature rules, obtain
+a fresh usage preflight, pass an independently audited pilot before scaling,
+and preserve the final holdout. The prior overnight runtime window is not
+implicitly renewed. B35 remains blocked; no reset or extra repair authorized.
+Latest recorded full-suite baseline is ORG1's 760 passed/two known B35 failures.
+Checkpoint verification: `PYTHONDONTWRITEBYTECODE=1 .venv/bin/python
+phase-by-phase/harness/check.py` from repository root exited0/PASS;
+standard-library validation exited0/PASS for six baseline hashes, two local
+proposal links and proposal-only JSON status; `git diff --check` exited0.
+No whole-suite/model rerun, source/model edit, Git commit or push occurred.
+
+## ORG1 — grader-facing repository organization (2026-11-30)
+
+### Scope and immutable acceptance criteria
+
+- Documentation and navigation only. Do not change Python behavior, tests, data,
+  scientific labels, model gates, accepted results, or the sealed holdout.
+- Use the main repository's clear separation of source, tests, data, and reports
+  as a guide, while keeping every existing `src/`, `tests/`, `data/`, `harness/`,
+  and `visualizations/` path stable.
+- Add one concise entry point, a repository map, a reproducibility guide, and an
+  organization report that states exactly what changed and what did not.
+- Preserve the detailed README as the research record; add navigation instead
+  of deleting, compressing, or rewriting its scientific history.
+- Mark the dated `STATUS.md` and `RESULTS.md` documents as historical snapshots
+  so a grader does not mistake them for the newest development experiments.
+- Validate local Markdown file links, run the full test suite, run
+  `harness/check.py`, and request an independent organization review.
+- A pre-edit baseline is acceptable only if the post-edit result is identical:
+  **760 passed, 2 failed**, with both failures confined to the already blocked
+  B35 helper-name collision in `completion_operations_b35.py`.
+
+### Pre-edit evidence
+
+- `.venv/bin/python -m pytest -q -p no:cacheprovider` from the repository
+  root: **760 passed, 2 failed, 5 warnings** in 95.72 seconds. Both failures are
+  in `tests/test_completion_operations_b35.py` and raise the already documented
+  `UnboundLocalError` in `checkpoint_audit`; no repair is authorized by ORG1.
+- `python3 phase-by-phase/harness/check.py` from the repository root: **PASS**.
+- Git branch: `leo/giannis`, tracking `origin/leo/giannis`, initially 0 ahead / 0
+  behind. Existing modified and untracked research work is preserved in place.
+
+### Post-edit evidence
+
+- `.venv/bin/python -m pytest -q -p no:cacheprovider` from the repository root:
+  **760 passed, 2 failed, 5 warnings** in 73.83 seconds. The same two B35 tests
+  fail with the same `checkpoint_audit` helper-name collision as the baseline.
+- `python3 phase-by-phase/harness/check.py` from the repository root: **PASS**.
+- Standard-library relative Markdown link check: **322 checked, 0 missing**.
+- `git diff --check`: **PASS**.
+- Independent organization review found no scientific overclaiming and approved
+  the overall structure, subject to five documentation corrections. ORG1 fixed
+  the nonexistent module names, working-directory wording, premature tracking
+  wording, incomplete verification record, and stale B35 test-count wording;
+  it also added the recommended fresh-clone environment setup and the observed
+  DuckDB version omitted by the legacy requirements file.
+
+## B39 prospective versioned disease-context experiment (2026-11-27)
+
+**Rationale and exposure:** Jai's `src/dtp/features.py` and `sql/trials.sql`
+use disease context/condition counts and top-level MeSH ancestors, whereas
+the frozen B33/B38 design allowlist does not contain condition identity.
+Hypothesis: disease context adds completion information beyond design/sponsor.
+This is a distinct structured-category experiment, not another B35 operational/
+prose repair or a text-readiness bypass. B35 remains blocked. B33/B34 and B38's
+2016pilot scores were already visible; full B38 scores have not yet been read
+by coordinator. All new comparisons remain development-adaptive.
+
+**Critical source firewall:** Pinned inventory `conditions` has
+`(nct_id,nct_version,ord,condition,is_obsolete,obsolete_by)`; its20 parts can
+provide versioned recorded condition names. In contrast,
+`mesh_condition_ancestors` has `(nct_id,mesh_id,mesh_term,is_obsolete,obsolete_by)`
+with **no version key**. Do not use this unversioned derived table, contemporary
+ontology/API, current-record disease area or a future alias mapping as historical
+features. This is not an exact reproduction of Jai's MeSH groups. Use only raw
+recorded condition names at exact authenticated first-public target keys;
+retain missing/duplicate condition rows/ordinals and raw wording for inspection.
+
+Reuse accepted B38 broad feature cache/labels/sponsor history; pin its final
+accepted feature/code hashes before rows and accepted four-year models before
+baseline reuse. Existing B15/B12/inventory/core pins still apply. Authenticate
+the inventory and every used conditions part, require exact expected partset
+before querying rows. Verify raw core NCT/version/public-date headers match
+every112,938 target before condition-value projection; semijoin only these
+exact keys (no2024+ or future-version condition values, result children, p's,
+drug/chemical APIs or text paragraphs). Old source obsolescence may not erase
+a historical record; contemporary flags are audit-only. Every source child
+ordinal retained; one row per NCT for model inputs, all no-arm/missing-phase/
+no-condition cases retained. Child date provenance is inherited from exact
+historical parent; not independent proof of a separate child-publication time.
+
+**Frozen encoding:** Source categories normalize only strip/casefold/whitespace
+collapse, no biomedical synonym assertion, NLP vocabulary, embeddings or outcome
+grading. From labeled training NCTs in each fold only, select top100 full
+condition strings by number of distinct training NCTs (min10), with deterministic
+lexical tie break; no outcome-dependent selection. Per-trial multi-hot those
+full category labels, plus observed distinct-other-condition count and explicit
+no-recorded-condition/missing-name flags. Duplicate names contribute once to a
+binary feature but raw rows remain in lineage. Separate counts-only group:
+rawrowcount,distinctnonemptynamecount,missingnamecount,no-rowflag. Counts of
+recorded entries are not counts of diseases or absence of disease. Fit category
+selection on exact fold training rows, transform validation without fit; save
+encoder/categories/training keys/lineage, never use future/validation prevalence.
+
+**Matched models:** Broad pooled B38 design+sponsor baseline vs +conditioncounts
+vs +counts+top100 categorical-label indicators. HGB fixed200/.05/15leaves/
+minleaf20/L2=1 for both updates; RF1000/minleaf5 for full-condition update only.
+Seed42, unweighted, two threads, train-only imputation/scaling/onehot, no search.
+Reuse authenticated baseline models/predictions only with exact frozen hashes,
+keys and labels; do not compare against finance features or rejected B35.
+Same rolling2016–19 as-of labels, unknowns, support gates and sealedholdout.
+Fixed2016pilot before fullfouryears. Save fitted models/encoders, predictions,
+AUC/AP bothclasses/Brier/logloss/calibration, year/phase/no-arm/unknown-condition
+subgroups and200-draw sponsor-cluster paired pointwise development intervals.
+No disease-disjoint, drug-disjoint, causal or clinical-benefit claim. Compare
+identical validation NCTs; report stopping-class AP and label selection limits.
+
+Builder owns only new disease-context module/tests/handoff and fresh ignored
+b39 outputs. Synthetic source/version/date/future-onlycategory/duplicate/missing/
+train-onlycategories/actualfit/reuse tests, actual pilot/full, artifact inspection,
+focused/full/harness and independent source/model checks. Existing B35 failures
+remain visible, not repaired or skipped. ≤2GiB controlled DuckDB,2threads,no
+spill,3600sec,$0,reserve7/conservative10/live monitor. Initialplusmaxthree
+targeted B39 repairs, not a reset for B35. No text/MeMo/paid inference. If nested
+quota unavailable, preserve tested staging and handoff; coordinator may execute
+unchanged deterministic commands with the functioning existing live monitor,
+as already independently verified for B38, without disabling a gate.
+
+## B38 coordinator-side real pilot (2026-11-27)
+
+The nested worker's failed quota gate was environmental, not a broken model.
+After its tested feature/code handoff and a fresh coordinator live reading
+(82%used, checked_at1795798761.36713), coordinator ran the unchanged module
+under normal permitted escalation. All internal monitors remained enabled;
+twelve saved readings were successful,82%used. Fixed2016 pilot command from
+`phase-by-phase/`, exit0,67.291seconds:
+
+```bash
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 ../.venv/bin/python -u -m phase_by_phase.broad_completion_finance_b38 models --features data/processed/b38_features_2026-11-27_v1 --out data/processed/b38_pilot_2016_2026-11-27_v2 --years 2016
+```
+
+Seven cells finalized,32,041 training labels/5,588 validation labels;
+67 content-file hashes in manifest
+`84c33a1f21a238bc29e245cd8000f3c797226c8aa9067886c0346dd0bf82dead`.
+No code/feature/model-policy change. The independent evaluator is checking
+these actual models/predictions before the four-year run. Earlier nested
+blocked pilot and code/feature-only partial verdict remain preserved, not
+silently converted into a model pass. Current whole suite from B38 final
+code review:755passed/2knownB35failures, harnessPASS;25B38focusedpassed.
+
+Coordinator metadata-only sanity check: the older-looking registry ID
+NCT00003552 has source first-public2007-03-05/version0, matching its saved
+study-first-post date with no left truncation. A bounded verified-HTTPS public
+ClinicalTrials.gov API call requested **only** NCTId,StudyFirstPostDate,
+StudyFirstSubmitDate and confirmed submitted2007-03-01/posted2007-03-05,
+exit0. The web reader first returned inaccessible; project urllib/certifi
+succeeded. No current status/result/holdout field was requested or returned,
+no model source changed and no raw input was overwritten. This checks one
+example's registration metadata, not all historical-source accuracy.
+
+## B35 final independent blocker disposition (2026-11-27)
+
+Retry supervisor globalattempt3 exited0 as a blocked handoff, not a working
+model. Independent [B35 evaluation](B35_INDEPENDENT_EVALUATION.md) reproduced
+focused exit1:28pass/2fail at `checkpoint_audit`, `UnboundLocalError` because
+local Series `upper` shadows the nullable-string helper. Saved fullsuite
+exit1:730pass/2samefail; independent harness exit0/PASS. No v2 feature/pilot/full
+output exists. Original B33 pins and v1 seven feature/twenty pilot/170full
+content hashes are intact; v1 remains rejected for endpoint state proxies.
+Coordinator recorded supervisor `evaluate STRUCTURED_READY 3 --verdict reject`
+with independent evidence, exit0. Text scientific readiness remains unissued.
+No fourth repair or renamed reset is authorized. User was asked asynchronously
+whether to grant exactly one additional targeted repair; no answer yet.
+Unrelated B38 may continue only through accepted B33/B36 sources, not B35.
+
+## B38 independent broad-cohort completion + financial ablation (2026-11-27)
+
+**Prospective scope, distinct from blocked B35:** Broaden the trial-completion
+experiment to all112,938 inherited B15 first-public recorded-drug rows, including
+mixed/missing/other phases, while retaining the accepted historical sponsor
+features. This directly addresses the user's broad-completion requirement.
+Then test the independently accepted B36 financial source in a small matched
+ablation. No B35 code, endpoint dates, operational features or text is used;
+this is not a renamed attempt to bypass B35's exhausted shared repair budget.
+B35 text/operations remain blocked. B15/B33/B34 development scores have been
+seen. This changed training population is a declared new development experiment,
+not directly comparable to a pure-phase pooled headline or a final test.
+
+**Pins/dependencies:** Authenticate accepted B33 module SHA
+`4876ef4bde879cbfcb735bf42ff58634990c14925f0526c3cd1f5a0fd21e94ed`,
+feature manifest `d904fe7a2388b47e91eaf78e760a3ec98723fee6f1dfd054e787f2a39f130dd4`
+and all reused child hashes, including sponsor cumulative/events; original
+B15/B12/source inventory pins apply before rows. Reuse cumulative sponsor
+history, do not rebuild it or extend its as-of window. Read only B15's completion
+fields plus accepted design allowlist and exact first-public B12 identity.
+Authenticate B36 financial manifest
+`7cf45e9ec86e18dd94cd5cfc3d73e20a1d4f3c6bc314e39d4e902b8d646b2fb7`
+and the financial wide/long files before access. Require independent B33/B36
+PASS evidence; join on exact NCT/version/public date, no mismatched/missing
+target rows. Later financial fact selection is not recomputed from today's
+frames. Four direct-name issuer candidates are not a complete parent crosswalk.
+
+**Features and models fixed before B38 scores:** Baseline prevalence and
+phase-category rate, RF1000/minleaf5 with design+sponsor, and HGB200/lr.05/
+15leaves/minleaf20/l2=1 with the four matched feature groups: design;
+design+sponsor; design+sponsor+finance-coverage; and that group+finance-values.
+Seed42, unweighted, two threads, no early stopping/search. Reuse accepted B33
+preprocessing pattern and settings without edits; train-only median/scaling/
+one-hot. Coverage features are mapped-candidate flag plus seven observed-fact
+flags; no issuer ID/name strings or later states. Value features are signed
+log1p of B36's seven USD concepts plus cash/assets and annualR&D/assets ratios
+only with observed numerator and positive assets. Unknown amounts remain null
+in artifacts, never financial zero. No summing overlapping periods, fabricated
+runway, trial-budget claim, future filings or chemical/approval attributes.
+
+**Split/evaluation:** Same2005–19 checkpoints, rolling2016–19 training labels
+strictly public before fold Jan1; validation labels/reversals<2024. Preserve
+B15 terminal/date/reversal semantics; unknowns do not become failures. Fit broad
+pooled models, report per-year and aggregate metrics and per-pure-phase/mixed-
+other-missing subgroups from those same predictions (not separate phase models).
+Support100train/50valid/10perclass; otherwise explicit non-estimable. Keep every
+no-arm row. Save complete exclusion/label-availability counts, no-arm/sponsor/
+finance coverage, immutable row keys, fitted models and per-trial predictions.
+Report AUC/AP for completion and stopping, Brier/logloss/calibration and200-draw
+sponsor-cluster pointwise paired intervals. Finance-value gain is compared to
+the coverage-only group, not just to a baseline that cannot identify public
+issuer coverage. Four firms give weak mapped-subgroup inference: report support
+and point estimates, no four-cluster confidence/causal/general-public-company
+claim. Compare broad-trained design+sponsor predictions on the exact12,326
+pure validation trials with authenticated B33 pooled-model predictions (RF/HGB)
+to distinguish training-cohort expansion from a changed validation population.
+Do not compare unmatched broad vs pure AUC as an improvement.
+
+Builder owns only new B38 module/tests/handoff and fresh ignored outputs.
+Pilot fixed2016 then fullfouryears, synthetic exact-join/sponsor-date/self/
+missingphase/finance-missing/ratio/train-onlyfit tests; focused/full/harness;
+inspect actual artifacts and independent evaluation. Existing B35 test failures
+must remain visible and be identified as pre-existing blocked failures, not
+patched/skipped or relabeled all-pass. ≤2GiB controlled DuckDB,2threads,3600sec,
+$0, reserve7%, live monitor. Maxthree targeted repairs for this independent
+scope, not a reset for B35. No final-holdout access or promise of AUC0.80.
+
+**B38 quota-context reconciliation before any fitting:** The nested sandboxed
+worker cannot obtain an App Server quota response, including attempts with
+three installed CLI versions. This is not permission to disable monitoring.
+The enclosing supervisor and coordinator's escalated probe *do* have reliable
+live readings (81% used, checked_at1795798421.5216) and the existing enclosing
+loop rechecks every30seconds. As in B33/B34, distinguish a nested probe failure
+from absence of all reliable monitoring. If the builder still declines fitting,
+it may hand off tested code plus authenticated features; coordinator can run
+the deterministic model commands itself after a fresh successful existing
+usage-reader check, with reserve7%, bounded duration, unchanged frozen settings
+and repeated monitoring. This does not authorize another CLI-version search,
+paid inference, a monitor redesign or fitting after the enclosing monitor fails.
+Actual commands/results remain required before any B38 model claim.
+
+## B35A safety rejection and targeted repair2 (2026-11-27)
+
+Independent data auditor found an own-target milestone-state proxy in v1:
+`op_primary_completion_date_type` and `op_primary_completion_date_estimated`
+expose ACTUAL versus ESTIMATED primary-endpoint status. Raw first-public source
+has409 ACTUAL primary-completion records, including five future nominal ACTUAL
+dates (month precision). All32 v1 model cells had already finished before this
+finding; their engineering checks may finish, but v1 operations scores are
+not accepted and cannot authorize text fitting. Planned numeric intervals
+themselves were already ESTIMATED-only. This affects only B35A features/models;
+accepted B33/B34/B36, raw source and exact historical text staging remain valid.
+No validation/holdout label or cohort change is proposed. Full v1 outputs and
+failure evidence must remain preserved. See [data audit](B35_DATA_AUDIT.md).
+
+**Coordinator-authorized repair2/3 across B35A/B35B:** remove model inputs
+`op_completion_date_type`, `op_primary_completion_date_type`, and the two
+endpoint `*_estimated` indicators. Expose endpoint precision categories and
+month-precision/invalid-interval flags only if that endpoint date type was
+ESTIMATED in the exact first-public record; ACTUAL, missing or unrecognized
+endpoint types yield unknown for every endpoint-derived model feature. Keep
+planned months/days ESTIMATED-only, keep missingness unknown (not zero/not
+estimated), and preserve all raw metadata/provenance outside model inputs.
+First-public start metadata remains a known design/checkpoint descriptor, not
+endpoint-state evidence. Keep all409 rows; do not select short/post-milestone
+trials or silently drop no-arm trials. Add synthetic ACTUAL future/past date
+counterfactual tests proving all corresponding endpoint model columns become
+unknown, including type/precision flags; actual rawtext unaffected.
+
+Save fresh v2 features and fixed pilot/full matched models; never reuse v1
+updated models or v1 feature caches as current. Frozen B33 baseline predictions
+may be reused only on exact verified config/IDs/labels. Re-run focused tests,
+source audits, all32 fixed model cells, independent checks/readiness. No search,
+new parameters or favorable-year selection. Preserve exact SQLrepair1 and the
+premature v1 manifest-audit error; a changed task/strategy does not reset the
+budget. **One repair remains after this correction.** Source authenticators
+remain identical, code hashes necessarily change and must be re-frozen.
+
+The scientific checkpoint is **first public registration**, not uniformly
+trial start:3,786/3,787 source ACTUAL starts predate posting. Stratify/document
+post-start and observed primary-milestone cases as audit-only metadata, never
+new own-outcome predictors. A14-summary diagnostic sample with overt-outcome
+wording showed prior-study background or hypothetical wording, not established
+own results; it cannot prove absence across all narratives. Any later text
+readiness must disclose that limitation and forbid an at-launch/no-narrative-
+leakage guarantee. This amendment is recorded before v2 scores; v1 development
+results were visible to its builder and subsequently the coordinator, not an
+untouched validation experiment. The repair was selected for the independent
+timing finding, not to improve those scores.
+
+## B37 deterministic accepted-results presentation (2026-11-27)
+
+Coordinator builds a small source-authenticated report/plot adapter for the
+accepted B33/B34 outputs while B35 runs. No new fitting, model selection,
+clinical labels, source acquisition or test-outcome reads. Pin accepted model
+manifests and verify selected aggregate metrics against their output hashes;
+require paired feature-group supports before charting. Display all three
+completion phases plus pooled, fixed RF/HGB (not best-per-phase selection),
+and the B34 broad/cleaner/component HGB sensitivities. Show AUC and Brier
+separately, with development/identity/censoring limits and source attribution.
+Fresh ignored output; copy only inspected small figures into the versioned
+visualizations directory through the script's explicit destination option.
+Synthetic report/hash/support tests, actual execution/figure inspection and
+independent review required. This presents existing estimates, not a new
+scientific validation or a text-readiness gate. Three engineering repairs max.
+
+Executed: focused3/3 PASS; fresh renderer v1 exit0 with11 comparisons and zero
+model fits. Visual inspection found a clipped progression title; layout repair1
+shortened it and a fresh v2 run exited0. Original ignored v1 preserved; only
+the two owned published presentation views refreshed. Independent
+[B37 evaluation](B37_INDEPENDENT_EVALUATION.md) PASS_PRESENTATION_CHECKS verified
+all11 pairs/supports, source/output hashes, published PNG byte identity and
+visual readability. Commands from `phase-by-phase/`:
+`PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src ../.venv/bin/python -m pytest -q -p no:cacheprovider tests/test_checkpoint_report_b37.py`
+and `PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src ../.venv/bin/python -m phase_by_phase.checkpoint_report_b37 --out data/processed/b37_report_2026-11-27_v2 --publish visualizations`.
+No new training, selection or target-row access. Remaining repairs2/3.
+
+## B33/B34 accepted execution checkpoint (2026-11-27)
+
+Independent [B33 evaluation](B33_INDEPENDENT_EVALUATION.md) and
+[B34 evaluation](B34_INDEPENDENT_EVALUATION.md) passed real-data development
+checks; coordinator recorded `evaluate ... --verdict accept` for attempt1 in
+each existing supervisor database, both exit0. No scientific gate was changed.
+B33: 14 focused / 699 full tests and harness PASS, all 68,623 sponsor features
+independently checked, five content files byte-replayed, 160 metrics and
+calibration records recalculated, fresh 2018 Phase3 HGB predictions byte-identical.
+Pooled RF AUC 0.651332→0.665503 but Brier 0.163714→0.164128; HGB AUC
+0.653347→0.665308 but Brier 0.163468→0.165035. Of20,420 validation checkpoints,
+12,326 have known labels and8,094 stay unknown. One builder test-tolerance
+repair used (1/3); no efficacy/calibrated-gain/final-test claim.
+B34: 19 focused / 699 full tests and harness PASS, all36,080 indices and
+source key sets independently reconstructed, 288 metrics/720 calibration bins/
+27 paired AUC deltas recomputed. Broad HGB design→history AUC0.67459→0.68901
+on4,750 validation rows; component sensitivity0.63747→0.62914 and cleaner
+sensitivity0.65393→0.64040 do not support a universal history benefit.
+This is recorded-name next-phase registration, not verified drug progression.
+One engineering-hardening repair used; evaluator-only failed/inefficient audit
+queries are preserved in its report. Neither task reached0.80.
+
+B35A `STRUCTURED_READY` registered and launched after B33 acceptance, with
+`depends_on=B33_COMPLETION_SPONSOR`, kindstructured, SolHigh,3600sec,
+projected4%, reserve7%. Fresh preflight quota79% used; no additional paid spend.
+No text fitting authorized by this launch; independent readiness still required.
+
+## B36 bounded free SEC financial-source pilot (2026-11-27)
+
+**Scope before acquisition:** Coordinator acts as the bounded builder for a new standalone SEC financial-source adapter/tests, with independent evaluation separate. Acquire Company Facts for only four directly named issuer candidates present in historical sponsor metadata: Pfizer→CIK78003, Eli Lilly and Company→59478, Amgen→318154, Gilead Sciences→882095. The mapping is a reviewed direct-name approximation supported by linked contemporaneous official SEC filings; no subsidiaries, Wyeth/Janssen, mergers or modern parent remapping. This is consolidated issuer finance, not a trial's available budget; no representative public/private-company claim. Company facts APIs are free/no authentication; follow SEC identified user-agent/fair-access guidance. Four endpoints, max2 attempts each, 15sec timeout, 12MiB/body, ≥0.4sec spacing, stop429; HTTPS only. Record all responses/errors and bytes/hash/retrieval. No paid service or credentials. Save acquisition/cache manifest before extraction and pin it explicitly for replay/build.
+
+**Historical extraction:** Reuse and authenticate B33's B15/B12 pins before target rows; read B15 ID/version/date only, B12 matching first-public sponsor metadata only. Project USD cash/assets/liabilities and annual revenue/R&D/operating-cash-flow facts with filing date **strictly before target checkpoint**, period end no later than filing, filing before2020; allow10-K/10-K/A and10-Q/10-Q/A for instant values, annual duration300–400days and10-K variants for flow values. Choose most recent eligible period end then latest eligible filing; conflicting same-date values remain unknown. Never take a latest current frame, future restatement, fiscal-year-only cutoff, mixed units or sum overlapping annual/YTD periods. No fabricated runway from positive operating cash flow; no financial zero imputation. Source future financial bytes may be cached, but 2020+ filings are not extracted into features; no clinical results/2024+ outcomes are accessed.
+
+**Deliverables/checks:** Fresh ignored cache and processed financial-long/audit plus one-NCT wide missingness-preserving table, source crosswalk, source/target hashes, coverage/errors and actual source samples, unit/filing/period/provenance guards. Synthetic date/restatement/conflict/duration/unit and no-subsidiary tests plus actual bounded acquire/replay/build and independent checks. No model/performance claim in B36 itself; matched finance ablation needs separate recorded use after verified coverage. Three repairs max, preserve exact failures. Network errors are source-unknown, not zero cash or negative financial evidence. Prioritize active completion/progression model tasks; do not redesign harness or require this pilot for their operation.
+
+**Executed B36: PASS_REAL_DATA_CHECKS for bounded financial-source staging only.** [Builder handoff](B36_SEC_FINANCE.md) and [independent evaluation](B36_INDEPENDENT_EVALUATION.md) record exact commands/failures/repairs. Initial import-path command exited1 before acquisition; configured acquisition recorded eight certificate-verification failures with zero successful issuers. Repair1 used the installed trusted certifi CA bundle with hostname/TLS verification retained; fresh cache v2 downloaded all four issuers (HTTP200, first attempt). Its manifest SHA is `11de5b227ae49e1664f20485794e69ac504dbb819a1d2f9ba49b16f5b698fdcd`. Initial build exited1 on date-encoding merge; repair2 strictly reconciled datetime encodings while preserving exact keys, and 16 focused tests passed. Output has112,938 NCT rows,4,127 direct-name issuer candidates,2,636 cash-observed rows and28,889 mapped target/concept rows. Independent input/cache/output hashes, complete key/date/unit/duration/state guards and eight raw-JSON fact reconstructions passed; original/replay four files are byte-identical, manifest `7cf45e9ec86e18dd94cd5cfc3d73e20a1d4f3c6bc314e39d4e902b8d646b2fb7`. No clinical label/result/holdout or model was read/fitted. This does not establish trial budgets, complete historical parent ownership, representative finance coverage or predictive gain. Two targeted repairs used; one remains.
+
+## B35 prospective next experiment: first-public operations and inexpensive text (2026-11-27)
+
+**Hypothesis fixed before B33/B34 scores:** Historical eligibility burden, population restrictions, planned duration and first-public title/summary/eligibility text may add information beyond design/sponsor experience. Motivated by recruitment literature linked in [research priorities](../COMPLETION_PROGRESSION_RESEARCH.md). This is a new feature experiment on the same B15 completion task, not a changed label or a claimed clinical efficacy model. Stage only after B33 accepted feature cache can be authenticated; pin its exact accepted manifest before B35 rows/scoring. Inherit B33 B15/B12/source-inventory/core-part hashes, completion-only cohort/splits/support gates, two-thread cap, $0, reserve7% and final-holdout firewall. No massive new location join or paid/pretrained document inference is required for this initial step.
+
+**Frozen source projection:** Semijoin raw core to exact first-public NCT/version B33 keys and require public posting date equality before materializing `brief_title,brief_summary,eligibility_criteria,sex,minimum_age,maximum_age,healthy_volunteers,oversight_has_dmc,start_date,start_date_type,start_date_precision,completion_date,completion_date_type,completion_date_precision,primary_completion_date,primary_completion_date_type,primary_completion_date_precision`. Public date only for provenance; no `why_stopped`, overall status, result/p fields, target future actual enrollment or later versions as features. Dates contribute planned-duration features only if the target date was recorded ESTIMATED at checkpoint; retain precision flags, do not invent exact-day intervals for month-only dates. Missing text/metadata stays explicit and does not remove rows.
+
+**Feature groups and fitting:** On identical eligible labels compare accepted B33 design+sponsor baseline against +operations (age bounds/unit parsing, sex, healthy volunteers, DMC, eligibility length/bullet counts, planned interval/precision flags) and +operations+text. Concatenate title/summary/eligibility with marked field boundaries and deterministic cap 10,000 characters per field; no results text. TF-IDF unigram/bigram max20,000 features/min_df5, then SVD32 (reduce only if training rank requires it), all fitted on training fold only; no pretrained vocabulary. Opaque IDs and sponsor/candidate strings are not text features. TF-IDF/SVD is inexpensive text representation, not semantic outcome grading. Fixed seed42, no vocabulary/model search. Logistic and HGB are primary for all groups; RF1000 optional resource-bounded check, not prerequisite. All other B33 models/calibration/reporting apply. Full four years/per-phase and pooled if feasible, otherwise record precisely which predeclared cells ran without choosing favorable years.
+
+**Evidence and scope:** First inspect Jai's batch PubMedBERT/PCA implementation; reuse its caching/train-only-reduction concept without claiming contemporary pretrained models were historically available. Require synthetic future-version/date isolation, unavailable-text, month precision, training-vocabulary and actual-fit tests; pilot, actual full prediction rows, matched counts and saved metrics, full/harness checks, independent source/metric checks. Save extraction and fold representation caches with hashes, fresh outputs and resume only verified stages. Three repairs max and record exact errors. No automatic interpretation of significance, no NLP applied to target results, no 0.80 claim without actual independent evaluation. This entry predeclares the next experiment; it is not evidence it ran.
+
+**Execution staging clarification before B35 scores:** Respect the existing supervisor's text gate without redesign: B35A runs as `STRUCTURED_READY` (structured operations/source staging and matched operations models; no TF-IDF/embedding fitting). After independent scientific readiness evidence for the *broad completion text experiment*, B35B may run as `kind=text` in the same database, depending on accepted readiness. A true readiness JSON requires sufficient real completion support, exact historical text/provenance, defensible splits and paired evaluation—not merely a code-test pass. It does not authorize efficacy, MeMo, verified-identity claims or relaxing safeguards. B35A/B35B share a total of three targeted repairs. Candidate B33 feature pins before row access: manifest `d904fe7a2388b47e91eaf78e760a3ec98723fee6f1dfd054e787f2a39f130dd4`, rows `dc89977cb5072459be4315b506b56b57baff2262c344ea0b5d4caa5f34c5d728`, unchanged B33 code `4876ef4bde879cbfcb735bf42ff58634990c14925f0526c3cd1f5a0fd21e94ed`; launch only on independent B33 acceptance. Do not append structured sponsor/candidate IDs or NCTs to text documents. Drug/sponsor names naturally present in original clinical prose may remain; this is not a new-drug-disjoint evaluation claim. These are development-adaptive comparisons with prior B15/B33 exposure disclosed.
+
+## B34 preregistered registry-name next-phase baseline (2026-11-27)
+
+**Estimand, not verified drug success:** Using the accepted B26 source graph, predict an observed registration at the next pure phase for the same normalized recorded DRUG name within three calendar years. One row per name/current phase index (P1→P2, P2→P3); checkpoint is earliest first-public date of that name in the current phase, with same-day ties aggregated rather than arbitrarily picking a favorable design. Exclude an index with next/higher phase already observed at/before checkpoint and report separately. No future-target clinical results, reported p, FDA approval or permanent-failure label is involved. Absence of a later named registration means only no such observation in this registry/cohort/horizon; outside-registry trials, alias drift and imperfect identity remain unresolved. Do not label all rows confirmed drugs/programs. The broader trial-completion B33 analysis is independent and retains incomplete histories.
+
+**Frozen inputs:** B26 manifest `981a3820c29c0af99ee70437ab256c89e0898dc18c1c421773dd1f485956ff97`; authenticate used B26 children against output hashes before any row query, including `name_trials.parquet` `a2d4dcfa3ea1a4b7a754510cf8fc7ba740ee8284c7f3b8fee4268e67c22d8aa7` and `trials.parquet` `4ebf9ed3fe5c497080ab6e510a584f20b55ed095d82c1e379b5fa7dbe1158be7`. B12 guidefix design/manifest pins are B33's; use only exact first-public index NCT/version design joins if needed. Do not read retrospective B26 name-summary/coverage as model features. No raw/result-child source, chemical API, significance, 2024+ data or external acquisition. No harness redesign.
+
+**Availability, follow-up and split:** The B26 eligible design observation window is 2005-01-01 through 2019-12-31, not complete worldwide clinical development coverage. All indices with horizon-end <2020 and first-public >=2005 form the mature risk set; keep immature records as censored in the history output, not negatives. Enforce the same full followup requirement for positives and negatives. Train index dates before 2012-01-01 whose full horizon matures before 2015-01-01; validation index dates 2015-01-01 through 2016-12-31 with horizon before 2020. 2012–14 are an explicit embargo, not reclassified to improve scores. Three-calendar-year boundary is inclusive for an event but horizon must be strictly before ascertainment cutoff. Drug-name disjointness: remove training indices for any candidate name appearing in validation, and purge shared index NCTs from training; report lost counts. Retain all index supporting source keys, future event keys/dates as separate labels, never features. If drug/name-NCT connected-component sensitivity eliminates support, report non-estimable separately rather than claim main analysis verified drug-disjoint generalization.
+
+**Features/models, fixed before scoring:** First-public index design means/counts and missingness, current phase, index year; history features only registrations strictly before checkpoint (counts by phase, distinct sponsors/indications if exact frozen sources permit), elapsed observed development and as-of multiplicity. No future all-era fanout, eventual maximum phase, event date, label availability, horizon followup or future alias/condition counts as features. Do not use candidate strings, NCT IDs or raw sponsor identity as model categories. Use explicit broad candidate cohort with recorded control/shared/combination/unlinked flags and a separately reported cleaner sensitivity; do not silently discard ambiguous names or require complete arms. Prevalence/phase-rate, logistic, RF1000/minleaf5, HGB200/lr.05/15leaves/minleaf20/l2=1, seed42; unweighted probabilities; primary paired design-only vs +history on matched rows. Support train100/valid50 and each class10. AUC, AP, Brier/logloss/calibration, per-transition counts/coverage and fixed-seed name-cluster paired bootstrap (200 draws). No tuning or final-holdout access. Any pooled phase discrimination must also show per-transition scores.
+
+**Execution:** Bounded new B34 standalone module/tests/ignored outputs and handoff; reuse accepted tables, synthetic leakage/censoring/name-overlap/self/tie tests, pilot then actual full model, focused/full/harness, deterministic source/feature/metric checks, independent evaluator. ≤2GiB/two threads/no spill and 3600 seconds, three repairs max. Save connected name histories including phases never advancing and censored rows; labels separate from features. Preserve exact errors and artifact hashes. This is a working registry-continuation surrogate, not a substitute for future validated molecular/program progression.
+
+## B33 user-directed completion/progression pivot and sponsor-history experiment (2026-11-27)
+
+**Authority and preserved state:** The new attachment explicitly prioritizes broad trial completion and longitudinal phase progression ahead of efficacy/significance, permits inexpensive local embeddings, and requests the existing harness unchanged. Preserve accepted B11–B31 outputs; B31 human review is deferred, not a prerequisite for trial completion. Maximum eight hours from this run's start, $0 new expenditure, reserve 7% weekly usage, conservative at 10%, fail closed if reliable quota information is unavailable. Existing monitor initially returned 75% used. No sealed 2024+ outcomes or new significance values may be read. This is an explicitly changed scientific priority, not a restart or hidden relaxation of old acceptance criteria.
+
+**Frozen first experiment:** Reuse B15 one-NCT rows but project completion fields only, never significance: manifest SHA `11aa4e90dc5c4a0abc4cf469078c82078cf1c3b69520b6371061f5ff40fe1ca2`, development rows SHA `91c5bdc96a9f4fee6d53cd2d884338c614962f1b9ce1a698ad6ba9b883fe2912`. Authenticate B12 manifest SHA `d5372be530387be471b5a70704ee68c0b7926b987ac12b28ec6bcb662ee17b68` and design SHA `8e5e716d9d8dbe0386ef541feb93af6a25a4e53bb14aad62ebd9adc80d3b0a7a`; authenticate full source inventory SHA `a1b318aafc861a6948a53d74fbffabd3694e82aa986d8227ddc14187edea2219` and all used core part hashes before rows. Design-only vs design plus sponsor history on the same labeled NCTs, years 2016–2019, first-public 2005 onward and pre-2020 targets. Training outcomes must be public strictly before fold Jan 1; validation outcomes/reversals strictly before 2024 and after checkpoint. Retain B15 completion/reversal semantics and support gates (100 train, 50 validation, 10 per class); unknowns are unknown. Trial-level cohort is not restricted by complete arm/drug histories beyond inherited recorded-DRUG eligibility. No p/significance projection or results-child source reads.
+
+**Sponsor feature policy:** At target first-public checkpoint, use exact trim/casefold first-public sponsor name, not modern parents/acquisition mappings. Build history from other first-public observable interventional trials, including non-drug trials; count earlier registrations, prior publicly known completed/stopped statuses and ongoing/not-known-terminal workload. Reconstruct statuses from latest eligible historical public version strictly before target date (deterministic version ordering for same-day records), including reversals; never attach final status to old completion dates. History sponsor identity is its first-public identity, with explicit missing/left-truncation caveats. Self and same-day events cannot contribute. Missing sponsor remains unknown; sparse rates use a fixed declared prior, not future/global label statistics. Preserve source keys and latest contributing availability; no status/enrollment of the target after checkpoint as a feature. Efficient event-delta/cumulative/as-of queries rather than a giant target×history join. No universal linkage gate or claim of confirmed drug identity.
+
+**Models/evaluation before viewing B33 scores:** Prevalence and phase-rate baselines, logistic, RF 1,000 trees/min leaf 5/two jobs, HGB 200 iterations/lr .05/15 leaves/min leaf 20/l2=1, fixed seed 42; no exhaustive tuning. Report unweighted probabilities and calibration; any class weighting must be a separately disclosed ranking-only sensitivity, not calibrated probability. Compare pooled phase-aware and phase-specific models if resource permits, with identical validation observations for feature-group deltas. Save per-trial predictions, class support, coverage, AUC/AP for completion and stopping, Brier/log loss, calibration bins, subgroup/phase/year support, and paired uncertainty (fixed seed; sponsor-cluster resampling, explicitly not verified-drug clusters). The previously viewed B15 scores mean these are adaptive development experiments; neither 2018/19 nor the pooled score is a pristine final test. No final test or 0.80 guarantee.
+
+**Execution gates:** Coordinator assigns new standalone module(s), focused leakage/fit tests, ignored fresh outputs and B33 handoff. Builder runs small synthetic and actual-data pilot then full supported comparisons without overwriting old outputs. Memory ≤2 GiB DuckDB, two threads, no spill unless separately justified; cap model compute, save resumable stages. Independent evaluator checks source pins/as-of sponsor examples, exclusion accounting, train-only preprocessing, matched predictions and recomputed metrics, focused/full/harness and deterministic replay where relevant. Three targeted repairs max, exact failures preserved. Acceptance distinguishes code, real-data checks and observed model performance. This does not authorize reclassifying efficacy or confirmed drug progression from uncertain names.
+
 Branch: `leo/giannis` (verified with `git status --short --branch` on 2026-11-23). Existing branch status: clean before work. The prior advancement pipeline and its outputs are preserved.
 
 | ID | Owner | Task and fixed acceptance criteria | State | Evidence / failures / repairs |

@@ -1,2 +1,7 @@
 # Generated, reproducible pilot and scaled datasets; manifests live with outputs.
 data/
+
+# Local layout-review captures; the standalone report and scientific plots are saved.
+visualizations/resource-expansion-2026-11-30-desktop.png
+visualizations/resource-expansion-2026-11-30-desktop-v2.png
+visualizations/resource-expansion-2026-11-30-mobile.png

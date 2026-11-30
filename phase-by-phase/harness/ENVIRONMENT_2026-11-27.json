@@ -1,0 +1,20 @@
+{
+  "observed_date": "2026-11-27",
+  "python": "3.12.6",
+  "system": "Darwin",
+  "machine": "arm64",
+  "packages": {
+    "numpy": "2.3.4",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.17.1",
+    "duckdb": "1.5.5",
+    "pyarrow": "23.0.0",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0",
+    "matplotlib": "3.10.8",
+    "certifi": "2024.8.30"
+  },
+  "requirements_sha256": "9c96e465f619eed4c680984e8d085edb973771a7697b25f5b0defc8a300b1220",
+  "scope": "Coordinator project environment observed after B38 full execution; selected runtime versions, not a complete dependency lockfile."
+}

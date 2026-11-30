@@ -1,5 +1,10 @@
 # Executed findings — 2026-11-19
 
+> **Historical snapshot:** These findings belong to the 2026-11-19
+> current-record pipeline. They are preserved for traceability. For the current
+> historical-version completion and progression summary, begin with
+> [START_HERE.md](START_HERE.md) and [README.md](README.md).
+
 ## Conclusion
 
 The acquisition, cleaning, longitudinal-table, evaluation and reporting pipeline

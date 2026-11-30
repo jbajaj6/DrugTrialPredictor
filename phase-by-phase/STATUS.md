@@ -1,5 +1,10 @@
 # Phase-by-phase implementation status
 
+> **Historical snapshot:** This document describes the 2026-11-19
+> current-record pipeline. For the current historical-version development work,
+> begin with [START_HERE.md](START_HERE.md) and the newest sections of
+> [README.md](README.md).
+
 Updated 2026-11-19 after the full-cohort build. See [RESULTS.md](RESULTS.md)
 for the executed findings and [README.md](README.md) for commands and methods.
 

@@ -1,5 +1,181 @@
 # Leo/Giannis: Phase-by-Phase Drug Trial Prediction
 
+> **Phase-specific graphs:** [completion by Phase 1/2/3, exact scores and
+> separate historical registration reference](visualizations/phase-auc-2026-11-30-v1.html).
+> Independent source/figure checks passed; these plot existing saved scores,
+> not newly trained cross-phase completion models. The clarified next matrix
+> is Phase1→completion of1/2/3, Phase2→completion of2/3, Phase3→completion of3.
+> A new historical trial-pair dataset is being built before those cross-phase
+> fits. Registration is not completion, and missing later trials are not failures.
+
+> **New user-authorized SEC sensitivity:** a separate current-company-identity
+> (retrospective) run has completed for SEC; the combined run is being retried,
+> with the current match flag allowed. Independent SEC numerical replay passed:
+> RF baseline0.669743→SECvalues0.668940; HGB0.671986→0.670770. No ranking gain.
+> This does not overturn the strict historical no-fit decision below. Source
+> gaps, pre-incorporation match counterexamples and original-vintage caveats
+> remain visible. Its first combined attempt stopped after three completed fits
+> when the live usage-reader failed; the monitor is retained and the partial
+> outputs are preserved. Combined scores are pending completed execution and independent
+> numerical checks. See [prospective B45/B46 protocols](harness/TASK_LEDGER.md).
+
+> **Open the full resource-expansion page:** [coverage, added columns, source
+> gaps and actual model comparisons](visualizations/resource-expansion-2026-11-30.html).
+> It retains the independent SEC no-fit decision alongside the completed
+> institution-only policy experiment. The table's generic “Institution / combined”
+> label does **not** mean combined SEC models ran: all six displayed rows are
+> institutional/baseline comparisons, with no expanded SEC predictors.
+
+> **Resource expansion executed (2026-11-30):** 39 annual NIH/NSF sources
+> downloaded (126 MB), 100,243 resource facts organized, and **all 112,938 trial
+> rows retained**. Policy-eligible values cover 18,795 trials and 579 exactly
+> matched sponsor names. See [source tables, choices and gaps](harness/B43_INSTITUTION_COLLECTION.md).
+> NIH2007/2016 are excluded; all16NSFyears remain preserved. Strict original-
+> vintage coverage is zero, so no new strict model was fitted.
+
+> **Full institutional models ran:** 16 fixed RF1,000-tree/HGB200-iteration
+> rolling2016–19 cells, 20,128 matched known validation trials. Independent
+> model replay passed: RF AUC **0.669743 → 0.669887**, HGB **0.671986 → 0.672367**.
+> No clear ranking gain over coverage controls. These are annual-policy/
+> revised-vintage sensitivities, not proven original-asof forecasts. NSF has
+> zero observed training-fold values; do not claim a learned NSF effect.
+> [Actual model evaluation and full metrics](harness/B43_INSTITUTION_MODEL_EVALUATION.md).
+
+> **SEC downloads expanded; strict historical interpretation remains blocked.** All 569 scoped
+> Company Facts URLs were accounted for: 221 compatible responses, 339 absent
+> responses (404), and nine strict schema rejections. There are 36,557 normalized
+> financial facts; eligible assets cover 4,251 trials (pilot: 2,636), and annual
+> R&D covers 2,424 (pilot: 1,047). All 112,938 rows remain. These audit-only
+> features are **not approved strict historical model inputs**: official Form D evidence dates
+> Biosplice's SEC registrant incorporation to 2021, but the current mapping flag
+> links 13 earlier 2014–19 trials to it. Filing-date checks alone do not prevent
+> this entity-timing risk. The separate B46 retrospective sensitivity above is
+> not an approval of strict historical validity.
+> [Acquisition and temporal evidence](harness/B43_SEC_STAGED_EXECUTION.md).
+> Historical sponsor-name provenance
+> also has an explicit source-vintage qualification, not a proven local join
+> defect. See [live state](harness/CURRENT_STATE.md) and [execution ledger](harness/TASK_LEDGER.md).
+
+> Latest whole-suite execution: **978 passed, two known B35 failures**, five
+> warnings. New focused checks and actual model audits are reported separately.
+> The final2024+outcome holdout and frozen text viewer remain untouched.
+
+> **Grader navigation:** Begin with [START_HERE.md](START_HERE.md), then use the
+> [repository map](REPOSITORY_MAP.md) and [reproduction guide](REPRODUCING.md).
+> This README is the detailed reverse-chronological research record and is not
+> intended to be read linearly. The [organization report](ORGANIZATION_REPORT.md)
+> explains the cleanup; the [task ledger](harness/TASK_LEDGER.md) contains exact
+> protocols and independent evaluation evidence.
+
+> **Research priority changed (2026-11-27): completion and progression first.**
+> The current assignment asks whether a trial completes, whether a recorded
+> drug continues to the next phase, and how predictions change with additional
+> historical information. New efficacy/significance work is deferred. Existing
+> accepted data and results remain intact. Broad trial-level completion does
+> not require a fully linked development history. The 0.80 development AUC goal
+> is an aspiration, not an achieved score or permission to change labels.
+> See [research-backed feature priorities](COMPLETION_PROGRESSION_RESEARCH.md),
+> the [current execution state](harness/CURRENT_STATE.md) and
+> [prospective B33–B36 protocols](harness/TASK_LEDGER.md).
+
+## Earlier independently checked development experiments
+
+| Question | Matched comparison | Observed result | Important limit |
+| --- | --- | --- | --- |
+| Trial completion/stopping | Random forest: first-public design → design + dated sponsor history | Pooled ROC-AUC **0.651 → 0.666**, 12,326 labeled 2016–19 validation trials | Brier **0.1637 → 0.1641** worsened; better ranking is not better probability calibration. 8,094 other validation trials remain unknown. |
+| Later same-name next-phase registration | HGB: design → design + earlier registration history | Pooled ROC-AUC **0.675 → 0.689**, 4,750 validation name/phase indices | Stricter component sensitivity: **0.637 → 0.629**. Recorded names are not verified drug programs; absence within three years is not permanent failure. |
+| Free historical issuer finance | Four SEC Company Facts downloads, filing-date-safe selection | 4,127 direct-name candidate trials; 2,636 with eligible cash data | Source staging only; no financial-model improvement demonstrated, and corporate cash is not trial budget. |
+
+Independent evaluators executed tests, authenticated sources/outputs, checked
+chronology and reconstructed metrics: [B33 completion evaluation](harness/B33_INDEPENDENT_EVALUATION.md),
+[B34 progression evaluation](harness/B34_INDEPENDENT_EVALUATION.md),
+[B36 financial-source evaluation](harness/B36_INDEPENDENT_EVALUATION.md).
+The full suite at these checkpoints passed **699 tests** (five existing warnings).
+These are development-adaptive experiments; **none reached 0.80 AUC** and the
+2024+ final outcome holdout remains sealed. Operational-design features and
+historical text are the next separately gated experiment, not completed results.
+
+![Completion AUC and Brier comparisons for fixed random-forest and gradient-boosting models by phase and pooled. Open markers are design only; filled markers add sponsor history.](visualizations/completion-checkpoint.png)
+
+![Same-name progression AUC: broad, cleaner-name and connected-component sensitivities. Historical registration features do not improve every grouping.](visualizations/progression-checkpoint.png)
+
+These figures show point estimates, not uncertainty intervals. Exact values,
+paired uncertainty and coverage are in the task handoffs; their
+[presentation audit](harness/B37_INDEPENDENT_EVALUATION.md) checks all eleven
+displayed comparisons against authenticated aggregates. Underlying records:
+ClinicalTrials.gov; version history: Anamnesis, CC BY-NC 4.0 (citation below).
+
+### What the row counts and scores mean
+
+```text
+4,496,043 historical versions (repeated updates, not independent trials)
+    → 613,411 underlying NCTs in the source
+    → 112,938 eligible first-public recorded-drug development rows (B15)
+    → 68,623 pure Phase 1/2/3 rows for this matched phase experiment
+    → 20,420 checkpoints in validation years 2016–19
+        → 12,326 recorded, timing-eligible completion/stopping labels
+        →  8,094 unknown outcomes: retained in coverage, not failures
+```
+
+The 44,315 mixed/missing/other-phase rows excluded from this particular
+phase-specific experiment are **not deleted from the cleaned dataset**.
+The source still retains every accepted raw/clean record and text. Complete
+Phase1→2→3 links and complete arm data are not eligibility requirements for
+trial completion; 14,373 input rows without arms are retained. Known-label
+selection can still bias performance and must be reported.
+
+Among labeled validation trials, 3,771/4,536 Phase1 trials completed (83.1%),
+3,529/4,855 Phase2 (72.7%), and 2,359/2,935 Phase3 (80.4%). Predicting
+“completed” for everybody would therefore appear accurate **78.4% overall**,
+without distinguishing any successful trial from a stopped one. A single
+constant score has AUC0.50. Our AUC0.666 instead means a completed trial gets
+a higher predicted completion score than a stopped trial about66.6% of the
+time, counting ties halfway, in this observed validation population. It is
+not66.6% accuracy or proof of useful resource-allocation decisions. Report
+calibration, stopped-class average precision, uncertainty and coverage too.
+
+**Blocked operations/text experiment:** the data auditor rejected B35A v1 because
+endpoint ACTUAL-status indicators were in its feature list. Those v1 model
+scores are not accepted or displayed as improvements here. Repair2 removes
+the state indicators and masks non-planned endpoint metadata, but repair3
+still leaves a Python helper-name collision. **At that B35 checkpoint, tests were
+755 passed / 2 failed**; the 2026-11-30 organization baseline is **760 passed /
+the same 2 failures**. The older 699-pass accepted checkpoint above also does not
+describe the current branch-wide suite. No repaired operations model or text
+model has run. The three-repair cap is exhausted; extra repair authority has
+been requested, not assumed. Accepted inputs and original text remain intact.
+[Timing finding](harness/B35_DATA_AUDIT.md),
+[independently reproduced blocker](harness/B35_INDEPENDENT_EVALUATION.md).
+
+An independent B38 run is broadening completion to all112,938 inherited trial
+rows using accepted design/sponsor features and dated SEC finance. It does
+not import or repair B35, fit text, or bypass its readiness gate. Its broader
+population must not be compared to the pure-phase AUC as if only features
+changed. No B38 performance is accepted yet.
+
+The [observed runtime versions](harness/ENVIRONMENT_2026-11-27.json) record
+Python3.12.6 and the actual scientific packages used in the coordinator
+environment. This is not a complete dependency lockfile; saved estimators,
+input/code hashes, fixed seeds, exact training keys and replay checks remain
+necessary. Reinstalling broad version ranges alone does not promise bitwise
+reproduction on another machine.
+
+```text
+Pinned historical versions → first-public trial design + strictly earlier history
+                              ↓
+                     dated training rows
+                              ↓
+                    train-only preprocessing
+                              ↓
+                 fixed logistic / RF / boosting
+                              ↓
+              later development-year predictions
+                              ↓
+          independent metrics, calibration, timing audits
+
+Future target statuses → labels only; never loop back into trial inputs.
+```
+
 > **Data-source switch (2026-11-25):** The primary pipeline is moving to the
 > [Anamnesis Clinical Trials Version History](https://huggingface.co/datasets/anamnesis-data/clinical_trials_history)
 > dataset. Terminal access is authenticated and the complete pinned release
@@ -320,6 +496,17 @@ targets; missing results are unknown. Month-only dates retain their precision.
 The development holdout remains sealed until the feature code and settings are
 frozen. The dataset is CC BY-NC 4.0; cite Anamnesis Data and attribute the
 underlying records to ClinicalTrials.gov.
+
+Dataset citation (from the pinned release card):
+
+```bibtex
+@misc{clinical_trials_history_2026,
+  title  = {Clinical Trials Version History},
+  author = {{Anamnesis Data}},
+  year   = {2026},
+  url    = {https://huggingface.co/datasets/anamnesis-data/clinical_trials_history}
+}
+```
 
 ## Drug-level Phase 1/2 to Phase 3 linkage (B18, 2026-11-25)
 

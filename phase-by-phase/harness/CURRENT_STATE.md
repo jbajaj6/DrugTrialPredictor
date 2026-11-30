@@ -1,12 +1,262 @@
 # Current verified project state
 
-Last meaningful checkpoint: **B31 repaired v2 accepted, 2026-11-27**.
-Scientific-code checkpoint: Git commit `245d800` on `leo/giannis`.
-H32 adds recovery instructions only; it does not change that scientific state.
-Its [independent policy/harness review](H32_INDEPENDENT_EVALUATION.md) passed;
-the state/policy files are now required by the harness entry point.
+## Git/checkpoint recovery — 2026-11-30
 
-## Final objective and remaining route
+User requests push to leo/giannis then finish SEC under current-identity B46
+amendment; other authorized completion work continues. Fresh full suite exit1:
+978passed/2sameknownB35failures/5warnings in73.82s. No B35skip orrepair.
+SEC16fits exit0 and independent numerical replay remain accepted evidence.
+Combined v1 stopped after3completedfits when live usage reader's AppServer
+request failed; fourth worker terminated through unchanged fail-closed logic.
+No owned training processes remained. Supervisorattempt2 recordedfailedexit1;
+partialv1preserved. Fresh unchanged monitor read recovered18%USED, saved
+`data/processed/b46_supervisor_2026-11-30_v1/recovered_usage_read_retry1.json`.
+Independent fresh-v2 execution recovery approval requested; no quota bypass.
+B45repair1 source/model gate now independently PASS; decision SHA
+`bdfa9782f2d04c3b2794806e21e46d380a6794885595154b0a3be788e3ddd594`.
+No B45real fit yet. Prioritize P1→P3 when execution starts, then other5cells.
+This section supersedes interim running/pending text below; no duplicate run.
+
+## Active continuation: phase completion matrix and retrospective SEC sensitivity
+
+User clarified six primary completion tasks at first-public phase checkpoints:
+P1→ownP1/laterP2/laterP3;P2→ownP2/laterP3;P3→ownP3. B45 builder is implementing
+the authenticated pair/label dataset and synthetic checks; **no new cross-phase
+completion score exists yet**. No later target trial/unreported outcome is
+automatically a failure. Inputs remain index design+strict dated sponsor only;
+earlier/later phases can overlap. Target first later linked trial(s), not the
+eventual best outcome. Link identity remains recorded-name candidate only.
+
+B44 phase graphs executed and independently accepted/authenticated against20saved rows;
+26focused tests passed independently. New
+[phase score page](../visualizations/phase-auc-2026-11-30-v1.html) distinguishes
+own-trial completion from B34's historical registration-only task. Both PNGs
+visually inspected; browser390px has no horizontal overflow and both images
+load. No source/model change or holdout read. Final independent presentation
+PASS is recorded in [B44 evaluation](B44_INDEPENDENT_EVALUATION.md).
+
+User now explicitly permits current-company match flags despite timing concern.
+B46 prospective amendment authorizes **retrospective/current-identity only**
+SEC/combined fits after separate independent execution approval; old strict
+FAIL_TEMPORAL_IDENTITY_NO_FITS JSON remains unchanged. No B40 engineering
+repair, ID coercion, alias override, incomplete-source relabeling or leakage-
+free claim. Independent engineering-only B46approvals verified (65focusedchecks);
+unchanged B40SECmodels completed exit0/394.55s under supervisor
+B46_RETROSPECTIVE_SEC_MODELS attempt1, logged at
+`data/processed/b46_supervisor_2026-11-30_v1/sec_attempt1.log`.
+Independent retrospective-only numerical replay passed16models/776hashes/
+540subgroups/180paired differences; RFbaseline.669743→SECvalues.668940,
+HGB.671986→.670770 (no ranking gain). Original strict decision unchanged.
+Unchanged B43 combined models are actually running, supervisorattempt2/task
+B46_RETROSPECTIVE_COMBINED_MODELS, log `combined_attempt1.log` besideSEC log;
+no combined score yet. New outputs use
+existing-safe b40_b46_current_identity_models_* / b43_b46_current_identity_*
+paths. Existing monitor latest15%weeklyUSED (~85%remaining), reserve enforced.
+Questions do not cancel or pause unrelated active authorized work. B45 full
+data build exited0/23.54s with68623purephase indices,70813targetNCTs including
+1438registered2020–23, zero oldB26candidate replay differences. All24primary
+fold cells meet frozen support; component2016P1→P3has92trainindices and stays
+notestimable. P1→P3primary validation known-index counts302/272/190/160,
+not independent drugs (2016has17linkedcomponents). Data/label/model-code
+review pending; no B45fit yet. Prioritize P1→P3thenother5cells after gate.
+
+## Latest source expansion checkpoint 2026-11-30
+
+**Final handoff:** [full resource coverage page](../visualizations/resource-expansion-2026-11-30.html)
+generated exit0, with6actual institutional/baseline comparison rows. Independent
+actual-page accuracy check passed:5manifest bindings, audit hash, all counts
+and6metric rows agree with source outputs and parsed HTML. Report SHA
+`74d300a78b610d824afc9d25fecc4bd75204eccc17597acc29a7816fc52fe563`.
+Desktop1440px/mobile390px DOM checks show no page-level horizontal overflow;
+resource-page captures are separate from frozen text captures. The existing
+text viewer and examples output hashes still match their accepted manifest.
+The generic report table label “Institution / combined” refers here only to
+institutional comparisons; **no expanded SEC or combined model exists**.
+
+Independent final SEC decision is **FAIL_TEMPORAL_IDENTITY_NO_FITS**:
+`data/processed/b43_sec_final_audit_2026-11-30_v1/decision.json`, SHA
+`b93973e8153e2ce717fbd370629b4ba0dc72c1f3ff9a123e12c9e1e7d1f6a9cb`.
+Reviewer authenticated3763used raw bodies and reproduced all112938feature
+rows, mapping, needs and selected financial facts; engineering partial-data
+checks pass, but model acceptance does not. See
+[independent source/feature evaluation](B43_RESOURCE_INDEPENDENT_EVALUATION.md).
+4252trials have at least one eligible financial value, from158CIKs. Candidate
+identity research is incomplete (15290unattempted candidate metadata), so this
+is not maximum/full SEC coverage. Institution policy-only execution remains
+numerically accepted, but strict original-vintage coverage0 and NSFtraining
+observations0 mean no strict or learned NSF effect is demonstrated.
+
+**Next bounded work requires direction:** reopen the exhausted SEC safety
+repair scope to establish timestamped legal/predecessor identity and as-of
+mapping flags, validate any supported source-schema normalization, then rerun
+independent gates before full SEC/combined fits. Do not silently fourth-repair
+B40, discard counterexamples, drop the flag, tune from current scores or
+access final holdout. All sources, failed attempts and accepted artifacts are
+preserved. No commit/push requested or made this turn.
+
+**Final acquisition checkpoint:** staged SEC v2 exited0 in278.31s; 569 scoped
+Company Facts URLs accounted for (221 compatible,339404,9 strict schema
+rejections),36557 normalized facts. Source/acquisition completeness remains
+FALSE; identity review also incomplete. Audit-only features retain112938rows,
+4251with assets and2424with annual R&D. Official Form D confirms Biosplice
+registrant incorporation2021, while frozen mapping emits `sec_mapped=1` for13
+2014–19targets. Expanded SEC/combined fits are BLOCKED, not scores or pending
+routine execution. No new model has used these SEC features. Frozen B40 and
+all exhausted repair budgets are preserved. Independent final gate and the
+full coverage page are recorded above. Fullsuite916passed/2knownB35failures/
+5warnings in71.93s;29reportfixtures and43staged-source checks passed separately.
+
+**Latest verified execution:** institution-only policy models completed16new
+cells exit0 in327.96s, independently replayed all16models/342hashes/534subgroups/
+180paired differences; the existing supervisor records accepted NUMERICAL
+POLICY-ONLY execution, not universal historical validity. RF .669743→.669887;
+HGB .671986→.672367. Strict0skipped; NSFtraining support0. See
+[actual model evaluation](B43_INSTITUTION_MODEL_EVALUATION.md). No clear ranking
+gain. Historical sponsor-name normalization remains qualified: literal archive
+matches today's official first-version UI; original name/CIK continuity is not
+established, and no blanket baseline invalidation is justified yet.
+
+**Earlier continuation checkpoints below are historical, superseded by the
+final acquisition checkpoint above and the independent decisions.**
+
+SECstagedv1stoppedonstringCIKschema mismatch; strict rejectedunknown preserved.
+Prospectively approved neworchestratorrepair1 isolates only independent bad
+sources in freshv2, not a B40code repair. 599resolvedCIKs/569datedneededCIKs,
+3532verifiedmetadata; full18822candidate research incomplete. No expanded SEC/
+combinedmodels allowed before unresolved `sec_mapped` future-entity audit.
+Source downloads continue; no sourcecomplete claim. B40/B41/B35 budgets remain
+exhausted. Latest fullsuite895passed/twoexistingB35failures; reportfixtures19+
+and new sourceorchestrator43focused checks are separate, not a green fullsuite.
+
+**Current continuation:** working-context SEC acquisition is genuinely running
+(>1900cached official responses), not four-company-only anymore, but no new
+source/model acceptance yet. Institutional raw acquisition completed39annual
+sources/126132926bytes, FY2003–18. B43's new direct-table adapter reached its
+three-repair limit: failed NIHyear2007reconciliation and2016missingIDs remain
+unapproved; unchanged code is salvaging verified source years. All raw files
+and failed outputs are preserved. No source-year failure removes trial rows.
+The new institutional/combined model runner passes independent code/synthetic
+review; actual source/feature approval and real fits are still pending. The
+new dedicated coverage report passed15independent fixture checks, not yet a
+real-data/browser pass. Original B40/B41/B35 repair budgets remain exhausted.
+
+**Earlier execution update:** the original B40/B41 builders finished and are
+awaiting evaluation, not running unattended. B40 final repair3 passes32focused
+tests and retains112938rows, but only inherited four-company coverage; B41
+passes42focusedtests with zero acquired resource facts. Both exhausted their
+recorded repair budgets. No expanded-source/model result is accepted.
+
+User now requests real expanded acquisition, independent reviews, full SEC and
+institution RF/HGB comparisons and a coverage page. [Current protocol](TASK_LEDGER.md)
+resumes unchanged B40 in the working authorized coordinator network context;
+a separately recorded official-year-table acquisition route addresses NIH/NSF
+source discovery without modifying B41 or resetting its budget. B43 introduces
+the requested institutional and combined comparisons, with strict and annual-
+policy sensitivity separated. B42 viewer/screenshots are frozen. New code,
+source/feature gates and fits remain to be executed, not assumed successful.
+
+Use the sponsor-first/year-first route: 112,938 target rows → 12,687 raw sponsor
+names (industry subset 45,957 rows/4,356 names) → evidence-backed entity IDs →
+needed entity-years → cached separate facts → bounded DuckDB dated joins.
+Company Facts returns an issuer's history once; it is not queried per trial or
+year. Exact checkpoint dates still gate filing availability within each year.
+B40 must continue to full rolling development predictions after source gates;
+B41 independently prepares NIH funding and higher-education R&D, not models.
+
+The [NIH funding and expanded SEC/R&D mapping proposal](NIH_SEC_EXPANSION_2026-11-30.md)
+and [baseline hashes](NIH_SEC_EXPANSION_2026-11-30.json) are saved locally.
+At that earlier proposal checkpoint no expanded acquisition, joins or new model
+run had occurred. Reuse authenticated
+B38's 112,938 rows; 12,687 raw sponsor names are not verified institutions.
+R&D already has 1,047 observed trial rows within the four-company pilot.
+Next route: organization identity/release-date audit, bounded NIH/SEC pilot,
+independent checks, then wider acquisition and separately frozen model ablations.
+No SEC plugin is currently callable; the official free API is the proposed
+fallback, with no new paid-service permission. B35 remains blocked.
+
+Reconciliation: the [final B38 evaluation](B38_INDEPENDENT_EVALUATION.md) confirms
+the complete 2016–19 development experiment passed independent checks (20,128
+known validation labels; HGB design+sponsor AUC0.671986, plus finance0.672956).
+Older pending-B38 paragraphs below are historical interim state, superseded by
+that evaluation; they do not invalidate its immutable outputs. Latest recorded
+whole-suite status is ORG1:760passed/two existing B35 failures. The last Git
+commit remains d457fa0; this mapping checkpoint creates no new commit.
+
+## Earlier recorded checkpoints
+
+Last meaningful checkpoint: **B33/B34 independently accepted, 2026-11-27**.
+Last pushed policy checkpoint: Git commit `d457fa0` on `leo/giannis`.
+Current B33–B36 code/results are local pending the final branch checkpoint.
+The [H32 policy/harness review](H32_INDEPENDENT_EVALUATION.md) remains valid;
+the state/policy files are required by the harness entry point.
+
+## Current user direction (2026-11-27, prospective amendment)
+
+The new attached assignment prioritizes **completion and phase progression**,
+independent of efficacy, with a development ROC-AUC aspiration of 0.80 for each
+task (not a guaranteed result or permission to change labels). Broad completion
+models must not require fully connected drug histories. Significance review is
+deferred; B31 remains accepted and preserved but is not the active bottleneck.
+Local low-cost text experiments are permitted; MeMo/memory training and paid
+services are not. Runtime cap eight hours, additional expenditure $0, weekly
+reserve 7%, conservative mode at 10%; unreliable usage monitoring pauses model
+work. Existing supervisor monitor returned 75% used before this run's launch.
+
+Accepted: B33 completion+sponsor and B34 registry-name progression passed
+independent evaluation and their supervisor attempts are accepted. B36 SEC source
+pilot is independently accepted for financial-source staging (four issuer
+downloads; 4,127 mapped candidate targets, 2,636 with eligible historical cash).
+See [B36 evaluation](B36_INDEPENDENT_EVALUATION.md); no financial model or trial
+budget claim. B35A v1 finished fitting but is **not scientifically acceptable**:
+the independent data auditor found ACTUAL primary-completion type indicators
+in the operations allowlist (409 targets, five inconsistent future dates).
+Coordinator recorded safety repair2/3: remove endpoint-type/estimated-state
+predictors and mask all non-ESTIMATED endpoint-derived flags/precision to
+unknown; preserve raw metadata and all rows. v1 was formally rejected in the
+supervisor. The retry exhausted repair3 on nullable metadata normalization and
+still has `UnboundLocalError` (helper `upper` shadowed by a local bound variable);
+two focused failures remain. **B35 operations/text is blocked; no more repairs
+or text fitting are authorized under that budget.** Do not bypass it by naming
+a new task. Fresh v2 model runs did not start and no repaired scores exist.
+Builder is recording exact failed checks/handoff. [Audit](B35_DATA_AUDIT.md),
+[repair protocol](TASK_LEDGER.md#b35a-safety-rejection-and-targeted-repair2-2026-11-27).
+Latest successful quota check:80% used,7% reserve; live CLI remains monitored.
+
+Independent next route, prospectively recorded: B38 broadens completion to all
+112,938 inherited drug rows (including mixed/missing/other phases) using only
+accepted B33 design/sponsor and B36 dated finance, with a coverage-only control.
+It must not import/repair B35, fit text or reuse rejected operational features.
+Compare broad-trained models on matched pure-phase validation IDs separately
+from the broader full-population score. B38 does not reset B35's repair budget;
+project-wide tests remain red until separately authorized B35 recovery.
+Its112,938-row feature build passed source/synthetic checks (22,923no-arm,
+4,404missingphase); nested quota failures prevented the worker's first pilot.
+Coordinator's permitted live reader succeeded82%used and ran unchanged
+fixed2016 pilot with internal monitoring enabled:exit0,67.291seconds,seven
+saved cells,5,588validation labels. [Execution continuation](B38_BROAD_COMPLETION_FINANCE.md).
+Independent pilot review is pending before fullfouryears; no accepted B38
+performance yet. Final B38 code-review fullsuite755pass/2knownB35failures.
+See task-specific handoffs and the ledger for exact pins and dispositions.
+
+Verified development results: B33 pooled random-forest AUC 0.6513 → 0.6655
+with sponsor history, but Brier 0.1637 → 0.1641 (worse); HGB ranking likewise
+improved without probability-accuracy gain. 12,326 labeled validation trials,
+8,094 unknown. B34 HGB design+history AUC 0.6890 on 4,750 validation name/phase
+indices, but 0.6291 under connected-component sensitivity; it predicts a later
+same-name registry entry, not confirmed clinical drug advancement. Neither
+reached 0.80. [B33 evaluation](B33_INDEPENDENT_EVALUATION.md),
+[B34 evaluation](B34_INDEPENDENT_EVALUATION.md).
+
+Active route: reuse B15 completion-only rows → augment historical sponsor
+experience/workload and operational design → matched rolling completion
+comparisons; in parallel inspect B26 for defensible registry-continuation
+targets without claiming verified drugs or permanent failure. Progression,
+same-stage completion and eventual efficacy remain separate tasks. Old model
+scores have been seen, so new experiments are development-adaptive, not
+pristine preregistered validation. No current-state amendment invalidates the
+accepted data or resets prior repairs.
+
+## Prior scientific objective and preserved route
 
 Determine whether design, sponsor history and already-available earlier-phase
 evidence improve prediction of phase-specific completion and reported primary
@@ -17,8 +267,9 @@ effect and FDA approval are different targets, not interchangeable labels.
 Remaining route: define and audit endpoint adjudication and drug-identity
 verification → assess eligible time/group-disjoint label support → preregister
 supported feature/model comparisons → evaluate on development data → freeze
-and use the final holdout only under existing gates. No NLP/embedding work is
-currently authorized by the local execution contract.
+and use the final holdout only under existing gates. This preserved route is
+superseded in priority by the amendment above, including its authorization for
+separately recorded inexpensive historical-text experiments.
 
 ## Completed work and evidence
 
@@ -55,12 +306,12 @@ documented in the [README](../README.md); B31 did not rerun them.
 
 ## Execution position and next dependencies
 
-No scientific task is running at this checkpoint. B31 supervisor task is
+B31 is no longer the active scientific route. Its supervisor task is
 accepted in the local ignored [state database](../data/processed/b31_supervisor_2026-11-27_v1/state.sqlite).
 Accepted local [reviewer casebook](../data/processed/b31_full_2026-11-27_v2/reviewer/casebook.html)
 is ready; raw/local artifacts are not included in GitHub.
 
-Next uncompleted work: prespecify a two-independent-human-reviewer endpoint
+Deferred significance work: prespecify a two-independent-human-reviewer endpoint
 correspondence/adjudication rubric, disagreement reconciliation and provenance
 requirements; then conduct review. Separately establish a defensible identity
 policy and verification evidence. Neither an agent's agreement nor identical
