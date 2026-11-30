@@ -1,5 +1,575 @@
 # Task ledger
 
+### Immediate push checkpoint, independently accepted first full batch
+
+User says push immediately, without waiting for unfinished work. No more
+repair/check launches for B53 at this checkpoint: repair2 not implemented,
+initial frozen code remains independently FAIL/no real-model approval.
+Five core runs, B49 acquisition/features/models, B52 real data build and
+B53 comparisons remain pending; preserve these explicit boundaries.
+
+First full B48 reference/all recovery numerical review actually exited0.
+Postfit79.499s:297outputhashes,24models,32reports,8aggregates,161008saved
+probability rows reproduced; train-only preprocessing, baseline, metrics,
+bootstrap and diagnostics pass. No reviewer refits/HTTP/holdout reads.
+Evidence SHA1976baddae2857ec9900569cc5243253ec0ca8f75d0acc8d670ab3e3a4892da0;
+recovery evidenceceb457492b89d5525e6c745312db3626907d510c3cf05ba57a5314a3349f5c6f.
+All18originalcells byte-identical, six new2019only; cumulative716.85s.
+Completedmanifest2b5cb23ebad7ef7ca37dc504bbaef557906b73610f985c11a3f11925c6784bc0.
+Baseline-reuse approvalb6cde309b86d7e163a44401dae72d2310c3395abd1d609be1b18105b0d25a41d.
+Accepted20,126validation rows:15,748completed/4,378stopped. Design→sponsor
+AUC:logistic.64301447→.65411555, RF.66567897→.68319253,
+HGB.65684152→.68300963. These do not establish other-cohort/resource/prior
+performance or final-holdout validity. Models/data remain ignored locally.
+
+### B53 optional runner: independent gate failure, bounded repair2
+
+Before any real B53 fit or source approval, independent final29tests passed
+14.08s but the actual approval-gate adversary failed exit1. Known author
+identities `prior_phase_models_b53.py`, its path/module-qualified forms,
+and `prior_phase_public_b52.py` were accepted as independent evaluators.
+Failure evidence SHA78ce80487df099278fe50dd2782621c0ed9d2afb53f8c26d75663a2d1dc9caa7
+is preserved in `b50_b53_code_review_2026-11-30_v1/evidence.json`.
+No actual data, HTTP or model fit occurred in that probe. B48 completed model
+source/execution is unaffected.
+
+Authorize targeted B53-only repair: canonicalize known author filename,
+filesystem-path and dotted-module identities, reject them both at prefit and
+baseline numerical-reuse gates, and add end-to-end regression fixtures while
+retaining genuine named independent reviewers. Do not change B48/B52,
+features, labels, settings, cohorts, timing, or acceptance criteria. Carry
+forward B52 repair1: this uses shared extension repair2/3, not a reset budget.
+Builder owns only B53 module/tests/handoff. Independent rerun and exact final
+hashes are required before any B53 real-data approval; keep prior FAIL.
+
+### B48 execution recovery and branch push — 2026-11-30
+
+**Actual retry completed:** supervised attempt9 exited0, wrapper140.136291041s;
+helper cumulative716.852991083s. Final manifest has24fits/18reused/6new.
+Original model source/freeze unchanged; final independent numerical replay
+requested, not yet accepted. Exact frozen staged focused suite:209passed,
+exit0/42.18s. Credential-pattern/scope scan passed25Python/Markdown files;
+no data/model artifacts staged. `git diff --cached --check` passed.
+
+**Retry launched after independent approval.** Main focused recovery/B52
+checks: 50 passed, exit0/193.22s. Additional B48/B49/B47/B53 checks: 157
+passed, exit0/33.59s (before the final B53 two-fixture addition). Final B53
+builder freeze separately passed 29 tests/15.27s; no real B53 model was run.
+Independent recovery review: 50 tests passed/150.99s; 18 completed cells,
+eight saved baseline probabilities and 13 tamper/invalid-clock rejections
+passed. Exact resume gate SHA
+`94a1c1c338c6603ca25059b843b9b13ed976a266c291d5b74257973ed4cb9a32`.
+
+Actual execution retry1 uses the SAME task, attempt_id9/number2, process
+group12588, `reference_all_core_attempt2.log`. Command:
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=phase-by-phase/src:phase-by-phase/harness .venv/bin/python -u \
+  phase-by-phase/harness/resume_b48_checkpoint.py \
+  --data phase-by-phase/data/processed/b48_data_full_2026-11-30_v3 \
+  --approval phase-by-phase/data/processed/b50_core_replay_2026-11-30_v1/full_v3_prefit_decision.json \
+  --recovery-approval phase-by-phase/data/processed/b50_core_replay_2026-11-30_v1/resume_prefit_decision.json \
+  --out phase-by-phase/data/processed/b48_reference_all_core_models_2026-11-30_v1 \
+  --archive phase-by-phase/data/processed/b48_reference_all_interrupted_archive_2026-11-30_v1
+```
+
+The supervising deterministic wrapper checks live usage before launch,
+records command/PID/log/attempt, caps remaining runtime at3012.310338542s,
+and records exit. It does not redundantly poll quota while the unchanged
+inner B48 guard already does so. Fresh launch usage35%USED. Actual cell log
+already confirms three new2019 fits completed; final completion and numerical
+acceptance still pending at this checkpoint.
+
+User authorizes retry, then commit/push to `leo/giannis`, not main.
+First full core task `B48_REFERENCE_ALL_CORE_MODELS`, attempt_id 8, failed
+after 587.6896614580182 seconds: outer supervisor monitor raised
+`GateError('App Server rate-limit response timed out')`, terminated its own
+process group, and recorded child exit -15 (wrapper exit 241). Only the first
+of six sequential full runs started. This is an execution-monitor failure,
+not a data defect or poor-score-triggered model adjustment.
+
+Independent immutable snapshot authenticated all 18 completed 2016–18 cell
+manifests/outputs, original freeze, and eight baseline prediction files.
+One interrupted 2019 logistic cell and five missing cells remain. Resume
+through the new `resume_b48_checkpoint.py`, after its exact independently
+bound approval. Preserve all completed bytes; move only incomplete work into
+a fresh recoverable archive. Carry forward the original elapsed time and
+3,600-second cap. The original B48 source, model settings, folds, outcomes,
+mandatory per-worker live usage/disk checks and scientific repair budget
+are unchanged. Avoid the redundant outer quota poll that caused the first
+interruption; the original inner guard remains mandatory. This is execution
+retry1, not a new scientific task or reset repair allowance.
+
+Fresh unchanged live usage read exited0 with 34% weekly USED; disk27GiB.
+Focused recovery/B52 tests and independent resume replay have been invoked,
+but currently await unusually slow Python dependency reads; no execution
+approval or resumed fit is yet claimed. B49 written plan gate permits at
+most five new HTTP targets; full acquisition/fits still require actual pilot
+review. B52 repair1 independent46tests plus11boundary checks PASS; prior
+source rejection remains preserved. Update final outcomes before push.
+
+### Active full core runs and B52 targeted repair1
+
+B48final53tests mainPASS14.00s. Independent fullv3replay passes106source/
+34outputhashes,112938keys,1472713pre2024statusrows,24foldfiles and all24
+cohort/year/outcome definitions. Six-fit pilot exit0/56.808s, independent
+serialized-model/probability/preprocessing/metric/interval replayPASS6.975s,
+104hashes/400keyedpredictionrows. This50validation-row pilot is executable
+evidence, not a meaningful general performance estimate. Worker pickles refer
+to__main__.canonical_features; independent fresh-process exact-hash function
+alias successfully reproduces them. Document this portability limitation;
+do not silently change the frozen model code or refit for presentation.
+
+Fullcoregatee285c677e23325beb9cdcd3ce333fd903443f8bf0aa73f756959ffd636de3c7b
+authorizes all/pure123,reference/unknown_zero/three_year,2016–19,design and
+design+sponsor only. Actual sequential six-run batch launched; reference/all
+first, thenreference/pure123,unknown_zero/all,pure123,three_year/all,pure123.
+Eachrun24fits, ownsupervisortask/3600scap/liveusage/8GiBfloor; finalscores need
+independent saved-output replay. B49/B52 not included in this coregate.
+
+B52initial33tests mainPASS3.91s; independent33PASS9.52s, but adversarialSQL
+reveals2failures BEFORE any actualpilot. scoped_clean projects same-key,
+wrong-date childpayload before raising; unknownDRUG/BIOLOGICAL cointerventions
+are excluded from the candidate count and can incorrectly give oneingredient
+whole-arm credit. ExplicitFAIL source_evidence SHA
+7be1d9986b90bef1550e6bd4ff66fd783918ce1712db13fe211f5d431a593949.
+Authorize targeted B52repair1/3: raise BEFOREprojection, retain date inallowed
+semijoin keys; conservative alltherapeutic/unknown cointervention guard with
+explicit reasons and regressionfixtures. Keepalltargetrows/text; no own/future
+payload, label/model/timing-choice change or oldtaskreset. Independentboundary
+rerun required before actualpilot. B53 optionalmodelrunner separatefile under
+construction, imports frozenB48, no baseline refits; xz3storageprospectively
+authorized for newmodels only, not alteration of existing model artifacts.
+
+### B49 final bounded repair3 executed, acquisition still awaiting review
+
+Repair2 (unexecutedintermediate) adds immutable freshsuccess body+metadata
+and before/afterjournal/404record evidence. Finalrepair3 adds directional/
+campus conflict guards and generic biomedical-sector token exclusions.
+Actualv2WesternMichigan→EasternMichigan andAXIM→AM/ZZ→Z counterexamples
+establish why contextually sensible typo matching differs from these merges.
+Thresholds unchanged; plausible minor corporate variants retained asprobable.
+Mainfinal58testsPASS2.97s; v3plan exit0/149.570s, all112938keys,
+543exact/737probable/11407unknown SECnames;1259neededCIKs,217cachedbodies,
+300known404,742missinghistories. Institution counts are5136exact/1730probable
+ANNUALassociations, not unique organization counts. B49repairbudget3/3used.
+Independent exhaustive finalcandidate assertions pass, awaiting actualprocess
+exit and written5requestpilotpermission; no HTTP yet. Anyunresolved failure
+blocksresources ratherthan resetting repairbudget or stoppingunaffectedcore.
+
+### B52 authorized earlier-public evidence extension (before new scores)
+
+User explicitly asks to add earlier-public drug information for Phase2 and
+Phase3 forecasts after main clarified it was not in the pooled baseline.
+Implement a SEPARATE optional extension, not a rewrite/resumption of B45 or
+the now-frozen B48base. Phase2target uses eligible priorPhase1; Phase3target
+uses eligible priorPhase1/Phase2. Retain all112938targetkeys and bothall/pure123
+cohorts; no linked-evidence or arm-presence inclusion gate. Otherphase targets
+and unresolvedlinks retain explicit missing/unavailable earlier-evidence
+features. Preserve phase-specific summaries and underlying selected trials,
+arms/interventions/links/results/text with provenance for inspection/laterNLP.
+
+Use source-supported historical drug-name/armrole links; distinguish candidate
+name associations from verified activeingredient/indication identity. No
+postcheckpoint aliases/currentchemicalapproval/maxphase annotations. Exclude
+selfNCT; preserve unresolved/control/combination reasons and never credit
+oneingredient with a wholecombination outcome. Do not require sameformulation;
+retain regimen/condition variability rather than falsely claiming identical
+clinicalprograms. Selected earlierrecord is the latest nonobsolete whole
+record strictly public before checkpoint, highestversion tie; verify drug
+association still exists there. No stale/retracted results carriedforward.
+
+Materialize allowed earlierNCT/version/date keys before projecting any
+results; no own-targetresults or2024+status/results. Dated first-public
+target design remains unchanged. Stagger/yearpartition joins using2GiB,
+2threads,0spill; cache deduplicated selected childversions once with mapping
+to targetkeys. Separate numeric features by priorphase: eligibletrial/arm/
+regimen/design/status/enrollment summaries and structured primaryoutcome/
+analysis/pvalue reporting. No mixing numerical outcomes across incompatible
+units or invented direction/efficacy grades. SAE rates only from unambiguous
+arm-level total affected/at-risk denominators; no summing repeated eventtypes.
+Missing results are unknown, not failure. Preserve text without embedding or
+NLP in this task; enumerate schema-driven unavailable metrics honestly.
+
+B52builder owns new prior_phase_public_b52.py/tests/handoff and freshignored
+b52outputs only; frozenB48must not change during itsfits. Standalone extension
+runner may reuse hash-pinned B48model/metric/cohort/outcome helpers, with its
+own named-independent gate, source/model/test hashes and cancellableworker.
+Compare with/without priorfeatures on SAMEeligibleNCTs using fixedlogistic,
+RF1000,HGB200 and2016–19folds; reuse saved baseline predictions where possible.
+Resource-plus-prior comparison only after independentB49approval; do not let
+resources block the core extension. Realpilot/fulldata, independent audit and
+max3repairs required before modelclaims. Oldbudgets/stoppedtasks unchanged;
+no newHTTP, paidmodel calls, newefficacylabels or Gitpush authorized by this
+addition. Coordinator executes actual commands, not builder self-approval.
+
+### User-added pure-phase pooled sensitivity, before any new model score
+
+User also requests the approximately68000-row cut. Add exactly68623 inherited
+purePHASE1/PHASE2/PHASE3 rows as a SECOND POOLED model cohort alongside112938
+broad rows. Do not replace the fullcleanedfeatures/resources or resume old
+phase-specific tasks. Freeze all/pure123 cohort selection; apply to both
+training and validation fold keys before eligible-label selection, and require
+named independent approved_cohorts in fit gate/worker freeze. No new outcome,
+linkage, resource-presence or arm exclusion. Add commonpure123 saved-prediction
+diagnostics so broad-trained versus restricted-trained performance can be
+compared on the same pure-phase validation population; overall scores on
+different populations are not an apples-to-apples training improvement.
+
+This is a prospective user scientific addition, not another timing repair or
+reset of B48repair1. New code/policy hashes require freshv3pilot/full replay;
+allv1/v2artifacts remain immutable. No newclassifier fit/score has been run.
+User additionally asked whether same-drug earlier trials enter the pooled
+features: main clarified NOT automatically; current inputs are ownfirstpublic
+design, dated sponsorhistory and eligible resource amounts. Rich same-drug
+earlier-phase arm/result aggregation is a separate layer, not silently added
+in response to a question. No extra rawhistorical download needed for it now.
+
+### B48 real replay and targeted timing repair1/3
+
+Main actual pilot task exit0/7.865941s:750keys/10793pre2024statusversions,
+29undatedversions counted with keys only. Reference pilot lacks support
+(24validation labels/1negative); unknown-zero pilot has50validation23/27.
+Do not represent this pilot as reference-model validation. Main full task
+exit0/15.674438s (adapter13.188794s):all112938keys,1472713pre2024statusversions,
+8257undatedkey-only,22923missingarm records,178385candidate-nameauditrows.
+Sponsor-history replay exactly matches accepted B33/B38 cumulative history.
+Currentv1 outcome totals:55761completed/15337stopped/41840referenceunknown;
+unknown-zero assigns57177zeros total;3year29419positive/71123zero/12396unknown.
+These are executed counts, not accepted model performance; no fits ran.
+
+Independent resource_auditor confirms B48prefitFAIL: initialRECRUITING record,
+same-checkpoint-day newerWITHDRAWN version, thenlaterCOMPLETED is incorrectly
+referencepositive because knownterminal checks only exact initialversion.
+Pilot has no demonstrated affectedrecord, but a code defect blocks all fits.
+Authorize targeted repair1/3: conservative day-level all-version terminal
+availability atcheckpoint and actualSQL adversarial fixtures; preserve all
+other scientific rules/old outputs and rerun freshpilot/full artifacts.
+
+### B49 actual plan and targeted repair1 pending independent disposition
+
+Disposition received: FAIL. Independent actual exhaustive replay exit0/97.061629s
+reproduces automatic decisions and verifies14outputs,3533cachedSECbodies,
+annual inventories and actual hash-join EXPLAINs. Additional exact personal-name
+matches show a general organizational-context defect, not merely a typo issue.
+Authorize repair1/3 for BOTH exact/probable SEC associations: require same-CIK
+official organizational context/alias evidence; retain rejected candidates and
+explicit unknown reason. No blanket OTHER-sponsor ban or stricter spelling
+threshold. Latest user explicitly accepts small spelling differences when
+context makes the association sensible. Lifespan/Renovo are unresolved name-only
+risks, not proven false matches. Preserve v1 plan; require fresh v2 and review.
+
+Cache-only plan supervisor B49_RESOURCE_PLAN attempt1 exited0; manifest
+c7261be43c4a51231265b5d6c9987291345f8ae52e6d1b0799470edef6fcc477.
+Retained112938 keys; company-name decisions581exact/744probable/11362unknown,
+1303neededCIKs,225cachedbodies/326known404/752missingneededhistories. These
+are candidate/source-demand counts, not accepted financial coverage.
+Actual hash-join EXPLAINs retained. Main executed29focused synthetic tests,
+exit0/2.25s; standalone success is not real matching approval.
+
+B50 independent review found unsupported personal-name association: sponsor
+Zhu Weiming (OTHER; NCT01820247/NCT02044952/NCT04160325) matched SEC1975386
+ZHOU WEIMING, similarity.956522/margin.173913, shared token Weiming but
+different surname and no official alias evidence. Hold acquisition/model
+approval. Authorize only targeted B49 matching-control repair1/3 after explicit
+independent disposition; preserve v1 artifacts. Additional generic-name
+counterexamples remain under independent review. Do not change scientific
+targets or thresholds in response to coverage; continue unaffected B48 work.
+
+### B48 baseline clarification before any model score
+
+Report both trainingprevalence and trainingphase-category-rate reference
+predictions (unseen/missingcategory fallback totrainingprevalence). This adds
+no tunedclassifier or changedtarget: it checks whether pooledphase gains merely
+reflect differentphase completionrates. No disease-area baseline is fabricated
+from unversionedMeSH. These simplebenchmarks use only each outcome's eligible
+traininglabels and report samevalidationNCTs/metrics, not validationclassrates.
+
+### B49 explicit institution evidence exceptions (before new coverage/scores)
+
+Coordinator read actual cached officialHTML text, not just agentclaims:
+MDAndersonhistory says1988namechangedtoTheUniversityofTexasM.D.AndersonCancer
+Center; WashUofficialschoolhistory saysformed1891/asMedicalDepartmentof
+WashingtonUniversity; officialMGHpage says teachinghospitalofHarvardMedical
+School. Verified underlyingbodypaths/hashlinks remain in oldidentityresearch
+and newB49evidencerecords; oldresearchstates unchanged.
+
+Authorize NEW B49probable association exceptions only where exactsource/FY
+entity/nameboundary independentlychecks: MDAnderson abbreviated sponsor to
+reportedNIH578407/NSF003657 directinstitution alias (not Orlando10005241);
+WashingtonUniversitySchoolMedicine toNIH9083901/NSF002520 school-to-university
+RESOURCE PROXY; MGHdirectNIH4907701 retained, optionalNSFHarvard002155
+teaching-affiliation RESOURCE PROXY only (noHarvardNIHsubstitution). Proxy
+relationships/currentevidence are retrospective assumptions, not verified
+historical legalidentity or proof sponsors controlled those resources. Must
+mark relationship/evidence/assumption, require reportingboundaryexists and
+no competing acceptedentity per source/FY/metric, select ratherthan sumparent/
+child. B50 independentlychecks proposedIDs/fullsourcebounds beforefeature
+approval. NoKimmel403bypass or unsupportedotheraffiliation authorized.
+
+### B48 cohort-type audit clarification (before new scores)
+
+Read-only B38study_typeprojection counts108534INTERVENTIONAL,
+4015OBSERVATIONAL and389EXPANDED_ACCESS (112938total). Preserve allkeys under
+the user-authorized all-trials cohort; do not pretend all112938areinterventional
+or literalJai cohort. Add study-type breakdown/knownlabelcoverage and
+interventional-only diagnostic metrics from the samepredictions, not another
+outcome-driven fit/cohortselection. Expandedaccess isnot a randomizedtrial;
+interpret itscompletion separately. JaioriginalSQLfiltersfinalstatusesand
+INTERVENTIONAL; unknownzero and retainedotherstudytypes are explicit changes.
+
+### B48/B49 prospective boundary and matching details (before new scores)
+
+B48three-year target is PUBLIC DOCUMENTATION by the3calendar-year anniversary,
+not retrospectively dated biological completion. Horizon uses pandascalendar
+DateOffset(years=3), including leapdayclamping, and must be strictlybefore the
+foldobservationcutoff. A validCOMPLETED label publicstrictlyaftercheckpoint
+and on/beforeanniversary is1, provided no invalidating reversal is known by
+that anniversary. Otherwise a mature, structurally valid ongoing/stopped/no
+completionrecord is0 =no documentedcompletionwithinwindow. Invalid date/source
+or contradictory/reopened records known by anniversary remainunknown forC,
+not automaticallynegative. Post-anniversarychanges do not rewrite what was
+documented at the anniversary. Reference uses its normalfoldcutoffreversals;
+unknownzero retains allunknown-as-assumed0 flags. Never forecast outcomes
+alreadyknown atcheckpoint as freshsuccesses. Preserve boundaryfixtures and
+unknownreasons. These rules precede reading new modelperformance/counts.
+
+B49matcher thresholds frozen beforecoverage: exactrecorded/cachedsupportedalias
+candidateuniqueness required; probable legal/punctuation/standarduniversity
+abbreviation canonical equivalence OR character similarity>=.94 with>=.08margin
+over secondbest distinctentity, plus shared distinctive token length>=4 and
+catalogfrequency<=16. Generic/control/conflicting/multientitycases excluded.
+Canonicalequivalence still requires meaningfuldistinctiveevidence andunique
+entity, not genericname or3lettercollision. Institutioncandidatepartitions are
+source+FY, not conflatedparent/hospitalidentity. No unsupportedaffiliations.
+Exactname meansrecordednameagreement, not historicallegalidentityverification.
+Fullcandidate/decision/provenance/rejectiontables required forindependentaudit.
+
+B49interface: manifestkindB49_resources, exact_features.parquet and
+exact_probable_features.parquet, exactly112938B38KEYS, numeric b49_* allowlist
+in feature_groups exact/exact_probable, output_sha256 andinput_keys_sha256;
+retrospectiveidentity/institutionpolicytrue, verifiedoriginalvintagefalse.
+No outcome columns in resourceoutputs. B50auditor binds finalB48/B49versions.
+
+## B48–B50: authorized unified all-trials execution (2026-11-30)
+
+Latest user explicitly authorizes implementation/full harness execution after
+the stop and subsequent planning. Resume ONLY the new unified all-trials track;
+leave B45/B47 phase analyses, outputs, source modules and interrupted runs
+unchanged. No Gitpush requested this turn. Coordinator owns shared state and
+new `all-trials/README.md`; all source work stays within this directory per
+AGENTS. Preserve root Jai pipeline and every prior source/report read-only.
+
+Scientific amendment recorded before new scores: all112938 inherited B38
+first-public2005–19 DRUG-trial keys, allphase categories retained, oneNCTrow,
+no link/arm/resource requirement. Existing B38/B43/B46 development scores have
+already been seen; this is development-adaptive, not a fresh preregistration
+or finaltest. Predict own-trial completion, not drug efficacy/advancement.
+Jai's actual feature/SQL/config files are read-only references. Reuse accepted
+all-interventional B33 sponsor cumulative history; it already includes nondrug
+trials. Derive priorfinished=completed+stopped, firsttrial from priorregistered,
+and smoothed stoprate with fixed Beta(1,1) rather than future-pooled2015prior.
+Report the deviation from Jai's smoothing5 and outcome-end-date filtering.
+Reuse historical design columns and add compatible first-version Jai inputs
+only with exact version/date provenance; missing unavailable fields remain
+unknown and feature-parity gaps must be enumerated. No current-text NLP work.
+
+Three fixed outcomes, separately named/evaluated: (1) confirmed completion vs
+TERMINATED/WITHDRAWN, unresolved excluded only from fitting/scoring;
+(2) user-authorized pessimistic sensitivity: unknown at the split's observation
+cutoff assigned0, preserving original reason/assumption; never call assumed
+negatives confirmed stopping; (3) documented completion within3calendar years
+of first-public checkpoint, complete follow-up required at each trainingcutoff
+and evaluationcutoff. Fixed2024-01-01exclusive outcome firewall; never project
+2024+statuses/results, even during audits. Training2016–19rollingJan1cuts;
+only historical known labels forreference; maturity required for3yearoutcome.
+Unknownzero training uses thatfold's cutoff, validation fixedpre2024; explicitly
+report unequal observation time/label drift, not a validated biological failure
+estimand. Invalid/contradictory source records have explicit audit reason;
+under allunknownzero sensitivity they remain visibly assumed, never silently
+corrected. Original label columns remain separate from experiment labels.
+
+B48 builder owns ONLY new `src/phase_by_phase/all_trials_b48.py`, dedicated
+tests and `harness/B48_ALL_TRIALS.md`, plus freshignored b48_* outputs.
+Implement authenticated data adapter, first-public featureparity report,
+named-independent hashbound prefit gate and sequential cancellablemodelworker.
+Main executespilot/full commands after focused tests; no self-approval.
+Input grants broader historical projections only with key/date filters before
+outcome projection; no phase/linkage restriction or new rawdata download.
+Exact112938keys retained in fullcleanedfeatures; labels/maturity cause explicit
+fold-specific exclusions, not deletion. Knownmissing values stay missing in
+predictors. No targetNCT/date/outcome/linkage/match-audit metadata predictors.
+
+Fixed models: logisticC1/max_iter1000/seed42, RF1000/minleaf5/sqrt/seed42/jobs2,
+HGB200/lr.05/leaves15/minleaf20/L2=1/noearlystopping/seed42. Train-only numeric
+median/missingflags/scaling and unknown-safe onehot. Base prevalence reference
+reported. Feature ladder: historicaldesign, +Jai-style datedsponsorhistory,
++exact resourcevalues/coverage, +exact-or-probable resources. Freeze groups,
+inputs/folds/settings/approval/code before fits. No tuning or selecting target
+definition from highest AUC. Scores on the sameeligibleNCTs within each outcome;
+ROC-AUC, APbothclasses with honest labels, Brier/logloss/calibration, year/
+phase breakdowns, sponsorcluster uncertainty and confirmed-subset diagnostics.
+Audit candidate-name/NCTtrain-validation overlap; purged sensitivity may be
+reported if feasible, no false claim that shared sponsorhistory is leakage
+when explicitly historical. Finalholdout remains sealed.
+
+B49 resourcebuilder owns ONLY new `src/phase_by_phase/all_trials_resources_b49.py`,
+dedicatedtests, `harness/B49_RESOURCE_EXPANSION.md` and freshignored b49_*.
+New authorized architecture: sponsor/year scoped probabilistic crosswalk from
+cached officialSEC/currentnames/formernames and annualinstitution entities;
+reuse verified bodyhashes/facts/annualsources, query missing histories only for
+newly accepted neededCIKs. No18kmetadata blanket crawl. This follows the user's
+new probable-association scientific amendment, NOT a fourth repair/relabel of
+frozen B40/B41. Old budgets/strict rejections remain unchanged. The newtrack
+may normalize valid decimalstring CIKs only with exactrequestedID agreement,
+documenting this new adapter decision and negativefixtures; no rejected old
+body promoted inside oldmanifests. Allnew bodies in freshcache, serial<=2req/s,
+identifiedcontact/verifiedTLS/cacheprovenance/access-stop respect/no paidAPI.
+
+Exact and probable crosswalks remain separate source tables. Probable requires
+distinctive name evidence, unique bestcandidate with frozenhighsimilarity/
+margin criteria, ambiguity/generic/control exclusions; official supported
+parent/hospital affiliations are proxies, not identical legalentities. Record
+allcandidates/confidence/method/source/rawname/entity/relationship and accepted
+exceptions with reasons. Currentidentity is explicitly retrospective;
+userpermits it, not strict original-asof identity. Financial values still
+filed strictlybeforecheckpoint; fiscalyear never replaces publication date.
+Institution annual-policy/revised-vintage branch remains clearly qualified,
+no proven originalvintage or NSFlearnedeffect claim without support. No adding
+parent+child totals twice; NIHawards and university R&D remain distinct.
+Missing/companyprivate/source404/schema/ambiguous stay unknown, never0amount.
+Produce acceptedcounts, matchedtrials/organizations, newdownloads, originalvs
+expandedcoverage, all112938keys and lineage; finaleligiblefuture/provenance
+checks and sampled independent false-match review required before use.
+
+B50 independentevaluator owns only `harness/B50_ALL_TRIALS_EVALUATION.md`
+and ignored b50_* scripts/evidence/decisions, authors no B48/B49source.
+Verify inputs/labels/history/phasecounts/matching, executedfocused tests and
+realpilot/full replays. Issue named independent-prefit decisions only bound
+to exactdata/code/test/resource hashes; postfit independently replay saved
+models/probabilities/metrics/folds. Failures have exact evidence and max3repair
+rounds per B48/B49task; new IDs do not reset old budgets. Standalone correctness
+is separate from realdata correctness and predictiveperformance.
+
+Use existing supervisor APIs, separate b48/b49execution DBs, live usage guard
+(latest23%weeklyUSED),7%reserve/conservative10%remaining,<=3600spertask/$0,
+2threads/worker and8GiBfree-disk floor. Stagger largefits/download/joins;
+no rebuild of harness or paid/nestedLLM calls. Updateonly affectedstate from
+verifiedcurrentcheckpoint. Do not resume other interrupted research tasks.
+
+## Explicit user stop (2026-11-30)
+
+User requestedstop; no further implementation/review/modeling/push authorized.
+Interrupted activeB47builder/auditor andB46numericalevaluator. Read-onlyprocess
+inventory resolved exactownedgroups66992(B45remainingwrapper/worker),72556
+(B46v2audit),73692(B47focusedtests). SIGTERM stoppedfirsttwo; thirdhadalready
+exited, yielding benignProcessLookupError onthatlasttarget. Follow-upinventory
+confirmed no matchingworkers. B45supervisorattempt2 markedinterrupted,exit-15;
+partialfilespreserved. No deletes or new Gitpush. B46combined32fits wrapper
+exit0/915.092152s, manifest75dc830297bd20d63fe445d04891104ff6915d8a36d91e44bf62323489aafe9c,
+but independentreviewinterrupted/notaccepted. Fullsuitebeforestop:996passed,
+2knownB35failures,5warnings/139.39s; B47finalrepair acceptancepending.
+P1P3/SEConly acceptedresults preserved. Lastremotecheckpointd25c69b;
+laterdocs/sourcechangeslocal. Resume only onnewuserdirection.
+
+### B47 targeted presentation repair1/3 (2026-11-30)
+
+Independent focused18tests pass, but review identifies validintegerAUC1
+sent to Matplotlib cmap as lookupindex rather than normalized1.0. Current
+intended model metrics arefloats and unaffected; acceptance stillrequires
+correct mapping for every accepted numeric score. Authorize casttofloat
+beforecolormap and actualpatchcolor integer1/float1.0 regression only. No
+metrics/model/source/criteria change. Independently rerun focusedtests and
+inspect eventualactualPNG. Initialwhole-suite run began beforethisrepair;
+distinguish its version from finalfocused checks or rerunfullsuite afterfix.
+
+## B47: present the six completion comparisons without changing models
+
+Bounded follow-through on the user's phase-score graph request: a new
+read-only report authenticates the two B45 model manifests, their freezes and
+the single approvedv3data manifest before displaying existing saved scores.
+No fitting, label projection, source join or model/source-code edit. Builder
+owns only `src/phase_by_phase/completion_matrix_report_b47.py`, its dedicated
+test and `harness/B47_COMPLETION_MATRIX_REPORT.md`. Main/independent evaluator
+will inspect generated figures/page; builder cannot declare acceptance.
+
+Use fresh `visualizations/phase-completion-matrix-2026-11-30-v1` HTML/JSON/PNG
+outputs, preserve B42/B44/old source reports. Two fixed RF/HGB upper-triangle
+panels with directly labeled values and a0–1AUC scale; lower triangle is
+notasked, not0. Exact primary and separate component/year tables include
+indices/pairs/components/foldyears and available grouped intervals. Explain
+conditional future-linked known completion, candidate identities, no final
+holdout and AUCnotaccuracy. Do not compare unequal-fold pooled sensitivities
+as matched. Missing/incomplete/tampered input fails closed; no invented scores.
+Authenticate source outputhashes and all displayed metrics; independent
+tests+real-artifact/page/figure inspection required before acceptance. Standard
+scientific figures, not inline visualization or new interactive application.
+At most3targetedrepairs for this bounded renderer; no B43 budget reset.
+
+## B45 priority postfit accepted; B46 SEC supervisor accepted (2026-11-30)
+
+P1→P3 wrapper exit0/86.572644s,14fits. Independent reviewer actual replay
+exit0/9.624151834s authenticates158datahashes+145model-outputhashes,
+14serializedmodels, exacttraining-only preprocessing/keys/weights and3216
+savedpredictions,14foldmetrics+4aggregates and every200draw clusteredinterval.
+See[B45evaluation](B45_INDEPENDENT_EVALUATION.md) for exactreplaycommand.
+Evidence `b45_independent_postfit_review_2026-11-30_v1/evidence_b45_p1p3_models_2026-11-30_v1.json`
+SHA2963cb522e39e0d4609c9802b2f03ba127f4dc9ac3a7f004886e54075dbb4f90;
+modelmanifest e2757fdbefe3099e22c8dee3fed19b741b0ce75b43a28bb6c4972ca95e613c1c.
+PrimaryRF.5773008663/HGB.5311968197,924indices/963pairs/59components;
+component2017–19onlyRF.5439573990/HGB.5377286035,622indices/645pairs/45groups.
+2016component mandatoryskip remains. No parameter/cohort selection follows.
+
+Existing `supervisor.py ... evaluate B45_P1P3_COMPLETION_MODELS 1
+--evaluator resource_models_b43 --verdict accept --evidence <above>` exit0.
+B46_RETROSPECTIVE_SEC_MODELS attempt1 likewise accepted with independently
+bound `b46_model_review_2026-11-30_v1/sec_evidence.json`, exit0. Supervisor
+acceptance means qualified numerical execution only, not prospective/strict
+scientific readiness. Combinedv2 andremaining5cells stillrunning, notaccepted.
+
+### B45 remaining-cell resource clearance (2026-11-30)
+
+Priority P1→P3 wrapper exit0:14fits/86.572644seconds; independent postfit
+replay underway. No new tuning follows its scores. Read-only resource check:
+20GiB free disk, memory_pressure reports30%system-wide free, active B46 worker
+RSS199392KiB. Frozen remaining B45 folds have at most8738known training pairs.
+Coordinator clears one additional sequential2thread B45 worker alongside
+the2thread B46worker (8logicalCPUs), not80parallelfits. Existing8GiBdisk and
+livequota/runtime guards remain. Execute all remaining5cells unchanged in a
+fresh directory; no dependency on the direction of P1→P3performance. This
+revises only the resource schedule, not cohort/model/acceptance criteria.
+
+## Git push completed; authorized runs resumed (2026-11-30)
+
+`git push origin HEAD:refs/heads/leo/giannis` exit0 advanced remote
+d457fa0→d25c69b. `git rev-list --left-right --count HEAD...@{u}` exit0:0/0.
+No main/force write, raw data or credentials uploaded. Reviewer appendix
+arriving after staging remains an honest follow-up change, not an amend.
+
+B46 combined execution retry1/3 launched freshv2 under decision SHA
+4ad7f17a8adb19df541b9ee48d8523021f27af44b686b7cddd624a6d35025646;
+supervisor attempt_id3, same B46_RETROSPECTIVE_COMBINED_MODELS task,
+log `data/processed/b46_supervisor_2026-11-30_v1/combined_attempt2.log`.
+Unchanged command from original protocol substitutes only fresh-v2 output
+and explicitly bound retry approval. Live usage19%USED; monitor unchanged.
+
+B45 priority command actually launched (not a plan):
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=phase-by-phase/src OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 \
+ .venv/bin/python -u -m phase_by_phase.cross_phase_completion_b45 --stage models \
+ --data phase-by-phase/data/processed/b45_data_full_2026-11-30_v3 \
+ --approval phase-by-phase/data/processed/b45_independent_approval_2026-11-30_v1/decision.json \
+ --cells p1p3 --out phase-by-phase/data/processed/b45_p1p3_models_2026-11-30_v1
+```
+
+Own supervisor `b45_supervisor_2026-11-30_v1/state.sqlite`, task
+B45_P1P3_COMPLETION_MODELS attempt_id1; `p1p3_attempt1.log` records exact
+stdout/stderr. Independent postfit review assigned, not waived by prefit PASS.
+Both bounded deterministic wrappers have3650s timeout, existing workers3600s
+cap/live usage guard. Machine8GiB,2threads per run; disk20GiB above8GiBfloor.
+Remaining5B45cells wait for resource clearance. Neither run accepted yet.
+
 ## Requested Git checkpoint and B46 execution recovery (2026-11-30)
 
 Latest user explicitly requests push then finish SEC/new comparisons on current

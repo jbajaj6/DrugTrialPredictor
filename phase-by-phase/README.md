@@ -1,12 +1,46 @@
 # Leo/Giannis: Phase-by-Phase Drug Trial Prediction
 
+> **Latest pushed checkpoint:** the first pooled all-trials confirmed-outcome
+> batch completed and passed independent numerical replay. On20,126 known
+> validation outcomes, RF AUC design0.6657→+sponsor0.6832; boosting0.6568→0.6830.
+> Five other core batches, expanded resource downloads/fits and the actual
+> earlier-phase evidence build remain unfinished. The optional earlier-evidence
+> runner has an unresolved approval-gate review failure and must not fit real
+> data yet. See the [explicit completed/pending list](all-trials/README.md).
+> This is an incomplete checkpoint on `leo/giannis`, not main or final results.
+
+> **Current execution: separate pooled all-trials analysis.** Compare112938
+> broad records with68623 purePhase1/2/3 records; confirmedcompletion,
+> unknown-as-zero and3year documentation are distinct targets. Historical
+> trial-data replay and independent audits have run; new pooled model results
+> are not yet accepted. Phase2/3 earlier-public evidence is an additional
+> separately audited layer. See the [all-trials explanation and live status](all-trials/README.md).
+> Older "running" descriptions below refer to historical checkpoints: B45/B47
+> and earlier interrupted work remain stopped, not silently resumed.
+
+> **New Phase 1 → Phase 3 completion result:** 14 actual fits completed;
+> independent serialized-model/prediction/metric replay passed. Primary
+> rolling2016–19 validation: **RF AUC0.5773; boosting0.5312**,924 distinct
+> Phase1 indices,963 target pairs and59 linked components. Clustered95%
+> intervals are wide: RF[0.3359,0.6045], boosting[0.2259,0.5422]. This is weak
+> ranking evidence, not57.7%accuracy or a demonstrated drug-success forecast.
+> The question is completion **conditional on an observed candidate-linked
+> later Phase3 trial with a known outcome**, not the probability of reaching
+> Phase3. Inputs are first-public Phase1 design+strictly dated sponsor history;
+> no future target designs/results enter predictors. The stricter component
+> sensitivity has only2017–19 (2016 lacks support): RF0.5440/boosting0.5377,
+>622indices; its pooled result is not a matched four-year comparison. The
+> other five completion cells are running unchanged, not selected based on
+> this score. [Independent evidence](harness/B45_INDEPENDENT_EVALUATION.md).
+
 > **Phase-specific graphs:** [completion by Phase 1/2/3, exact scores and
 > separate historical registration reference](visualizations/phase-auc-2026-11-30-v1.html).
 > Independent source/figure checks passed; these plot existing saved scores,
 > not newly trained cross-phase completion models. The clarified next matrix
 > is Phase1→completion of1/2/3, Phase2→completion of2/3, Phase3→completion of3.
-> A new historical trial-pair dataset is being built before those cross-phase
-> fits. Registration is not completion, and missing later trials are not failures.
+> The new historical trial-pair dataset is built and independently approved;
+> Phase1→Phase3 is verified above and the other five cells are running.
+> Registration is not completion, and missing later trials are not failures.
 
 > **New user-authorized SEC sensitivity:** a separate current-company-identity
 > (retrospective) run has completed for SEC; the combined run is being retried,

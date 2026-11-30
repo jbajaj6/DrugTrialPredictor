@@ -154,6 +154,17 @@ combined audit will use a fresh review-script version and record its exact
 approval, output, code and script hashes. Final combined numerical acceptance
 remains pending a completed retry and independent replay.
 
+Retry1 preparation subsequently passed, exit0, under the unchanged prospective
+B46 section. The independent retry-only approval is
+[combined_retry1_approval.json](../data/processed/b46_current_identity_approval_2026-11-30_v1/combined_retry1_approval.json),
+SHA-256 `4ad7f17a8adb19df541b9ee48d8523021f27af44b686b7cddd624a6d35025646`.
+Its permitted output is the fresh combined v2 directory. The separate
+[retry review script](../data/processed/b46_model_review_2026-11-30_v2/audit.py)
+was derived through a reviewed diff: only approval/output routing and reuse of
+the completed immutable SEC evidence changed; numerical criteria are identical.
+Its `prepare` stage again opened no new model output or outcome columns. This
+is preparation, not acceptance of the running retry or its scores.
+
 ## Required interpretation limits
 
 - All13known pre2021 BioSplice mapping counterexamples remain under the

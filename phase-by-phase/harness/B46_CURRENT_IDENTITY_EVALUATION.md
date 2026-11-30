@@ -133,3 +133,65 @@ spending effect, complete NIH-year normalization, clinical efficacy, financial
 causality, strict leakage-free historical validity or prospective deployment
 validity may be claimed. The structured-trials skill's scientific-amendment
 rule determined this separation and preservation of the original strict fail.
+
+## Execution recovery: combined retry 1, unchanged science and monitoring
+
+The first combined attempt stopped with exit 1 after three completed cells
+and a fourth in flight. Independently inspected the actual
+[failure log](../data/processed/b46_supervisor_2026-11-30_v1/combined_attempt1.log),
+SHA-256 `c87ca60d454ce0667a67d8c9d0f6acd68abce286401bbe9bd5f6af6df4700da5`.
+The unchanged periodic quota check raised
+`supervisor.GateError: App Server rate-limit request failed` during the fourth
+2016 random-forest combined-policy-values cell. The preceding 30-second
+`TimeoutExpired` was the ordinary worker-poll interval, not the one-hour cap
+or evidence of a failed estimator. The monitor failed closed as intended;
+this log does not establish quota exhaustion or a source/model defect.
+
+A read-only supervisor database query confirmed task
+`B46_RETROSPECTIVE_COMBINED_MODELS`, attempt number 1, status `failed`, exit code
+1. Directory inspection found exactly three completed cell manifests and no
+top-level completion manifest. A narrowly filtered process check found no
+remaining B46 model worker. No partial scores were inspected for this recovery.
+The prior attempt freeze SHA-256 is
+`17d2da38a7bfdf2c237e3b55eb9ea6f915d931ab6cd3ca09ad4aa6c0c9137385`;
+prior usage log SHA-256 is
+`e1221b3cb4a194e372da96b550a2a9ac7a6ba00ad4b5c071f3d7f248d82f1b86`.
+
+Coordinator then saved an actual successful unchanged reader/reserve check
+(exit 0), independently inspected at
+[recovered usage evidence](../data/processed/b46_supervisor_2026-11-30_v1/recovered_usage_read_retry1.json):
+18.0 percent **used**, 10,080-minute weekly window,
+`checked_at=1796074668.486722`, `resets_at=1796669404.0`.
+SHA-256 `4172ceb492586946fe08b20bf40cdb5ee6a9ca36e7b537890d8d192ccc5ed9ca`.
+Reviewer made no quota/network request. This recovered observation is bound
+evidence of resumed reader availability, not a waiver of a fresh live gate at
+launch or later periodic checks. Any new monitoring failure must still stop
+the run; no monitor-disabling or fail-open change is approved.
+
+Applying the structured-trials skill and state-aware recovery rule, approve
+only **execution retry 1/3** with no code, data, cohort, model, feature or
+scientific-criteria change. This does not reset exhausted B40/B41/B35 repair
+budgets. The unchanged runner has no cell-resume API, so it must use fresh
+`data/processed/b43_b46_current_identity_combined_models_2026-11-30_v2`.
+Preserve the failed v1, its freeze, all three completed cells, logs, old
+approvals and original strict no-fit decision. Repeated fixed cells are forced
+execution reruns, never independent replications or permission to select the
+better score. Project-wide runtime, $0, reserve, supervisor and live monitoring
+rules remain unchanged. The user's requested Git checkpoint precedes the new
+execution and is coordinator-owned; this reviewer did not commit or push.
+
+New immutable [combined retry1 approval](../data/processed/b46_current_identity_approval_2026-11-30_v1/combined_retry1_approval.json),
+SHA-256 `4ad7f17a8adb19df541b9ee48d8523021f27af44b686b7cddd624a6d35025646`,
+was accepted by unchanged `resource_models_b43.check_approval` (exit 0).
+That read-only check also verified the failure-log and recovered-usage hashes,
+exact recovered usage fields, unused v2 path, retrospective-only/strict-false
+scope, enabled monitoring and byte-identical original strict decision. Live
+B43/B40 code hashes remained exactly as in the bindings table. No production
+code change occurred, so rerunning unchanged estimator tests or replaying the
+entire source collection was unnecessary for this execution-only retry.
+
+The retry decision retains all original source/institution/code hashes and
+known 13 future-entity flags, nine schema-unknown sources, 15,290 unattempted
+candidate metadata, unproven institutional vintage and zero NSF training-value
+support. Numerical acceptance still requires an independent postfit review;
+strict original-asof approval and source completeness remain FALSE.

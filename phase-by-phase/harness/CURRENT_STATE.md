@@ -1,5 +1,150 @@
 # Current verified project state
 
+## Immediate Git checkpoint requested
+
+User explicitly requests push now without waiting for remaining work.
+First B48 reference/all full run passed independent numerical review:
+24models,297outputhashes,32reports,8aggregates,161008savedprobabilities;
+all18preserved cells and archived interrupted cell unchanged. Validation
+20126known-outcome trials: RF design .66567897 → sponsor .68319253;
+HGB .65684152 → .68300963. Postfit evidence1976badd… and baseline reuse
+decisionb6cde309… saved. Five other core runs remain pending. No B49 HTTP
+pilot/full expansion or B52 real pilot/full build has run. B53 independent
+author-alias gate FAIL stands; repair2 not implemented, no real fit approval.
+Push the explicit incomplete checkpoint, not a claim of completed analysis.
+
+## Latest retry and requested branch push — 2026-11-30
+
+**Retry succeeded.** Supervised attempt9/number2 exited0 after140.136291s;
+the completed artifact has24fits,18preserved and6new. Helper cumulative
+runtime716.852991s remains below the original3,600s cap. Independent final
+numerical replay is now requested; execution success is not yet model-score
+acceptance. All209focused tests against the final staged source passed
+exit0/42.18s. Staged scope/credential-pattern checks passed25Python/Markdown
+files, with no downloaded data, tokens or model files staged. Branch push
+is pending the final documentation/checkpoint review.
+
+User requests retry from the saved checkpoint, then push to `leo/giannis`
+only. Main is unchanged. The first B48 full core task stopped after
+587.689661 seconds because the outer usage-monitor request timed out
+(`GateError: App Server rate-limit response timed out`; child exit -15).
+The original partial output is preserved. Independent hash inspection verified
+all 18 completed 2016–18 model cells and eight saved baseline files; six
+2019 cells remain unfinished. No complete full-run score is accepted.
+
+The live unchanged usage reader subsequently recovered: 34% weekly used.
+Disk is 27 GiB free, above the 8 GiB floor. A separate checkpoint-resume
+helper preserves completed cells, recoverably archives the interrupted cell,
+and retains the original cumulative 3,600-second cap and mandatory inner
+live guard. Independent execution approval is pending actual helper checks;
+the old scientific model source and freeze remain unchanged. Do not bypass
+the guard or claim the pending retry has run.
+
+B49 final plan is independently accepted for a five-request acquisition
+pilot only; no full acquisition or resource fit is approved yet. B52 repair1
+passed 46 independent tests and 11 additional boundary checks; this permits
+its real data pilot, not model claims. New local test/replay processes are
+currently slow during Python dependency reads; preserve exact exit evidence.
+The earlier stopped B45/B46/B47 tasks remain stopped. The sections below are
+historical checkpoints, not assertions that those old jobs are running now.
+
+## Latest user additions and execution position
+
+User requests second68623pureP1/P2/P3 pooledcohort alongside112938broad,
+thenexplicitly authorizes prior-publicPhase1 evidenceforPhase2 andPhase1/2
+forPhase3. B48basecohortcode nowfrozen eecb31…/tests01044…; main53testsPASS
+14.00s. B48v3pilot/full historicaldatareplays exited0/12.717s and15.781s;
+independentfinalbinding/pilotfitgate pending. B48timingrepair1 maintained;
+independentrepairedv2raw-source/design/status/labels/folds replay passed,
+v2acceptedDATAONLY/notmodels. Newcohortprotocoltasks inheritoldrepairhistory.
+No newpooledmodel fit hasrun. B52separateearlier-evidencebuilder readsfull
+existinghistoricalsourcepool; B48codewillnotchange duringfits. Both targets
+andunresolvedlinks retained; no own/future results orstaleresultcarryforward.
+
+B49v1/v2actualmatches independentlyrejected; finalrepair3 addsdirection/campus
+andgenericbiomedical-sector controls alongside repair1organizationalcontext
+andrepair2immutablefreshsource/journallineage. Main58testsPASS2.97s; freshv3
+actualcache-onlyplanrunning(supervisorattempt3). No HTTP acquisitionyet;
+no repairsremainafterfinalB49round. Currentbrand/homonymassociationriskstays
+explicit; plausible corporate spellingvariants remainallowed asprobable.
+UnresolvedfinalB49failure blocksresources,notunaffectedcore/B52work.
+
+User requests a comprehensive plain-English explanation ofdata/cleaning/
+checkpointinputs/cohortcomparison/actualscores/limitations; expandall-trials
+README andfinalresponse afteractualresults, never presentplansasscores.
+EarlierstoppedB45/B46/B47runs remainuntouched; noGitpushrequested.
+
+## New all-trials track authorized — 2026-11-30
+
+Latest execution checkpoint: B49 cache-only plan exit0, but independent B50
+actual decision replay rejected organizational identity acceptance for bare
+personal SEC filers (including exact personal names). No acquisition/model
+approval. Targeted repair1/3 adds same-CIK official organizational context;
+minor spelling variation remains allowed as probable when context supports it,
+per latest user clarification. All v1 outputs preserved. Actual plan retained
+112938keys and identified752missing needed company histories before repair;
+not accepted numeric coverage. B48 focused33tests pass exit0/8.11s on visible
+initial test version; builder final freeze/handoff pending, no fits yet.
+Live lastquota25%USED; disk13GiBfree/8GiBfloor. B49 main29tests passed2.25s;
+supervisor8tests passed1.66s. Old B35 failures remain unchanged.
+
+User now authorizes full implementation/execution of the separately planned
+all-trials track:112938keys, pooledphases/no linkage requirement, Jai-style
+historical sponsorbackground plus expanded company/institution resources with
+explicit probable associations. B48/B49builders and B50independent evaluation
+use prospective ledger scopes. Earlierstop remains in force for B45/B47 and
+other interrupted work; do not resume them. All olddatasets/source modules/
+phaseoutputs preserved. Reuse accepted all-interventional B33 sponsorhistory,
+not rebuild. Three separate outcome experiments: confirmedreference,
+unknownzero sensitivity,3year documentedcompletion. Livequota23%USED; disk17GiB.
+No newalltrialcode/data/fit accepted yet. Currentoldfullsuite996pass/2knownB35
+failures is not a green suite or a newexperiment result.
+
+## USER REQUESTED STOP — 2026-11-30
+
+All active work halted at the user's explicit request. Interrupted builder,
+presentation reviewer and combined-model evaluator. Verified task process
+groups66992(B45remaining) and72556(B46numericalaudit) terminated; B47focused
+test group73692 already exited before termination, and final process inventory
+shows no matching task workers. Saved partial outputs preserved, not deleted.
+B45remaining supervisorattempt2 recordedinterrupted_unreviewed,exit-15.
+B46combinedv2 finished32fits exit0/915.092152s beforestop; its independent
+numericalreview was interrupted, so no combined acceptance/finalpage claimed.
+P1→P3 and SEC-only numerical acceptances remain valid. Fullsuite observed
+996passed/2knownB35failures/5warnings in139.39s before finalB47repair review;
+not a final-repair acceptance. B47realreport not rendered/accepted. Last pushed
+commit remainsd25c69b onleo/giannis; subsequent updates local/unpushed. Do not
+resume, launch checks or push without a new user request.
+
+## B45 priority result accepted numerically — 2026-11-30
+
+P1→P3 actual14fits exit0/86.572644s; independent replay exit0/9.624152s
+authenticates158data+145model-outputhashes,14models and3216savedpredictions,
+allfold/aggregateweightedmetrics and200componentbootstrapdraws. Evidence
+SHA2963cb522e39e0d4609c9802b2f03ba127f4dc9ac3a7f004886e54075dbb4f90;
+manifest e2757fdbefe3099e22c8dee3fed19b741b0ce75b43a28bb6c4972ca95e613c1c.
+SupervisorP1P3attempt1 accepted. Primary2016–19RF.577301/HGB.531197,
+924indices/963pairs/59components; broad uncertainty. Component2017–19only
+RF.543957/HGB.537729,622indices/645pairs/45components. Conditional observed
+linked-known target completion, not advancement/efficacy/verified identity.
+Remaining5cells actually running unchanged, supervisorattempt_id2, output
+`b45_remaining_models_2026-11-30_v1`, log `remaining_attempt1.log`; code
+resource guards retained. CombinedB46v2 running; SECsupervisorattempt1 now
+accepted numerically under retrospective-only scope. No finalholdout use.
+
+## Pushed checkpoint and resumed execution — 2026-11-30
+
+Commit `d25c69b` pushed successfully to `origin/leo/giannis`; subsequent
+ahead/behind check is0/0. Main unchanged; ignored data and credentials excluded.
+B46 fresh combinedv2 now actually running under independent retry1 approval
+`4ad7f17a8adb19df541b9ee48d8523021f27af44b686b7cddd624a6d35025646`,
+same supervisor task, attempt_id3, `combined_attempt2.log`. Original partialv1
+and strict rejection preserved. B45 priority P1→P3 actually launched against
+approvedv3 data, own supervisor task B45_P1P3_COMPLETION_MODELS attempt_id1,
+`p1p3_attempt1.log`. Both retain live monitor and2thread workers; fresh quota
+19%USED, disk20GiB free. Neither in-progress run is accepted performance.
+This supersedes earlier pending-launch descriptions without rewriting history.
+
 ## Git/checkpoint recovery — 2026-11-30
 
 User requests push to leo/giannis then finish SEC under current-identity B46

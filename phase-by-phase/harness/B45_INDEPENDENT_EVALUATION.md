@@ -1,10 +1,12 @@
 # B45 independent data and prefit evaluation
 
-## Current checkpoint: PASS_REAL_DATA_CHECKS for data and repaired prefit code
+## Current checkpoint: PASS_REAL_DATA_CHECKS for priority P1→P3 fitted outputs
 
 The final v3 data, repaired model-code/test versions and explicit independent
 prefit decision below supersede the initial model-gate failure. This approves
-fixed, bounded execution only; actual B45 model results have not been accepted.
+fixed, bounded execution. The priority P1→P3 numerical outputs now pass the
+independent postfit replay recorded below. Remaining five cells are not yet
+numerically accepted.
 The initial failure/repair1 record remains preserved below.
 
 Reviewer `resource_models_b43` did not author B45. Scope is the six conditional
@@ -185,3 +187,87 @@ No real B45 fit, network request, paid call, source/model implementation edit
 or final-holdout projection was performed by this reviewer. Actual fitted
 models, probabilities, metrics and grouped uncertainty require subsequent
 independent numerical evaluation; this prefit pass is not that result verdict.
+
+## Priority P1→P3 independent postfit PASS
+
+Read-only supervisor query:
+
+```sh
+sqlite3 -readonly phase-by-phase/data/processed/b45_supervisor_2026-11-30_v1/state.sqlite 'SELECT id,task_id,number,strategy,status,exit_code,output_path,failure FROM attempts;'
+```
+
+Exit0: attempt1 / `B45_P1P3_COMPLETION_MODELS`, strategy
+`frozen_independently_approved_v3_priority_p1p3`, status
+`awaiting_evaluation`, exit_code0. The immutable actual log records14 fits
+and86.572644292 seconds. Execution success alone was not treated as model
+acceptance.
+
+The [independent postfit checker](../data/processed/b45_independent_postfit_review_2026-11-30_v1/audit.py)
+does not import B45 or call the builder's metric, uncertainty or preprocessing
+fit helpers. It reauthenticates final code/tests/approval/data, all158 data
+outputs and all145 model-run output hashes before inference. It compares
+every saved training/validation key, label, weight and feature value with the
+approved purged fold joined to the original index features, and confirms
+known-target weights sum to1 for every index. It checks the closed feature
+allowlist, fixed fitted1000-tree RF and200-iteration HGB settings and class
+order. Independently calculated training medians, missingness indicators,
+numeric scaling means/variances and categorical sets match fitted preprocessors;
+no validation-derived preprocessing is present.
+
+Actual serialized-model inference is limited to two threads and matches all
+saved probability arrays and keyed predictions to absolute tolerance1e-12.
+The checker independently recalculates every fold/aggregate weighted AUC, AP,
+Brier and log loss, including all count fields. A separate numeric group-code
+implementation resamples whole transitive name/NCT components200 times,
+including cross-year instances together, reproducing every interval and
+valid-draw count to1e-12. It does not refit a classifier or access holdout rows.
+
+Exact final command from repository root:
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=phase-by-phase/src OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 .venv/bin/python -u phase-by-phase/data/processed/b45_independent_postfit_review_2026-11-30_v1/audit.py phase-by-phase/data/processed/b45_p1p3_models_2026-11-30_v1
+```
+
+**Exit0 in9.624151834 seconds: PASS_REAL_DATA_CHECKS**,14 fitted models,
+3,216 saved prediction rows across models/modes, four aggregate rows and
+all14 fold reports reproduced. The single unsupported fold report remains
+explicit:2016 P1→P3 component mode has92 known training indices and neither
+estimator was fitted. Primary aggregates cover2016–19; component aggregates
+cover2017–19 only. They are not equal-denominator performance comparisons.
+
+| Mode / model | Known index count | Pair count | Components | Weighted AUC | 200-cluster percentile interval | Weighted AP |
+| --- | ---: | ---: | ---: | ---: | --- | ---: |
+| Primary RF | 924 | 963 | 59 | 0.577301 | [0.335922, 0.604485] | 0.830978 |
+| Primary HGB | 924 | 963 | 59 | 0.531197 | [0.225902, 0.542162] | 0.809086 |
+| Component RF | 622 | 645 | 45 | 0.543957 | [0.527864, 0.796423] | 0.795027 |
+| Component HGB | 622 | 645 | 45 | 0.537729 | [0.378938, 0.843487] | 0.791495 |
+
+These are development-adaptive, selected known-outcome registry-linked
+completion forecasts, not the unconditional chance of Phase1 reaching or
+successfully completing Phase3. The924 indices are not924 independent drugs:
+there are59 transitive groups, sometimes very large, and uncertainty is broad.
+Recorded-name candidate links are not verified clinical program identities.
+High AP also reflects a completion-majority cohort, not strong discrimination.
+No efficacy, prospective-validation or resource-effect inference follows.
+
+| Immutable binding | SHA256 |
+| --- | --- |
+| P1→P3 model manifest | `e2757fdbefe3099e22c8dee3fed19b741b0ce75b43a28bb6c4972ca95e613c1c` |
+| Prefit freeze | `d0f70a72574ddd2a6dbdb79a3763e41e2302c281f4257bb890344dc2315d7e05` |
+| Actual execution log | `d1f016442c1d1fbe2525ef4ecf5fa38d3261697a3d8a8f20734b8b82fac84fc5` |
+| Independent postfit checker | `82917581c3fbe411cf984f2d4d97dd0ac104b2598c71e3c9dcce06739dcd372a` |
+| [Independent actual numerical evidence](../data/processed/b45_independent_postfit_review_2026-11-30_v1/evidence_b45_p1p3_models_2026-11-30_v1.json) | `2963cb522e39e0d4609c9802b2f03ba127f4dc9ac3a7f004886e54075dbb4f90` |
+
+Two earlier checker-only assertions exited1: its expected RF settings omitted
+the already-frozen explicit `class_weight=None`, then its category comparison
+converted native Parquet object `None` to the NaN imputation marker. Read-only
+inspection confirmed pinned B33 correctly retains `None` as a categorical
+level. The reviewer corrected only those representations; no product code,
+data, criteria or repair budget changed. A sandboxed Git-status diagnostic
+failed128 because the sandbox blocks the system Git configuration; a sandboxed
+Perl-backed checksum diagnostic failed134 before reading files. Python SHA256
+verification then exited0. Neither diagnostic is a scientific/model defect.
+
+The remaining five cells were subsequently launched unchanged by the
+coordinator under the same prospective approval. Their numerical review is
+pending successful completion; these P1→P3 scores do not select or tune them.
