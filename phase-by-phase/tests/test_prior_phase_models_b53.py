@@ -12,6 +12,13 @@ import pytest
 
 from phase_by_phase import prior_phase_models_b53 as b
 
+AUTHOR_ALIASES = ["prior_phase_models_b53.py", "/tmp/prior_phase_models_b53.py",
+    "phase_by_phase.prior_phase_models_b53", "phase_by_phase.prior_phase_models_b53.py",
+    "prior_phase_public_b52.py", "/tmp/prior_phase_public_b52.py",
+    "phase_by_phase.prior_phase_public_b52", "phase_by_phase.prior_phase_public_b52.py",
+    "C:\\tmp\\prior_phase_models_b53.py", "C:\\tmp\\prior_phase_public_b52.py",
+    "PHASE_BY_PHASE.PRIOR_PHASE_MODELS_B53.PY", "phase_by_phase.prior_phase_public_b52.gate"]
+
 
 def frame(n, prefix, date):
     f = pd.DataFrame({"nct_id": [prefix + str(i) for i in range(n)], "first_public_nct_version": [0] * n,
@@ -119,7 +126,8 @@ def test_baseline_completed_hashes_foldkeys_group_and_numerical_review(baseline)
 @pytest.mark.parametrize("field,value", [("decision", "PASS_REAL_DATA_CHECKS"), ("task", "B48_PREFIT"), ("allow_baseline_reuse", 1),
     ("independent", False), ("evaluator", "self"), ("evaluator", "prior_phase_models_b53"), ("evidence_sha256", ""),
     ("baseline_manifest_sha256", "tamper"), ("baseline_runner_code_sha256", "tamper"), ("baseline_test_code_sha256", "tamper"),
-    ("baseline_data_manifest_sha256", "tamper"), ("cohort", "pure123"), ("years", []), ("approved_feature_groups", ["design"])])
+    ("baseline_data_manifest_sha256", "tamper"), ("cohort", "pure123"), ("years", []), ("approved_feature_groups", ["design"])]
+    + [("evaluator", alias) for alias in AUTHOR_ALIASES])
 def test_baseline_review_not_generic_data_pass_and_requires_exact_bindings(baseline, field, value):
     review = json.loads(baseline["review"].read_text())
     b.dump(baseline["review"], {**review, field: value})
@@ -173,6 +181,11 @@ def test_exact_named_independent_gate_all_data_source_model_test_review_scopes(t
         b.dump(approval, {**v, **changes})
         return b.approval_gate(approval, paths["base_data"], paths["prior_data"], paths["baseline_models"], review, "reference", "pure123", (2016,), "core_prior")
     assert call() == v
+    for reviewer in ("/root/resource_models_b43", "phase_by_phase.resource_auditor", "Independent Reviewer", "独立评审"):
+        assert call(evaluator=reviewer)["evaluator"] == reviewer
+    for alias in AUTHOR_ALIASES:
+        with pytest.raises(ValueError, match="independent"):
+            call(evaluator=alias)
     for field in ("model_code_sha256", "test_code_sha256", "base_code_sha256", "base_test_sha256", "base_data_manifest_sha256",
                   "prior_data_manifest_sha256", "prior_code_sha256", "prior_test_sha256", "baseline_manifest_sha256", "baseline_review_sha256"):
         with pytest.raises(ValueError, match="exact"):

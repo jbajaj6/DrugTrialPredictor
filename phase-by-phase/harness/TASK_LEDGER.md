@@ -1,5 +1,331 @@
 # Task ledger
 
+### Immediate user-requested push: honest unfinished checkpoint
+
+User requests Gitpush now, not after further model work. Read-only check:
+no live training process; resource17 has24savedcells/rootmanifest but stale
+running/exitNULL supervisor state. Do not invent its exit or claim it accepted.
+Five resource-only numerical reviews and three combined reviews are PASS;
+last resource review and final three combined fits remain pending. Recovery16
+has completed24cells using16preserved+8new, recordedexit0, independentPASS;
+original13exit remainsNULL/interrupted. README front/state updated to make
+these limits explicit before committing. Push only leo/giannis; no main edit,
+downloaded data/model credentials or untested B54 draft staged. Actual Git
+commit/push outcome is reported in chat after remote verification.
+
+### Fixed remaining combined jobs: fill available slots, not score selection
+
+Unknown_zero/all combined attempt14 exited0/1251.909976s; numerical review
+pending. Three_year/all resource attempt15 exited0/1051.613548s, manifest
+40e61a03…; one numerical review queued. Approved recovery attempt16 now runs
+at fresh resume1 output, reusing16completed cells and fitting8unfinished
+only; pure three-year resource attempt17 uses the other lane.
+
+Authorize execution-only reordering of the three untouched combined tasks
+(unknown_zero/pure123,three_year/all,three_year/pure123): launch whichever
+has its exact independent baseline numerical/reuse/prior-prefit gate available
+when a slot frees, at mosttwoheavyjobs. ALL three frozen tasks remain required;
+no selection from scores or change to source/features/labels/cohorts/models/
+folds/caps. Unknown_zero/pure baseline must be the independently completed
+fresh resume1 artifact, never its original partial. Queue uses unchanged
+reviewed launcher with fresh guards and stops a failed execution, preserving
+all accepted work. This only avoids idle CPU while unrelated reviews finish.
+
+### B53 partial-fit execution recovery authorized (same science)
+
+Independent execution mocks passed23tests8.54s (builder22tests7.50s),
+helper47b0d265…/testsd868a771…. Full real checkpoint review remains required.
+Read-only inventory encountered one OS errno60 timeout without a preserved
+filename, then two before/after metadata changes on specific2017probability/
+training-key files. The targeted probability SHA matches its prior cell
+manifest; no byte corruption established, flags are not dataless. Preserve
+117successful digest checkpoints. Reviewer-added mtime-stability invariant
+was not an original criterion: coordinator authorizes recording both metadata
+states and requiring exact PREEXISTING freeze/cell content-hash matches for
+these files instead. No content-hash/byte-preservation criterion is waived,
+no broad repeated hash loop and no scientific-source repair authorized.
+
+Adopted guard observed original attempt13 PID57180 gone with no finalmanifest.
+Its log ends in supervisor.GateError: App Server rate-limit response timed out
+inside run_worker/resource_guard. Sixteen complete cell manifests remain;
+the next interrupted cell must not be assumed complete. Original launcher
+exit status is unavailable and must remain NULL/interrupted, not invented0.
+No model score or data defect caused this stop. Existing unknown_zero/all
+combined attempt14 continues; start untouched approved three_year/all
+resource baseline in freed lane, never exceed two heavy training jobs.
+
+Authorize bounded execution-recovery helper/test task, not a scientific B53
+source repair: keep frozen B53/B48/B49/B52 code/settings/inputs untouched,
+authenticate every completed cell and frozen input, copy to a fresh recovery
+output preserving original partial byte-for-byte, reuse all16complete fits,
+fit only unfinished frozen cells via existing B53 worker, reproduce exact
+existing final writers/metrics. Preserve original cumulative3600s cap,
+including elapsed original time; fresh quota/disk guards still required.
+Builder owns only harness/resume_b53_execution.py and its focused test;
+data auditor independently inspects helper/inputs/reuse/time/cleanup and
+executes synthetic checks before any recovery fit. At most three bounded
+execution repairs; this does not reset source budgets or permit stale usage,
+new labels/tuning/holdout, unfinished-score selection or baseline refits.
+
+### Continuation after launcher-session loss
+
+User asks continue training/testing/comparing, then asks why training stopped.
+Read-only process/SQLite reconciliation found one actual active model parent:
+unknown_zero/pure resource_baseline attempt13,PID57180/PPID1, with active
+fit-worker. Former outer launchers/combined queue are absent and their old
+terminal session IDs unavailable. Cause of launcher loss is unverified; do
+not claim all training stopped or that a model failed. Attempt13 remains
+running; do not relaunch/refit it or fabricate an observed child exit code.
+
+Unknown_zero/all resource attempt9 and reference resource-prior attempts11/12
+have actual recorded exit0/completed artifacts and independent numerical
+PASS evidence. Record these acceptances, then use the unchanged reviewed
+run_remaining_execution.py to launch only untouched approved future tasks,
+starting unknown_zero/all resource-prior with exact gate62d33c49…/reuse
+d6aad94a…. Reconstruct command/pins from immutable completed reference log,
+not a new scientific plan. Keep two heavy training jobs maximum, fresh live
+usage/disk guards, original caps/holdout/settings. Independently review any
+later orphan completion using explicit missing-exit provenance; never silently
+promote a stale running status or redo finished fits.
+
+### All six prior-only model extensions independently accepted
+
+Three_year/all attempt8 exited0/585.636606s (supervisor timestamps585.642319s),
+manifest19d335ba…. Independent review174.396781s passed137hashes/12models/
+102888saved probability rows; evidence33614658…. Three_year/pure attempt10
+exited0/405.486702s (supervisor timestamps405.443601s),manifest863d1bd5…;
+review100.950350s passed137hashes/12models/59718rows,evidence98d7819f….
+Exact commands/execution records are adjacent to the independent postfit
+evidence under b50_b53_auditor_numerical_2026-11-30_v1. Root verified named
+independent PASS and recorded both supervisor acceptances. All six core-prior
+tasks accepted,72new fits total; no source rerun/baseline refit/holdout access.
+
+Combined resource-prior reference/all attempt11 now running in freed lane,
+using existing exact independent reuse/gate. Resource numerical reviewer
+bounded-watches the four remaining financial baselines and six combined
+outputs, one replay each, issuing baseline reuse/gate only after numerical
+PASS. Two-heavy-model-job maximum retained. No B54 development or code tuning.
+
+### Execution regression and incremental acceptance checkpoint
+
+Builder added only tests/test_run_remaining_execution.py (6366ab78…), six
+mocked actual-wrapper cases: remaining-clock timeout, TERM→KILL cleanup,
+default success,3600s hard-cap clamp, fresh guard success and fail-closed
+cleanup. Helper a36b43cd… unchanged. Root actual command:
+`PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=phase-by-phase/src .venv/bin/python -m pytest phase-by-phase/tests/test_run_remaining_execution.py phase-by-phase/tests/test_supervisor.py -q`
+exited0,18passed0.13s. No real child/network/model jobs in these tests.
+Independent changed-test review assigned resource_models_b43; no new source
+repair, old B54 development or frozen scientific change authorized.
+
+Unknown_zero/pure core-prior attempt6 independently passed123.453957s,
+137hashes/12models/61260saved probabilities; evidence9ba92e72… under
+b50_b53_auditor_numerical_2026-11-30_v1. Root authenticated named independent
+PASS and recorded supervisor acceptance. Reference pure resource attempt5
+also independently accepted; same-key RF .685426core→.685217probable means
+no meaningful ranking gain. Remaining prior/resource queues continue with
+at mosttwo heavy jobs; full original source audits are not repeated.
+
+### B53 zero-fit execution retry: no scientific source repair
+
+Resource reference/pure123 attempt5 exited0/560.874317s,24fits,
+manifestd73b7180…; independent numerical review running. Next unknown_zero/all
+resource_baseline attempt7 exited1/55.470857s on persistent live usage RPC
+timeout despite the reviewed three fresh transport retries. Actual inspection
+found19partial input/key/usage files, NO freeze/rootmanifest/worker/model/
+probability/report and zero fits. Entire original partial must remain intact
+in the exact recoverable prefit archive before restarting its original path.
+No model/data/source/label defect or score has been observed for that attempt.
+
+Authorize execution retry1, same task/scientific gate/B49/B52/B53 hashes,
+only after a successful fresh live usage read and an independent exact
+zero-fit inventory/restart approval. Preserve the original cumulative3600s
+cap: remaining3544.529142959s. A small coordinator-authored orchestration
+wrapper copies the already executed outer stageRunner with ONLY an optional
+remaining-clock bound clamped to at most3600; original live guard, process-
+group cleanup, pins, supervisor status/logging and no-science acceptance stay
+unchanged. Independent evaluator must inspect actual file and mock timeout/
+cleanup/default/hardcap checks before use. No generalized model-resume
+framework, stale quota fallback, original output overwrite, B49fourthrepair
+or B53scientific repair is authorized. Source budget3/3 and B53budget2/3
+remain unchanged. Other unaffected prior-model work may continue guarded.
+
+### First full resource model accepted; fixed remaining queues
+
+B53reference/all resource_baseline attempt3 exited0/901.125943s,
+product894.611382s,24fits; manifest15572282…. Independent replay exited0/
+126.877902s,253outputhashes/24portablemodels/120756savedprobabilities;
+evidence and baseline-reuse13ccf5f5…/resource-prior gate5e44e633… stored under
+b50_b53_numerical_review_2026-11-30_v1. Separate exact-key comparison3dabb3ef…
+passed30pooled/year/model/branch rows, same20126NCTs: RF core/exact/probable
+AUC .683192529/.684175461/.685844334; HGB .683009629/.683262143/.682064807;
+logistic .654115548/.657314051/.659428716. RF Brier .166564434→.163846209.
+Small/mixed descriptive differences, no significance/tuning/vintage-proof claim.
+
+All six core tasks now accepted; common-pure comparisoned248619… passed120
+same-key/label/year comparisons. Two reference core-prior tasks accepted.
+All six exact core-prior gates issued; unknown-zero then three-year batches
+execute sequentially in one heavy lane. Resource-baseline six-job batch uses
+the other lane; pure123reference is running. Combined resource-prior six-job
+queue waits for that prior lane to finish, then for each exact independent
+resource-baseline numerical/reuse/prefit gate. Each newfit task keeps its
+3600s cap and live/disk guard; dependency waits are bounded3600s, no pre-gate
+fit and at mosttwoheavyjobs. Stop a failed batch; do not invent a gate or
+restart stopped phase work. Fixed source/model/label/fold settings unchanged.
+
+Actual machine probe:8GiBRAM/8logicalcores, substantial system swap usage;
+do not assume more concurrent workers are faster. Disk fluctuates12–15GiB,
+above8GiBfloor; losslessxz3 already bounds newmodel storage. No user data or
+accepted artifact has been deleted to make room.
+
+### Actual full acquisition/join and first prior-model execution
+
+B49full acquisition retry attempt6 exited0/440.711406s. All1259CIKs processed:
+523compatible/736source404unknown,737newrequests,83401facts/50392eligible,
+381fact-bearing/357eligibleCIKs,19decimal-string source recoveries. Fullv2
+manifest1f874a48…. No source bypass or fourth product repair. The ONE full
+resource join attempt7 exited0/264.999950s, manifest6d85e2c4…; both branches
+retain112938keys. Exact financial/institution/any coverage4283/18095/21420;
+exact+probable6599/24697/29371. Probable SEC coverage adds2347trials versus
+4252original; date-eligibleCIKs357 versus158original. Light independent
+delta/date/key/units review pending; no resource performance claimed yet.
+
+B52full data independent review passed exhaustively, evidence0a09debd…,
+manifestcacac6fd…. Reviewer indexing recovered the600s continuation budget;
+all33numericfeatures were rederived. The sampled fallback was not needed.
+Two exact B53reference core-prior gates256e3590…/0721cc2b… bind accepted
+baseline probabilities. Reference/all taskattempt1 exited0/540.588018s,
+12newfits; manifestd38bb8ca…. Independent numerical replay pending. The
+pure123reference extension is running sequentially; no baseline refits.
+
+B48unknown_zero/all checkpoint recovery attempt13 exited0/135.173913s:
+23complete cells preserved,one newfit,cumulative947.443385s. Independent
+24model numerical replay passed200.372s,281120savedrows,297hashes;
+baseline-reuse76a9c7c1…. Unknown_zero/pure123 attempt12 exited0/570.707294s,
+24fits; numerical review pending. Three-year/all attempt14 is running,
+followed by pure123. Fixed settings and final holdout remain unchanged.
+
+### Bounded full-data review, execution-first decision
+
+User prioritizes actual runs and asks to stop unnecessary building. B52's
+unchanged data builder completed full112938 in112.402s after an independently
+accepted exact pilot. The review oracle, not the product, spent >24minutes in
+per-edge Python grouping. It was interrupted with its passed173hash/key/
+target-payload checkpoint preserved, then equivalent vectorization verified
+alltarget/prior roles in2.05s/26.65s. No data failure was found.
+
+For the remaining full review, require exhaustive target retention, selected
+version/public-date/no-self/result-boundary invariants, roles and source/output
+bindings; use fixed year/phase/missingness-stratified source-key examples for
+numeric summaries if exhaustive Python numeric reimplementation exceeds the
+remaining600s review clock. Verify numeric ranges/count relationships and
+missingness for ALL rows. Clearly disclose sample versus exhaustive checks;
+never claim every numeric value independently rederived if sampled. This is
+a prospective review-effort change before any optional model score, not
+relaxing source timing, identity exclusions, labels, model settings or known
+failed checks. No criterion may be changed to conceal an actual discrepancy.
+
+### Local execution-monitor recovery (no scientific change)
+
+Two actual executions stopped on transient local App Server rate-limit RPC
+errors: B48unknown_zero/all attempt11 exited1/826.398623s after23completed
+cells; B49full acquisition attempt5 exited1/10.028897s before any new HTTP.
+Both partial directories/cache/journals remain preserved. Fresh unchanged
+live read recovered42%USED. Do not refit23valid saved cells or repeat source
+matching. Remaining core outcomes were not launched after the failure.
+
+Authorize a small supervisor-only engineering repair: retry ONLY the two
+existing transport/RPC failure messages at mostthree live reads with bounded
+backoff. Every successful result still goes through the unchanged weekly
+window/freshness/reserve parser; malformed/contradictory/missing usage fails
+immediately, and persistent transport failure still stops execution. No cached
+usage fallback, reserve relaxation, paid model call, alternate account or
+source-access-denial retry. Original model/data/source code and frozen
+scientific decisions remain unchanged. Add transport-failure injection tests
+and obtain one independent changed-code review before resuming jobs. This
+repairs the observed execution bottleneck, not new feature/report building.
+Financial source repair budget3/3 remains consumed; execution retries are
+separately recorded and cannot mask a source or scientific failure.
+
+### Execution-first clarification and live continuation
+
+User explicitly prioritizes running available data over further building.
+Stop new B54 report development: its single untested draft module is preserved
+but must not be executed, distributed as complete, or included in scientific
+claims. No B54 tests/report outputs exist. Do not resume old stopped phase
+tasks. Reuse existing numerical outputs for final tables/README.
+
+Actual remaining-core batch launched: reference/pure123 attempt10 exited0
+in335.455031s; unknown_zero/all attempt11 is running, followed by the three
+remaining fixed combinations. First reference/all attempt9 has now been
+accepted in the supervisor using the independent recovery/numerical evidence.
+B49 approved five-new-target acquisition pilot attempt4 running; no alternate
+network route or relaxed source guard. B52 repaired actual pilot attempt1
+exited0/142.717778s,750targets; independent data review in progress.
+
+B53 shared repair2 frozen f7a776f669ae8c69c8df0df883a4673af895b03db207391ca663eb541ea82c5f,
+tests36592291312240d0e51c5748b070b596ea60ca641b9609f5d6f04b4fe9dcc452.
+Builder41testsPASS13.85s; independent affected27PASS7.14s and original
+end-to-end author-alias counterexample now rejects. Code-only decision
+51f3254b4fdc5c4797ee002bedd3b872ca7f6fa869a23a675b1d08ac74b89724.
+No real optional fit approved before full B52/resource artifacts exist.
+
+Optimization without scientific/source edits: execute fixed model cells with
+two bounded threads; filtered DuckDB/Parquet preparation; reuse source and
+model checkpoints; no repeated full independent financial candidate audit.
+The SEC pilot's inherited cache metadata scan is I/O-bound. A bounded eight-
+reader read-only prefetch warms only <=64KiB hashed metadata files, no body/
+status/feature edits and no HTTP. This changes no source, pin, model, gate,
+threshold or repair budget. Do not mistake elapsed cache reads for network
+requests or a new manual audit.
+
+### Dinner continuation: complete pooled runs, coverage-first light resource audit
+
+Presentation-only B54 scope: builder may add a new pooled-results report
+renderer/tests/handoff under this directory. It consumes ONLY completed
+model manifests bound to independent numerical PASS evidence, plus accepted
+resource/prior coverage summaries; never model fitting or raw outcome queries.
+Show pending/blocked experiments honestly. Separate all/pure123 populations
+and the three outcomes; fair training-cohort claims use the independently
+checked common-pure validation comparison, not unlike pooled AUCs. Include
+RF/HGB/logistic, validation counts, calibration and uncertainty availability,
+resource coverage/probable/vintage limitations and frozen earlier-evidence
+assumptions. Produce new local HTML/PNG/JSON artifacts without modifying old
+graphs/text viewer. One small independent presentation/source-binding check;
+maxthree renderer repairs, not a reset of any science task. Main owns README.
+
+User now authorizes continuation through all remaining pooled core, expanded
+resource and earlier-public-evidence runs, with a lighter financial review
+and maximum feasible company/institution coverage. Resume from pushed213bc9c;
+do not refit the independently accepted reference/all core batch. Retain the
+six fixed cohort/outcome combinations, rolling2016–19, fixed estimators and
+sealed2024+holdout. No score-based tuning or old stopped phase-task resumption.
+
+Use accepted B49v3 exact/probable matches and all1259neededCIKs, acquiring only
+the742missing histories after the approved five-request pilot. Reuse217cached
+bodies/300known404 and all accepted annual NIH/NSF facts; preserve unavailable
+private/unreported resources as unknown. Prioritize broad download/join
+completion over repeated manual matching review. Existing supported aliases,
+spelling variants and explicit affiliation proxies remain eligible; do not
+invent same-entity proof or lower conflict controls solely for coverage.
+
+Light review scope: one independent delta check of new source/body lineage,
+HTTP access/schema disposition, alltarget-key retention, financial filing dates,
+annual vintage qualification, no doublecount/false zero, and exact/probable
+feature allowlists. Do not replay the already-accepted exhaustive candidate
+audit or rehash unchanged external inputs repeatedly in bespoke reviews.
+Mandatory existing executable hash/date/key guards stay enabled. One bounded
+numerical review per completed experiment, not repeated reviews of unchanged
+results. Already-used budgets unchanged: B49three repairs exhausted; B52/B53
+shared extension repair2 is authorized and still pendingimplementation.
+
+Builder resumes only that local B53 gate repair; independent reviewer reruns
+the changed gate checks. Coordinator runs actual core/SEC/B52 commands under
+separate supervised tasks, live usage/disk/runtime controls, cached separate
+sources and staggered memory-heavy jobs. Data auditor owns B52 temporal and
+result boundary checks; evaluator owns independent numerical reproduction.
+Unsupported/missing data remain explicit, not automatic failures except in
+the separately frozen user-requested unknown-zero sensitivity.
+
 ### Immediate push checkpoint, independently accepted first full batch
 
 User says push immediately, without waiting for unfinished work. No more

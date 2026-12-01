@@ -124,6 +124,19 @@ def _read_response(proc: subprocess.Popen, request: dict, expected_id: int, dead
 
 
 def read_weekly_usage(codex: str = "codex", *, now: float | None = None) -> dict:
+    """Bounded fresh-read retries for transient local RPC errors; never cache usage."""
+    transient = {"App Server rate-limit request failed", "App Server rate-limit response timed out"}
+    for attempt in range(3):
+        try:
+            return _read_weekly_usage_once(codex, now=now)
+        except GateError as exc:
+            if str(exc) not in transient or attempt == 2:
+                raise
+            time.sleep(0.5 * (attempt + 1))
+    raise GateError("weekly usage unavailable")  # defensive; loop always returns/raises
+
+
+def _read_weekly_usage_once(codex: str = "codex", *, now: float | None = None) -> dict:
     """Read only documented App Server JSON-RPC; return sanitized weekly fields."""
     now = time.time() if now is None else now
     env = os.environ.copy()

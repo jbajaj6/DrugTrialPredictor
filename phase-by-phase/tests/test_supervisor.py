@@ -22,6 +22,45 @@ def usage(used=80, now=1_800_000_000):
                       "resetsAt": now + 1000}}}}
 
 
+@pytest.mark.parametrize("message", ["App Server rate-limit request failed", "App Server rate-limit response timed out"])
+def test_live_usage_retries_only_transient_transport_with_fresh_reads(monkeypatch, message):
+    calls, sleeps = [], []
+    result = {"used_percent": 42, "checked_at": 123}
+    def once(codex, *, now=None):
+        calls.append((codex, now))
+        if len(calls) < 3:
+            raise supervisor.GateError(message)
+        return result
+    monkeypatch.setattr(supervisor, "_read_weekly_usage_once", once)
+    monkeypatch.setattr(supervisor.time, "sleep", sleeps.append)
+    assert supervisor.read_weekly_usage("codex", now=123) is result
+    assert calls == [("codex", 123)] * 3 and sleeps == [0.5, 1.0]
+
+
+def test_persistent_transport_fails_closed_after_three_live_attempts(monkeypatch):
+    calls = []
+    def once(*args, **kwargs):
+        calls.append(True)
+        raise supervisor.GateError("App Server rate-limit request failed")
+    monkeypatch.setattr(supervisor, "_read_weekly_usage_once", once)
+    monkeypatch.setattr(supervisor.time, "sleep", lambda _: None)
+    with pytest.raises(supervisor.GateError, match="request failed"):
+        supervisor.read_weekly_usage()
+    assert len(calls) == 3
+
+
+def test_invalid_usage_is_not_retried_or_replaced_with_cached_value(monkeypatch):
+    calls = []
+    def once(*args, **kwargs):
+        calls.append(True)
+        raise supervisor.GateError("contradictory weekly usage")
+    monkeypatch.setattr(supervisor, "_read_weekly_usage_once", once)
+    monkeypatch.setattr(supervisor.time, "sleep", lambda _: pytest.fail("invalid data must fail immediately"))
+    with pytest.raises(supervisor.GateError, match="contradictory"):
+        supervisor.read_weekly_usage()
+    assert len(calls) == 1
+
+
 def task(db, name="A", *, kind="structured", deps=None):
     supervisor.add_task(db, task_id=name, kind=kind, prompt="Do one bounded thing",
                         model="gpt-6.1-sol", max_seconds=60,

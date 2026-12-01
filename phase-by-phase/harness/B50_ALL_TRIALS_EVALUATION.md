@@ -430,3 +430,356 @@ compression, baseline reuse criteria or prior timing rules should change.
 This is a code-only prefit FAIL, not poor performance or a new source defect;
 no actual-data/model approval is issued. The coordinator must account for the
 existing B52/B53 bounded repair history, not grant a fresh budget by filename.
+
+## Prospective lighter resource audit and B53 repair2 delta PASS
+
+Read the user's dinner-continuation amendment before further execution. Reuse
+the accepted B49v3 plan and prior exhaustive candidate/source evidence; no
+new candidate/catalog/manual-matching replay or repeated unchanged-external-
+body rehash. One light delta check will cover newly downloaded body/metadata/
+journal lineage and schema disposition, dated financial/annual selected
+facts, all112938keys, numeric allowlists, missing-not-zero and no doublecount.
+Original mandatory executable guards, probable/current-identity qualifications,
+annual-policy/revised-vintage limits and B49's exhausted3/3 repair budget stay
+unchanged. The prepared exhaustive source checker will **not** be executed
+under this lighter amendment. A new reviewer-only delta checker is prepared;
+only its syntax has passed, not any real acquisition/feature artifact yet.
+
+The coordinator authorized the bounded B53 author-identity repair as shared
+extension repair2/3. Read the actual read-only `git diff 213bc9c --` scoped to
+B53 module/tests/handoff: exit0; only product function `named_independent`
+changed. POSIX/Windows final path components, optional `.py` and dotted
+module/symbol components are normalized before existing known-author
+exclusions. No B48/B52/model/feature/label/timing/cohort/storage code changed.
+Original FAIL evidence remains preserved.
+
+Repaired code SHA`f7a776f669ae8c69c8df0df883a4673af895b03db207391ca663eb541ea82c5f`,
+tests`36592291312240d0e51c5748b070b596ea60ca641b9609f5d6f04b4fe9dcc452`,
+handoff`fdfbae34cf897778643bd8a9508f9f66969f11a4f6737f0b7e61cd3dcfaaea02`
+match the builder freeze. Following the request to avoid repeated expensive
+checks, reused the prior29test fit/serialization result for unchanged paths
+and reran the affected gate checks only:
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=phase-by-phase/src OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 .venv/bin/python -m pytest phase-by-phase/tests/test_prior_phase_models_b53.py -q -p no:cacheprovider -k 'independent or baseline_review or author'
+```
+
+Exit0:27passed/14deselected/7.14seconds. Twelve known-author path/filename/
+module/case/symbol aliases are rejected at baseline reuse and prefit gates;
+genuinely named non-author reviewers, including a `/root/` path and qualified
+reviewer module, remain eligible. Reran the original independent end-to-end
+counterexample in a fresh directory with only the two changed code/test pins:
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=phase-by-phase/src OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 .venv/bin/python -u phase-by-phase/data/processed/b50_b53_code_review_2026-11-30_v2/audit.py
+```
+
+Exit0/PASS_SYNTHETIC, all four previously accepted author aliases rejected;
+[evidence](../data/processed/b50_b53_code_review_2026-11-30_v2/evidence.json)
+SHA`5344e2c88548826447a3ac354a185d18b1d83ca3ad31c3783f544598b578c32f`.
+Zero actual-data rows, network requests or model fits in this delta. The
+[code-only decision](../data/processed/b50_b53_code_review_2026-11-30_v2/decision.json)
+is **PASS_SYNTHETIC, not actual-data/model permission**. Completed B52/B49
+source/features and baseline numerical reuse still need the independent
+exact-hash prefit gate for each requested fixed outcome/cohort/scope/year set.
+
+Prepared reviewer-only [light resource delta checker](../data/processed/b50_b49_delta_review_2026-11-30_v1/audit.py)
+and [one-pass B53 numerical checker](../data/processed/b50_b53_numerical_review_2026-11-30_v1/audit.py).
+Both standard-library AST parses exited0; neither has run on real new
+artifacts. The financial checker replays raw normalization only for new HTTP
+bodies and checks selected dates/units/keys/unknowns, without repeated prior
+candidate/body audits. The model checker is intended to hash each completed
+new run once, replay portable xz3 predictions and train-only preprocessing,
+then keyed metrics/paired cluster intervals/diagnostics for fixed24-or12fit
+scopes. It does not refit or reload already accepted baseline weights, and
+preserves explicit no-estimable-fold outcomes. Prepared code is not evidence
+that a pending source/model artifact passed.
+
+## Actual B49 five-response pilot delta PASS: full scoped acquisition permitted
+
+Coordinator source pilot attempt4 completed exit0/845.850927917seconds with
+manifest SHA`b6bcd42c944e040f678abc35aa0d7c642a6bf32f1b39e2ca55a896d87560ed39`.
+Following the user's prospective light-audit amendment, reused accepted v3
+scope/candidate review and checked only five new HTTP body/metadata/journal
+responses, their exact CIK/schema and raw-to-normalized amount/unit/date
+dispositions, plus cheap source-table/unknown-state invariants. Did not rehash
+unchanged external bodies, replay candidates or build pilot features.
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=phase-by-phase/src OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 .venv/bin/python -u phase-by-phase/data/processed/b50_b49_delta_review_2026-11-30_v1/audit.py --sources phase-by-phase/data/processed/b49_sources_pilot_2026-11-30_v1 --source-sha b6bcd42c944e040f678abc35aa0d7c642a6bf32f1b39e2ca55a896d87560ed39 --max-new-targets 5 --evidence phase-by-phase/data/processed/b50_b49_source_pilot_delta_2026-11-30_v1/evidence.json
+```
+
+Initial command exited1 due a **reviewer-only equality error**: nullable
+cross-CIK concatenation promotes FY2017 to2017.0, and the checker compared
+JSON string spelling rather than numeric equivalence. A tiny diagnostic of
+only the five new responses exited0 and confirmed matching values/schemas.
+Corrected the reviewer's numeric FY/duration equality (missingness unchanged),
+then the same delta command exited0 in0.654966375seconds. No B49 product/source
+change or scientific criterion change occurred; its exhausted repair budget
+is not reset or consumed by this reviewer correction.
+
+Four new bodies—CIK14272,310158,901832,1131399—are compatible and reproduce
+normalization exactly; CIK318771 is404 with immutable matching URL/status/
+recordline/journal evidence. Five targets equal five recorded HTTP attempts
+in this actual pilot. Foreign-taxonomy/non-USD/unsupported periods remain
+ineligible, not zero; all eligible facts are USD/us-gaap with filed strictly
+before their maximum accepted checkpoint and end<=filed. Pilot totals remain
+221compatible/301known404/737notattempted,37,146retained facts/22,243eligible,
+158eligibleCIKs. These are source facts, not yet expanded trial-level numeric
+coverage or an identity-validation claim.
+
+[Delta evidence](../data/processed/b50_b49_source_pilot_delta_2026-11-30_v1/evidence.json)
+SHA`ec58f8a4c29494e140f6d219ace32fd5ff5d8d987aa0dfa16e6c0c05f0522bc8`;
+the [independent decision](../data/processed/b50_b49_source_pilot_delta_2026-11-30_v1/decision.json)
+is PASS_REAL_DATA_CHECKS permitting **full scoped acquisition of the remaining
+737 missing histories**, reusing prior bodies/404 and unchanged v3plan/code/
+tests. Mandatory source/quota/disk/access/runtime controls remain. Skip a
+redundant pilot-feature build: one full feature build follows acquisition,
+then one cheap independent key/date/units/allowlist/unknown/no-doublecount
+check. No model/resource-feature-use approval is issued here. Retrospective/
+probable/affiliation and revised annual-vintage qualifications stay unchanged;
+no HTTP or fit was performed by this reviewer. A documentation patch initially
+missed its exact context and applied no changes; corrected context then
+appended this record, without touching product files or acquisition outputs.
+
+## Quick execution-only monitor repair and unknown-zero checkpoint recovery
+
+Repeated transient local quota-RPC failures stopped the unknown-zero/all core
+run after23cells/826.3986230000155seconds and a full SEC source attempt before
+new HTTP. The coordinator recorded a local monitor-only repair prospectively:
+at most three **fresh** usage reads for two exact transient RPC messages,
+0.5/1second backoff; no cached fallback or invalid-usage retry. Independent
+read-only diff exited0 and confirmed the underlying once-call/parser/reserve
+logic is unchanged. Source denial/access failures are not retry-whitelisted.
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=phase-by-phase/harness .venv/bin/python -m pytest phase-by-phase/tests/test_supervisor.py -q -p no:cacheprovider
+```
+
+Exit0/12passed/0.24seconds, exact monitor SHA
+`f81ac647d7da01440937a8ffa35764a0453f57d14a7fd664f89e13f7c6624b6a`,
+tests`1544f9ff0ed8c557b44a8fb3edc7b650621d480cd79c04208503f25b64c175f1`.
+Immediate [monitor-only execution approval](../data/processed/b50_monitor_retry_review_2026-11-30_v1/decision.json)
+SHA`9d58dfb6dff92123e0771950f83fcce4bfd3310f2aea8c9e0eeb93a40af0d0a9`
+permits SEC full retry1 under the existing source gate, same accepted cache/
+scope and fresh output, plus already-approved fresh core tasks. It does not
+approve new source science/models or bypass live safeguards. The separate
+23cell recovery gate was deliberately not allowed to delay SEC execution.
+
+The prior independently reviewed resume helper remains unchanged at
+`e61baef0ad19578a58a119cb072bf9f3add11a36dedebf6bbff38218a83792ed`,
+tests`c8e35afe13b5f28cb68f1b5887e6589c602c60f69fd93aecbbea0826427ccac3`.
+Reused its existing synthetic/clock/archive review, without rerunning tests or
+partial model inference. The new checkpoint-specific audit uses the actual
+unknown_zero/all freeze—not the earlier reference task's assumptions:
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=phase-by-phase/src OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 .venv/bin/python -u phase-by-phase/data/processed/b50_unknown_zero_all_resume_2026-11-30_v1/audit.py
+```
+
+Exit0/9.858462292seconds. One inventory pass authenticates23completed cell
+manifests/all their file hashes, original freeze/data/model/gate bindings and
+eight current unknown-zero fold-key/label tables. Eight saved reference-rate
+files remain in the snapshot but no probability/metric inference was replayed.
+Exactly one cell is unfinished:
+`2019_unknown_zero_hist_gradient_boosting_design_sponsor`.
+[Recovery evidence](../data/processed/b50_unknown_zero_all_resume_2026-11-30_v1/evidence.json)
+SHA`dbaf9ae3b5fcbda6a37d28e5c35015ff955922160ac29bfc8facc8d846bd64a1`;
+[one-cell execution gate](../data/processed/b50_unknown_zero_all_resume_2026-11-30_v1/decision.json)
+SHA`7ad23121fe644d40cfb80140e63d76b3da3a92160e4d24b55152b9d50efcb797`.
+Preserve23completed cells byte-identically and recoverably archive only the
+unfinished cell. Allow one fit with original cumulative elapsed826.398623s,
+remaining2773.601377s of the same3600second cap, and the mandatory repaired
+live monitor/8GiBfloor. No new target/cohort/source/model settings or repaired
+B49 source code; no fits/HTTP by reviewer. Final numerical acceptance remains
+a separate completed-run check, not inferred from execution recovery.
+
+## Completed unknown-zero/all numerical replay and full B49 light-data acceptance
+
+Reused the accepted independent core postfit algorithm in a fresh ignored
+reviewer copy. The sole adaptation is its output evaluator name, accurately
+attributing execution to `resource_models_b43`; original prefit author checks,
+metrics/inference/loader and all scientific logic are unchanged. Original
+reference/all and reference/pure123 results are accepted elsewhere and were
+not replayed. The unknown-zero/all completed-run command was:
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=phase-by-phase/src OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 .venv/bin/python -u phase-by-phase/data/processed/b50_core_batch_numerical_2026-11-30_v1/postfit.py --data phase-by-phase/data/processed/b48_data_full_2026-11-30_v3 --run phase-by-phase/data/processed/b48_unknown_zero_all_core_models_2026-11-30_v1 --evidence phase-by-phase/data/processed/b50_core_batch_numerical_2026-11-30_v1/unknown_zero_all_postfit.json
+```
+
+Exit0/200.372196875seconds:297outputhashes,24serializedmodels,32reports,
+8aggregates and281,120saved probability rows reproduce, including train-only
+imputation/encoding/scaling, fixed settings, training prevalence/phase-rate
+baselines, both-class metrics, calibration,200draw sponsor intervals and
+diagnostics. Original B48 `__main__.canonical_features` loading caveat remains
+explicit; only its exact authenticated function is aliased, without refit or
+artifact changes. Model manifest SHA
+`cded2b385c6f89007a6d4755297df3a881a8e182fd72e7dd605681b8032966bf`.
+[Numerical evidence](../data/processed/b50_core_batch_numerical_2026-11-30_v1/unknown_zero_all_postfit.json)
+is completed-run acceptance, not pristine/final-holdout performance. A separate
+small emitter exited0 and wrote the
+[same-key baseline-reuse gate](../data/processed/b50_core_batch_numerical_2026-11-30_v1/unknown_zero_all_baseline_reuse.json),
+SHA`76a9c7c1bfba8d2c3ff88e39555a10b140e2d53a8ad7b44734b8ecf6f76a77cf`.
+Unknown-zero/pure123 is now complete; its one numerical replay is running.
+
+The full source retry completed all1,259CIKs:523compatible/736known404,
+83,401retained facts/50,392eligible,381fact-bearing/357eligibleCIKs. Full
+source SHA`1f874a48826159bcec02c71d0e5e1f47aed65e0890ff757b697cc5aaf8b133ee`;
+the coordinator then ran exactly one full feature build, SHA
+`6d85e2c4f5e95834ce784cd64a0b18a5656709501a597b2f5c3a50e36f18d24e`.
+No pilot-feature duplication, candidate re-audit or accepted annual-source
+replay was performed. Ran the same light checker once with full source and
+feature arguments:
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=phase-by-phase/src OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 .venv/bin/python -u phase-by-phase/data/processed/b50_b49_delta_review_2026-11-30_v1/audit.py --sources phase-by-phase/data/processed/b49_sources_full_2026-11-30_v2 --source-sha 1f874a48826159bcec02c71d0e5e1f47aed65e0890ff757b697cc5aaf8b133ee --max-new-targets 737 --features phase-by-phase/data/processed/b49_resources_full_2026-11-30_v1 --feature-sha 6d85e2c4f5e95834ce784cd64a0b18a5656709501a597b2f5c3a50e36f18d24e --evidence phase-by-phase/data/processed/b50_b49_full_delta_2026-11-30_v1/evidence.json
+```
+
+Exit0/8.812377542seconds. All737new HTTP responses/journal lines are302
+compatible and435documented404; raw new-compatible normalizations, body/meta/
+journal bindings, CIKs, USD/foreign eligibility and strict filing dates pass.
+Both full feature branches retain112,938exactkeys, finite numeric allowlists,
+correct observed/log/age/ratio values, separate NIH USD/award counts versus
+NSF USD-thousands, strict annual/filing dates, unknown-not-zero and one selected
+NCT/metric without parent-child sums. No old external body rehash/candidate
+review was repeated. [Light evidence](../data/processed/b50_b49_full_delta_2026-11-30_v1/evidence.json)
+SHA`c4e6ecb9a761e7d1a6d82237a2228a88bb30bcdfff147622b9c220d537c1f095`;
+[data-only PASS decision](../data/processed/b50_b49_full_delta_2026-11-30_v1/decision.json).
+
+Exact branch:4,283SECnumeric and18,095institutionalnumeric trials; exact-or-
+probable:6,599SECnumeric and24,697institutionalnumeric,29,371with either.
+Current-identity/probable/affiliation proxies remain qualified retrospective
+sensitivities; annual institutional values are policy/revised vintage, not
+strict original vintage. No verified legal entity or learned NSF effect is
+claimed solely from coverage. Actual missing private/unreported resources
+remain unknown; all1,259attempted is not all1,259financially observed.
+
+Issued six exact outcome/cohort-specific B53 resource-baseline gates in
+[the gate directory](../data/processed/b50_b53_resource_baseline_gates_2026-11-30_v1/).
+One actual repaired `approval_gate` validation per gate exited0/true, without
+model fits. Each binds current B53f7a776…/tests365922…, B48f948…data and B49
+6d85e2…features/7eedba…code/78c21c…tests, approves only its own fixed outcome
+and all/pure123 cohort,2016–19, three fixed models and the two alternative
+exact/exact-probable groups (maximum24fits). Prior allowlist is empty; no B52
+or baseline-comparison inputs attach. Live monitor/disk/runtime/freeze guards
+remain mandatory. These are **prefit** permissions; numerical resource model
+acceptance still requires one completed-run replay. No reviewer fits/HTTP.
+### Unknown-zero/pure123 completed numerical replay
+
+The unchanged independent batch checker completed once with exit 0 in 126.514506459s. It checked 296 output hashes, replayed all 24 fixed fitted models and 163,360 keyed saved probabilities, and independently reproduced 32 report rows and eight aggregate rows, including training-only preprocessing, train-prevalence/phase-rate baselines, diagnostics, and the fixed sponsor-cluster intervals. No fitting, HTTP, or holdout-status reads occurred.
+
+Evidence: [unknown_zero_pure123_postfit.json](../data/processed/b50_core_batch_numerical_2026-11-30_v1/unknown_zero_pure123_postfit.json). The completed model manifest is `ecba5fec8746612f53d260f750d26c5c5c9a9c4a9c84408c8cf3af3fadf002a7`. The same-key-only [baseline reuse gate](../data/processed/b50_core_batch_numerical_2026-11-30_v1/unknown_zero_pure123_baseline_reuse.json) was emitted from that completed evidence with exit 0; SHA-256 `0d4e3532fb6892e477eb4db000a0d2f6476ad205c4a0741cfa71912da8e4d6f0`.
+
+The next, single three-year/all numerical replay was then started; no partial results have been accepted.
+
+### Three-year/all completed numerical replay
+
+The same unchanged independent numerical checker completed once with exit 0 in 185.385684917s. All 24 fixed fitted models, 296 output hashes, 274,368 keyed saved probabilities, 32 report rows, and eight aggregate rows passed. Training-only preprocessing, train-prevalence/phase-rate baselines, diagnostics and fixed sponsor-cluster intervals reproduced without new fits, HTTP or holdout-status reads.
+
+Evidence: [three_year_all_postfit.json](../data/processed/b50_core_batch_numerical_2026-11-30_v1/three_year_all_postfit.json), binding completed model manifest `d07b48730da75e295fd13536524b9dc034474b94c714f4bab6f54fd82ef9245c`. The evidence-only emitter exited 0 and issued [three_year_all_baseline_reuse.json](../data/processed/b50_core_batch_numerical_2026-11-30_v1/three_year_all_baseline_reuse.json), SHA-256 `9e62ee7686dc0287ab48fd28451f1c9de022db064b09bfcbb55076df935af037`, restricted to exact saved keys/labels/outcome/cohort. Three-year/pure123 remains pending a completed model manifest.
+
+### Final core acceptance and identical-population comparison
+
+The final three-year/pure123 checker command used the same fixed `postfit.py`, substituting run `b48_three_year_pure123_core_models_2026-11-30_v1` and fresh evidence `three_year_pure123_postfit.json`. Exit 0 in 119.979816708s: 296 hashes, 24 models, 159,248 saved probabilities, 32 report rows and eight aggregate rows all reproduced, including training-only preprocessing and baselines. [Evidence](../data/processed/b50_core_batch_numerical_2026-11-30_v1/three_year_pure123_postfit.json) binds completed model manifest `aadc5a1f59bb0c67296695c841e9a3292acff97a7de7553b00254065d14177e8`. The evidence-only emitter exited 0; [same-key reuse permission](../data/processed/b50_core_batch_numerical_2026-11-30_v1/three_year_pure123_baseline_reuse.json) SHA-256 `edf646631c0bf30d534f17f831a102b8307001b71722557b9ee2a70b82b3e2d7`.
+
+All six core batches are now independently numerically accepted: the two earlier reference acceptances were reused, not replayed. The four new outcome/cohort batches each received exactly one completed-run numerical replay. No reviewer fits, HTTP or holdout-status reads occurred.
+
+Executed `PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=phase-by-phase/src OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 .venv/bin/python phase-by-phase/data/processed/b50_core_batch_numerical_2026-11-30_v1/compare_cohorts.py` once: exit 0, 120 comparison rows. This reviewer-only adaptation of the previously accepted checker changes evidence routing/attribution and output destination, not matching or metric logic; SHA-256 `0d55507ce3111f9ca28caf12f8f00248187733329a90fa94527be541734dbb25`. It binds all six numerical evidences and asserts identical NCT/version/date/year/labels/type/uncertainty groups before comparing broad versus pure123 training on the same pure123 validation cases.
+
+[Common-pure comparisons](../data/processed/b50_core_batch_numerical_2026-11-30_v1/common_pure123_matched_comparisons_v1.json) SHA-256 `ed248619a7bdd7f55b7c9beac054293e82b32370e12369016e4ea45413a79134`. The design+sponsor RF pooled broad/pure AUCs are reference `0.6873975561 / 0.6854255369` (12,324 common NCTs), unknown-zero `0.7140691870 / 0.7091792991` (20,420), and three-year `0.8425274888 / 0.8412394261` (19,906). These are point-estimate diagnostics, not a new significance or outcome-driven model-selection claim, and different outcome populations are not compared as though interchangeable.
+
+### First full resource-baseline model acceptance: reference/all
+
+Executed the frozen one-pass B53 [numerical checker](../data/processed/b50_b53_numerical_review_2026-11-30_v1/audit.py), SHA-256 `0994af4040fb48577f8d406f86d6a957e43c4dad08a32afb9418df4dd1770d8a`:
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=phase-by-phase/src OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 .venv/bin/python -u phase-by-phase/data/processed/b50_b53_numerical_review_2026-11-30_v1/audit.py --run phase-by-phase/data/processed/b53_reference_all_resource_baseline_models_2026-11-30_v1 --manifest-sha 155722823abfbe7324c6e4fd9579023c938d59647933f7e34dd9090676640e56 --evidence phase-by-phase/data/processed/b50_b53_numerical_review_2026-11-30_v1/reference_all_resource_baseline_postfit.json
+```
+
+**PASS**, exit 0 in 126.877902125s. One inventory pass checked 253 output hashes; all 24 portable xz3 models and 120,756 keyed prediction rows replayed. Fixed model parameters/tree and iteration counts, imported canonical preprocessing, train-only imputation/indicators/scaling/categories, exact fold input/key/label lineage, saved probabilities, calibration/both-class metrics, diagnostics and 200 sponsor-cluster intervals reproduced. Both alternative resource branches retain the full identical eligible cohort; no source, candidate or B52 re-audit was performed. Reviewer fits/HTTP/holdout-status reads: zero.
+
+[Postfit evidence](../data/processed/b50_b53_numerical_review_2026-11-30_v1/reference_all_resource_baseline_postfit.json) SHA-256 `0cbc8e7e4d71ce4175890e01ce17a1532e12de6568f40e68cc05ccf0cc94e59c`, binding model manifest `155722823abfbe7324c6e4fd9579023c938d59647933f7e34dd9090676640e56`, freeze `cbef6ef8f165fa9b1ce6895d6b2c40f56b15ab67c5c359afd6f7825d83854b3b`, B48 data `f948662f…`, B49 resources `6d85e2c4…`, and repaired B53 code/tests `f7a776f6… / 36592291…`.
+
+The lightweight evidence-only [emitter](../data/processed/b50_b53_numerical_review_2026-11-30_v1/emit_resource_reuse.py) exited 0 and validated the actual repaired B53 approval gate. It issued [baseline reuse](../data/processed/b50_b53_numerical_review_2026-11-30_v1/reference_all_resource_baseline_reuse.json), SHA-256 `13ccf5f5e9c6bc976ef457316627e329aaf907d6e5f0a43712b49b54218750a8`, and the exact [reference/all resource-prior prefit permission](../data/processed/b50_b53_numerical_review_2026-11-30_v1/reference_all_resource_prior_prefit.json), SHA-256 `5e44e6335289c3e787bc2e745dddbf037b72445f0252b881c7a4738f5a5c77ec`. Only 12 new fixed fits are permitted, using the prospectively specified exact-probable baseline branch, accepted B52 manifest `cacac6fd…` and prior evidence `0a09debd…`; the baseline probabilities are reused only on identical keys and are not refitted. No permission for any other outcome/cohort is inferred.
+
+Executed the reviewer-only [descriptive comparison checker](../data/processed/b50_b53_numerical_review_2026-11-30_v1/compare_core_resources.py), SHA-256 `6a393192f716bc246285eae0a7b560f8f0e5a1c26e977989cfac5b82a4797eab`, using the accepted core reference/all evidence and the new resource evidence: exit 0, 30 pooled/year/model/branch rows. It asserted exact matching validation NCT/version/date/year/outcome/labels/type/sponsor-group keys before metric calculation, without loading weights again. [Comparison evidence](../data/processed/b50_b53_numerical_review_2026-11-30_v1/reference_all_core_resource_common_comparison.json) SHA-256 `3dabb3efbf5a710e9a4e9c79c419cb0dba13ddde664d4c71e0b737b596e31a3b`.
+
+On the same 20,126 validation NCTs, core/exact/exact-probable pooled AUC is RF `0.683192529 / 0.684175461 / 0.685844334`, HGB `0.683009629 / 0.683262143 / 0.682064807`, and logistic `0.654115548 / 0.657314051 / 0.659428716`. These descriptive small/mixed changes are not a new significance claim or selection rule. Current-identity/probable/affiliation links remain unverified retrospective sensitivities; annual institutional values remain policy/revised vintage rather than strict original vintage. Missing private/unreported resources remain unknown. Other resource batches still require their own completed-run numerical checks.
+
+### Second resource-baseline acceptance: reference/pure123
+
+The identical one-pass B53 checker command used run `b53_reference_pure123_resource_baseline_models_2026-11-30_v1`, expected manifest `d73b71804834139a80c09f57830a04cd47a98ff05dbeb9a60ef1119039369c48`, and fresh [postfit evidence](../data/processed/b50_b53_numerical_review_2026-11-30_v1/reference_pure123_resource_baseline_postfit.json): **PASS**, exit 0 in 90.957904209s. All 253 output hashes, 24 fixed portable models and 73,944 keyed probabilities replayed; all numerical, training-only preprocessing, fold lineage and diagnostic assertions passed. Evidence SHA-256 `fa93ba5ef39903c6632a55d9881ea595f158a6868e8c868e009053be573a892f`.
+
+The unchanged evidence emitter exited 0 and actual B53 approval-gate validation passed. [Baseline reuse](../data/processed/b50_b53_numerical_review_2026-11-30_v1/reference_pure123_resource_baseline_reuse.json) SHA-256 `e99f0cc525ca7dc9a5b2e82c3a636588d7243722a7ec89ee06878529e0b26b51`; exact [12-fit resource-prior prefit gate](../data/processed/b50_b53_numerical_review_2026-11-30_v1/reference_pure123_resource_prior_prefit.json) SHA-256 `2e2ee5048a864d0c38f80bbdac326c0be53063caa66d50aa0c492018b90db588`. Only this reference/pure123 scope, accepted B52 and same exact-probable resource baseline are permitted; baseline probabilities are reused, not refitted.
+
+The existing saved-prediction comparison command was run once for the matching pure123 core/resource runs and accepted evidences: exit 0, 30 rows, [comparison evidence](../data/processed/b50_b53_numerical_review_2026-11-30_v1/reference_pure123_core_resource_common_comparison.json) SHA-256 `54baab46679c698a3cef0bb8ba0d616cf60250d9c4fdacb74636e08b0027dcac`. Exact common validation NCTs: 12,324. Core/exact/exact-probable pooled AUC is RF `0.685425537 / 0.684505784 / 0.685217445`, HGB `0.680084762 / 0.679412502 / 0.678184650`, logistic `0.668213168 / 0.666653255 / 0.665518070`. These are descriptive point estimates, not statistical significance or model selection; retrospective/policy resource qualifications remain unchanged.
+
+### Execution-only unknown-zero/all zero-fit recovery
+
+Independently inspected the failed original supervisor attempt 7 and exact partial inventory. It stopped at B53 line 514 during input preparation because the existing live quota RPC exhausted its fresh transport reads. The directory contains exactly 19 input/usage files across four partially prepared 2016 cells, **no freeze**, no model/probability/prediction/report/manifest, and no launched worker or completed model. This is pre-freeze execution failure, not a scientific model result; original attempt/log/status remain preserved.
+
+Read the complete new [remaining-runtime wrapper](run_remaining_execution.py), SHA-256 `a36b43cdbf63ab7753f71eb9296fde4a661fdb4caeae1c6c3c3cddbeeb7ca082`. Its runtime condition is capped by `min(3600, remaining_seconds)`; reserve/usage/disk checks and child cleanup remain fail-closed. Reviewer-only mocked checks cover reduced-budget timeout, TERM then bounded KILL escalation, unchanged default-budget success, rejection of a caller-supplied cap over 3600, fresh outer-guard success, and fresh-guard failure cleanup. Final actual command `.venv/bin/python phase-by-phase/data/processed/b50_b53_zero_fit_restart_2026-11-30_v1/audit.py` exited 0; all six mocked tests passed, no real child launches/fits/HTTP. The first reviewer mock attempt exited 1 solely because its assertion forgot the leading database argument in `finish_attempt`; only that reviewer assertion was corrected, not the wrapper, criteria or product code.
+
+[Recovery evidence](../data/processed/b50_b53_zero_fit_restart_2026-11-30_v1/evidence.json) SHA-256 `a7902cf0bf01a9303fd87d25008544fb2bf69f433c080690223213f4a8d29b20`; [execution-only restart permission](../data/processed/b50_b53_zero_fit_restart_2026-11-30_v1/decision.json) SHA-256 `11f6c83d26896be18c755b80adf12733008ead49f2fb7f1f1676d78365efb591`. It binds the 19 original file hashes and permits only a recoverable rename of the exact partial directory to the exact unused `b53_unknown_zero_all_resource_prefit_interrupted_archive_2026-11-30_v1` archive, then recreation of the original output path for the same task/approval/settings. The selected conservative elapsed 55.470857041015s plus maximum remaining 3544.529142958985s equals the original 3600s cap. A fresh passing live reserve read is mandatory before restart; no cached fallback or model-data approval reset. The coordinator, not reviewer, performs archive/restart. Completed output still requires one postfit replay.
+
+### Independently executed permanent wrapper regression tests
+
+Read the complete [permanent six-case test](../tests/test_run_remaining_execution.py), SHA-256 `6366ab78d3d2f1d478ab924ab5f17c21382268c442d51d323df3baa04ae08632`, against the unchanged accepted wrapper `a36b43cd…` and accepted restart evidence/oracle. All six scenario inputs, clock ticks and expected outcomes match the accepted independent mock oracle. The permanent tests additionally persist and check mock PID/exit/failure in temporary SQLite, log output and fresh-read/reserve-before-launch ordering; configured children, usage RPC, signals, sleep and disk readings are mocked.
+
+Actual independent command `PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=phase-by-phase/src .venv/bin/python -m pytest phase-by-phase/tests/test_run_remaining_execution.py -q -p no:cacheprovider` exited 0: **6 passed in 0.06s** (command wall 0.503129750s). No real configured child, network call, fit, source audit or product edit occurred. [Independent regression evidence](../data/processed/b50_remaining_execution_test_review_2026-11-30_v1/evidence.json) records exact wrapper/test/oracle hashes and scope. This does not replace numerical model acceptance or reset original runtime/reserve rules.
+
+### First resource-prior numerical acceptance: reference/all
+
+The bounded marker-only [watcher](../data/processed/b50_b53_numerical_review_2026-11-30_v1/wait_completed.py) uses the unchanged pinned supervisor reader and fresh live reserve checks, excludes already reviewed outputs and accepts readiness only from a completed root manifest plus latest matching supervisor attempt exit 0. Its first dependency wait exited 0 after 827.817670417s, below the 3600s wait cap; [wait log](../data/processed/b50_b53_numerical_review_2026-11-30_v1/wait_1.jsonl) records live checks and supervisor attempt 11 (`awaiting_evaluation`, exit 0). No source or partial-score inspection occurred during the wait.
+
+Executed the same unchanged numerical oracle once:
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=phase-by-phase/src OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 .venv/bin/python -u phase-by-phase/data/processed/b50_b53_numerical_review_2026-11-30_v1/audit.py --run phase-by-phase/data/processed/b53_reference_all_resource_prior_models_2026-11-30_v1 --manifest-sha 82aa9b4391008c3259d55da06dcb2938294646b626d59d6f82371fc1632ad9c0 --evidence phase-by-phase/data/processed/b50_b53_numerical_review_2026-11-30_v1/reference_all_resource_prior_postfit.json
+```
+
+**PASS**, exit 0 in 157.636135333s, below the 600s review cap: 137 output hashes checked once, all 12 portable fixed models and 60,378 keyed saved probabilities replayed. Exact train/validation feature/key/label lineage, train-only preprocessing, same saved accepted baseline probabilities, all new/baseline metrics and differences, calibration/diagnostics, sponsor-cluster intervals and 200-draw paired intervals reproduced. No baseline weight reload/refit, source/date/entity re-audit, HTTP or holdout reads. [Evidence](../data/processed/b50_b53_numerical_review_2026-11-30_v1/reference_all_resource_prior_postfit.json) SHA-256 `5e91f9be4d28e60ce60a30dcd07efa3012a32b29777d4529579c03ffb0d6b8f2` binds model manifest `82aa9b4391008c3259d55da06dcb2938294646b626d59d6f82371fc1632ad9c0`, freeze `66003d5a61bb4a386c4742d7819b468b158e6978ed643b8c79599ebbb31e22b1` and unchanged B48/B49/B52/B53 inputs/code.
+
+On the same 20,126 validation NCTs, RF exact-probable baseline → plus-prior AUC is `0.685844334 → 0.683827994`, Brier `0.163846209 → 0.163238589`; fixed paired AUC interval is `[-0.003994109, -0.000343307]`. HGB AUC `0.682064807 → 0.681081512`, logistic `0.659428716 → 0.655738115`. Numeric correctness is not a ranking-gain claim. Resources remain current-identity/probable/policy-vintage retrospective sensitivities, and earlier evidence remains candidate-name-linked rather than verified clinical identity/efficacy. This final postfit verdict grants no new scope; other pending resource runs retain independent completion/review requirements.
+
+### Recovered unknown-zero/all resource-baseline acceptance
+
+[Watch 2](../data/processed/b50_b53_numerical_review_2026-11-30_v1/wait_2.jsonl) exited 0 in 93.550886083s after observing completed manifest and supervisor retry attempt 9 exit 0/awaiting evaluation. The unchanged one-pass numerical command used run `b53_unknown_zero_all_resource_baseline_models_2026-11-30_v1`, expected manifest `529d6746c6d88b3724f629ad092fd62b493f9a65413906d9b02049df85131ef5`, and fresh [postfit evidence](../data/processed/b50_b53_numerical_review_2026-11-30_v1/unknown_zero_all_resource_baseline_postfit.json). **PASS**, exit 0 in 449.327847500s, within the 600s review cap: 253 output hashes, all 24 portable fixed models and 210,840 keyed probabilities reproduced. All unchanged oracle assertions passed, including training-only preprocessing, exact fold lineage, metrics/calibration/diagnostics and fixed sponsor-cluster intervals. Slower runtime did not cause criterion relaxation, repeat fitting, source audits or a cap extension.
+
+Evidence SHA-256 `3829bd3e5c228f6253383e8fa9e740b68fff6b73facf295140751ba3e879e778`; freeze `0d583367aa2d1d4cf4e93956e8878a65145fa8e029ff3fa0d19722d7e0716901`. Immediately executed the unchanged evidence emitter, exit 0 and actual approval gate passed: [baseline reuse](../data/processed/b50_b53_numerical_review_2026-11-30_v1/unknown_zero_all_resource_baseline_reuse.json) SHA-256 `d6aad94ae06af20bc39884cd35138a5104811186953bddc67d7f4b7fff5d988f`; exact [12-fit unknown-zero/all resource-prior gate](../data/processed/b50_b53_numerical_review_2026-11-30_v1/unknown_zero_all_resource_prior_prefit.json) SHA-256 `62d33c493a12328030958855620a02be98c3bb775da10c000c58926f9fcba135`. All original B48/B49/B52/B53 bindings and retrospective resource qualifications remain unchanged; no other outcome/cohort is inferred.
+
+The existing same-key core/resource descriptive checker exited 0 with 30 rows, [comparison evidence](../data/processed/b50_b53_numerical_review_2026-11-30_v1/unknown_zero_all_core_resource_common_comparison.json) SHA-256 `e42747f223013d1f449252e000101492cec90b269c021c1d123763e89ed73385`. Same 35,140 validation NCTs: core/exact/exact-probable AUC RF `0.671012833 / 0.674549160 / 0.673861602`; HGB `0.656486436 / 0.657527185 / 0.655147754`; logistic `0.664162890 / 0.660247610 / 0.652862898`. These are mixed descriptive changes for the **assumed-zero** outcome, not confirmed failures or a selection/significance claim. No model weights were reloaded for this comparison.
+
+### Reference/pure123 resource-prior numerical acceptance
+
+[Watch 3](../data/processed/b50_b53_numerical_review_2026-11-30_v1/wait_3.jsonl) exited 0 in 2.260413416s, verifying supervisor attempt 12 exit 0 and completed model manifest `c75057c6c60355d7e38bd673e5fd50661088d68d048c70501b8d72873e3e049c`. The unchanged one-pass oracle command substituted that run/manifest and fresh [postfit evidence](../data/processed/b50_b53_numerical_review_2026-11-30_v1/reference_pure123_resource_prior_postfit.json): **PASS**, exit 0 in 73.665766167s, within 600s. All 137 hashes, 12 portable fixed models and 36,972 keyed saved probabilities passed; same accepted baseline probability pairing, train-only preprocessing, metrics/calibration/diagnostics and fixed 200-draw paired intervals reproduced. No baseline refit, model-source/date/entity re-audit, HTTP or holdout read occurred.
+
+Evidence SHA-256 `4250648e12b4a5cf4fccef857110d5466c108e91043c4da96705645877137f6b`, freeze `a0755ee52d41fd9ddeacbcb7a9fe8c74c9964288773440ce85cdd16c32c0ff2e`. Same 12,324 validation NCTs: RF exact-probable baseline → prior AUC `0.685217445 → 0.681963784`, Brier `0.164718685 → 0.164481961`; paired AUC interval `[-0.005452000, -0.000918865]`. HGB AUC `0.678184650 → 0.677307153`; logistic `0.665518070 → 0.659921219`. This is numerical correctness, not a ranking-gain claim or new scope. All previously recorded candidate-name and retrospective/policy resource limitations remain. Watcher 4 resumed fresh guarded monitoring only; active unknown-zero/pure123 model attempt 13 is not duplicated.
+
+### Unknown-zero/all resource-prior numerical acceptance
+
+[Watch 4](../data/processed/b50_b53_numerical_review_2026-11-30_v1/wait_4.jsonl) exited 0 after 1267.867407500s, verifying completed model manifest and supervisor attempt 14 exit 0. The unchanged one-pass oracle command used `b53_unknown_zero_all_resource_prior_models_2026-11-30_v1`, expected manifest `e242fa4377b0ae44d5f033b020cd2f9a13cf1b564174c48deb86e5be796e6630`, and fresh [postfit evidence](../data/processed/b50_b53_numerical_review_2026-11-30_v1/unknown_zero_all_resource_prior_postfit.json): **PASS**, exit 0 in 195.855625000s, within 600s. All 137 hashes, 12 portable models and 105,420 keyed probabilities passed, along with unchanged training-only preprocessing, exact reused baseline probabilities/keys/labels, both-class metrics, calibration/diagnostics, sponsor intervals and 200-draw paired intervals. No refits, source/identity/date re-audit, HTTP or holdout reads.
+
+Evidence SHA-256 `0fa5d491f4a90e7d5013137f13f0d0fde2f8487c5c000aa04e28605a7a5e601c`; freeze `42440b90e84ae058037d47480041c9108391454287222ca8a33d537c638b6d8a`. Same 35,140 validation NCTs: RF exact-probable baseline → prior AUC `0.673861602 → 0.674381320`, Brier `0.327970954 → 0.320829706`, paired AUC interval `[-0.001040390, 0.001806221]` includes zero. HGB AUC `0.655147754 → 0.655983440`; logistic `0.652862898 → 0.652190719`. This assumed-zero sensitivity remains poorly calibrated and is not confirmed-failure labeling or a robust ranking-gain claim. Existing retrospective/policy resource and candidate-prior caveats remain; no new modeling scope is granted.
+
+During this wait the coordinator reported original orphan attempt 13 stopped after 16 completed cells with **no final manifest and unobserved original exit**. It has not been numerically accepted. The separate auditor-approved recovery gate `f1192c26ff8748fbf6bb0cacbde44dfeb4391280ff7b4d77f1e915dd94ea00db` is reused, not re-audited here, and explicitly preserves original exit NULL, original bytes and deadline, allowing only eight unfinished fits into fresh `b53_unknown_zero_pure123_resource_baseline_models_2026-11-30_resume1`. Future numerical review must bind that fresh completed artifact and its actual new execution evidence, never the old partial directory.
+
+### Three-year/all resource-baseline acceptance
+
+[Watch 5](../data/processed/b50_b53_numerical_review_2026-11-30_v1/wait_5.jsonl) exited 0 in 0.626650000s with a fresh live guard and supervisor attempt 15 exit 0. The unchanged numerical command used `b53_three_year_all_resource_baseline_models_2026-11-30_v1`, expected manifest `40e61a03fbcd3bf957a9f218799d245fb7cf6f21b91687964bd7da52c51aa247`, and fresh [postfit evidence](../data/processed/b50_b53_numerical_review_2026-11-30_v1/three_year_all_resource_baseline_postfit.json): **PASS**, exit 0 in 232.502128792s, within 600s. All 253 output hashes, 24 portable fixed models, 205,776 keyed probabilities and unchanged preprocessing/fold/metric/calibration/diagnostic/interval assertions passed. Evidence SHA-256 `4dfdbbacdd8f994058b680e3dfb92f901d270b3d3690f5f27d59c5747d0e1e65`; freeze `fb0a0983b2c92c90ecdb0a139b68942c880dcf93b153ce96f0ed6b557d0d58cc`. No refit, source re-audit, HTTP or holdout read.
+
+Immediately ran the unchanged emitter, exit 0 and actual approval gate passed: [baseline reuse](../data/processed/b50_b53_numerical_review_2026-11-30_v1/three_year_all_resource_baseline_reuse.json) SHA-256 `5aa437c568cd96e4bae90a1bb1ba6ceb8a45672e4691dfc78933221f7c3c4b10`; exact [12-fit three-year/all resource-prior permission](../data/processed/b50_b53_numerical_review_2026-11-30_v1/three_year_all_resource_prior_prefit.json) SHA-256 `b105909428abc01888d965baf591bdf1aaaab6083b132016acffa384d7de8290`. Accepted B52 and unchanged B48/B49/B53 lineages and all retrospective/policy qualifications remain bound; no other outcome/cohort is inferred.
+
+Existing same-key descriptive comparison exited 0, 30 rows: [evidence](../data/processed/b50_b53_numerical_review_2026-11-30_v1/three_year_all_core_resource_common_comparison.json) SHA-256 `c1991991306f313c7397648c729228823ab089cc568dea640819c46f8895bf96`. Same 34,296 validation NCTs, core/exact/exact-probable pooled AUC RF `0.788127342 / 0.785552185 / 0.784280378`; HGB `0.785400114 / 0.785245110 / 0.783847190`; logistic `0.762780065 / 0.758484668 / 0.760784959`. These slightly lower descriptive resource AUCs do not justify tuning or outcome-driven selection, and the fixed three-year public-at-horizon target is not interchangeable with lifetime completion.
+
+### Fresh recovered unknown-zero/pure123 resource-baseline acceptance
+
+Read the exact fresh recovery marker and supervisor state: attempt 16 number 2 actual exit 0/awaiting evaluation; original attempt 13 remains interrupted with exit NULL. Fresh root is `b53_unknown_zero_pure123_resource_baseline_models_2026-11-30_resume1`, completed manifest `4902a9cefee3ef4192c35baee4e821f71bab628e92aa0ebd3c729e1000ffaa33`. The unchanged one-pass oracle ran once against **that fresh root**, expected manifest and [new numerical evidence](../data/processed/b50_b53_numerical_review_2026-11-30_v1/unknown_zero_pure123_resource_baseline_postfit.json): **PASS**, exit 0 in 190.675434708s. All 254 output hashes, 24 portable fixed models and 122,520 keyed probabilities passed, including unchanged train-only preprocessing, folds, metrics/calibration/diagnostics and sponsor intervals. Numerical evidence SHA-256 `170a48e1040b83a485f8e2de9394129136dce78659119816195d2f31e3a8524a`; original freeze `13efbdda0cdf1d12d2461382260023c215f48f705e6d8be47bd2a78663566302` is unchanged.
+
+Then executed the targeted [post-recovery binding checker](../data/processed/b50_b53_numerical_review_2026-11-30_v1/check_recovery_binding.py), exit 0 in 0.529039292s. This reuses the accepted recovery gate/helper review; it is not a source/helper re-audit. It authenticated the approval → recovery evaluation → partial inventory chain, independently rehashed all 206 **original partial files once after recovery**, and verified all original bytes unchanged and all 16 completed copied cell manifests/outputs identical to the accepted inventory. Only the eight frozen unfinished plans were newly fitted. It also checked unchanged original deadline, charged downtime/review/queue, fresh actual exit 0 and original interrupted exit NULL. [Binding evidence](../data/processed/b50_b53_numerical_review_2026-11-30_v1/unknown_zero_pure123_recovery_postfit_binding.json) SHA-256 `b2e53e7b2397a2830e76479bea358c450650733d91fda113165dce2e4a11ab5a`.
+
+Exact final cumulative model runtime is **2423.2629882651963s**, below 3600s, including final inventory. The earlier recovery checkpoint is 2422.115202557179s before that final inventory; an approximate coordinator handoff figure was immediately corrected to the exact final stored value. Numerical plus targeted preservation checks total about 191.205s, within the 600s review bound. No old completed fit was refitted by the recovery or reviewer; reviewer fits/HTTP/holdout/source re-audits remain zero.
+
+Immediately executed the unchanged evidence emitter after both checks: exit 0 and actual approval gate passed. [Baseline reuse](../data/processed/b50_b53_numerical_review_2026-11-30_v1/unknown_zero_pure123_resource_baseline_reuse.json) SHA-256 `3ae4b9b05d635729428ff4e201319bbf53ba0b876f2652064c73fd0cd1c18fa2`; exact [12-fit unknown-zero/pure123 resource-prior gate](../data/processed/b50_b53_numerical_review_2026-11-30_v1/unknown_zero_pure123_resource_prior_prefit.json) SHA-256 `addb71f88564b8effa6ecf8b40e59c0b4788eb66ed8f61e6174d52132fd02d1a`. Both bind the fresh recovered manifest; downstream `--baseline-models` must use `resume1`, **never the original partial v1**. The original exit is not rewritten as successful.
+
+Existing same-key core/resource comparison exited 0, 30 rows: [evidence](../data/processed/b50_b53_numerical_review_2026-11-30_v1/unknown_zero_pure123_core_resource_common_comparison.json) SHA-256 `be9c2f14f07e7f194226108f2a4900dbe3b42e785dcdd37cc4ab1a00c445b1ad`. No weights were reloaded. The assumed-zero outcome and retrospective/current-identity/probable/policy-vintage resource limitations remain; descriptive metrics are not confirmed-failure labels, efficacy evidence or a model-selection license.

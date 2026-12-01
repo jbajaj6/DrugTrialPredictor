@@ -1,5 +1,141 @@
 # Current verified project state
 
+## Immediate requested branch push checkpoint
+
+Latest read-only process check found NO live training process. Last pure
+three-year resource output has24cellmanifests and rootmanifest, but original
+attempt17 still saysrunning/exitNULL: missing outer-launcher exit must be
+reconciled, not fabricated. Recovery16 finished with recordedexit0/rootmanifest
+and independent numerical PASS; original13 remains interrupted/exitNULL.
+Resource numerical PASS exists for fiveof six batches, including15/16;
+their supervisor acceptances may still need recording. Three combined
+reference/all,reference/pure,unknown_zero/all are numericalPASS; final three
+combined outputs do not exist. No model source/label/settings change needed.
+
+User requests push NOW: include reviewed source/tests/recovery helpers and
+honest partial-status docs on leo/giannis only. Exclude downloaded data,
+model binaries, credentials and the untested B54 draft. No new fit launched
+as part of the push. Older active-queue claims below are historical.
+
+## Six prior-model extensions complete
+
+All six core-prior batches now independently accepted:72newmodels with baseline
+probabilities reused. Last three_year/all attempt8 exited0/585.636606s,
+manifest19d335ba…; numerical review174.396781s/evidence33614658… passed.
+Three_year/pure attempt10 exited0/405.486702s,manifest863d1bd5…;
+review100.950350s/evidence98d7819f… passed. Supervisor acceptances recorded.
+Three-year RF deltas approximately−.001016broad/−.000351pure; no ranking gain.
+Unknown-zero RF gains+.008536/+.005244 do not cure its label/calibration issue.
+
+Freed heavy lane now executes approved combined resource-prior reference/all
+attempt11, then fixed five remaining combined jobs behind exact numerical
+baseline gates. Parallel resource-baseline lane continues unknown_zero/all
+retry then pure and the two three-year runs. No new source building/tuning.
+
+## Incremental execution checkpoint — resource and prior extensions
+
+Four core-prior batches are now independently accepted: reference and
+unknown_zero, each all/pure123. Unknown_zero/pure attempt6 passed123.453957s
+independent replay of137hashes/12models/61260saved probabilities; evidence
+9ba92e72… and supervisor acceptance recorded. Three-year core-prior all then
+pure continue in one heavy lane. Resource-baseline reference/all and pure123
+are accepted24fits each; pure RF core .685426→probable .685217 has no meaningful
+ranking gain, alongside the small broad gain .683193→.685844.
+
+Unknown_zero/all resource attempt7 failed before any fit on live quota RPC
+timeout. All19partial inputs were recoverably archived, hashes verified; no
+freeze/model/report existed. Independent execution-only approval11f6c83d…
+permitted unchanged-source retry with3544.529143seconds remaining from its
+original3600s cap. Retry is running, followed by the other three remaining
+resource baselines. Combined resource-prior queue waits for the prior lane
+and exact independent baseline gates, never launches a preapproved fit.
+
+Optimization remains DuckDB2GiB/two threads for source joins, small model
+matrices in pandas/scikit-learn, RF1000/jobs2, at mosttwo heavy jobs, cached
+sources and reused baseline predictions, losslessxz3 new model storage. No
+scientific setting changed for speed. Root execution/monitor regression
+command passed18tests in0.13s, including six mocked remaining-clock/cleanup
+cases; no real jobs launched by tests. Independent execution-only replay also
+passed6tests0.06s, evidence442975f8…; wrapper unchanged a36b43cd….
+Older running-status statements below are historical, not current authority.
+
+## Latest accepted results and running queues
+
+All six B48core batches now completed and independently passed144saved-model
+replays total. Lastthree_year/pure attempt15 exited0/425.494671s,
+manifestaadc5a1f…; one-pass review119.979817s passed. Common-pure comparison
+ed248619… verified120identical-key/label/year comparisons. RF+sponsor on
+samepurepopulation, broad-trained→pure-trained:reference .687398→.685426;
+unknownzero .714069→.709179;three-year .842527→.841239. Descriptive only.
+Overall broad confirmed RF .683193; broad three-year RF .788127; pure
+three-year .841239 measures a different outcome/population, not lifetime
+completion. Unknown-zero probabilities calibrate poorly and are assumptions,
+not confirmed failures. All six core supervisor tasks accepted.
+
+Full B49 acquisition1f874a48… and onefeaturejoin6d85e2c4… accepted under
+independent light delta decision:737newresponses,523compatible/736404total;
+357date-eligibleCIKs;probablebranch6599financial/24697institution/29371any
+observedtrials. Exactbranch4283/18095/21420. Both retain112938keys. Six B53
+resource-baseline gates validated; deterministic sequential full batch is
+running (firstreference/all),24fits peroutcome/cohort, compressednewmodels.
+Resource qualification remains current-identity/revised-annual-policy;
+originalvintage and verifiedhistoricallegalidentity are NOT established.
+
+Both reference B53core-prior batches independently passed12models each.
+Broad RF AUC .683193→.681837/Brier .166564→.164630; pure RF
+.685426→.681954/Brier .167416→.165834. No clear ranking gain; no tuning.
+Unknown-zero prior batch runsallthenpure; separately queued three-yearprior
+batch waits for its predecessor's finalmanifest to preserve at mosttwoheavy
+jobs. Exact gates for allsix core-prior combinations issued; baseline
+probabilities reused, no source rebuilds. Resource-prior fits still await
+completed independently accepted resource baselines and exact new gates.
+
+Existing all-trials README now shows accepted tables, actual commands, source
+coverage and DuckDB/scikit-learn boundaries. No newB54renderer execution,
+oldstoppedphase-job resumption, Gitpush or finalholdout access. Older state
+sections below are historical and superseded where their pending status differs.
+
+## Latest execution checkpoint — bounded full-data runs
+
+Full B52 earlier-public evidence independently passed:112938target keys,
+466273selected versions,172456allowed result versions;5204targets have eligible
+Phase1 and2412have eligible Phase2 evidence. All33 numeric features were
+independently rederived after indexed reviewer recovery; no sampled fallback
+was needed. Full data manifest cacac6fd…; evidence0a09debd…. Two exact B53
+reference core-prior gates now permit12new fits each, reusing accepted
+reference/all and reference/pure123 baseline predictions. Their deterministic
+sequential model batch has been dispatched; no new optional score accepted yet.
+
+Both reference core runs passed independent numeric replay. On identical12324
+pure-phase validation keys, broad-trained RF+sponsor AUC .68739756 versus
+pure-trained .68542554; descriptive only, not a significance result. Broad
+reference validation20126keys:RF+sponsor .68319253/HGB+sponsor .68300963.
+
+Unknown-zero/all original23finished cells are preserved; approved recovery
+has fitted the sole missing2019HGB cell, final artifact/review pending.
+Other three remaining core batches execute sequentially. Full SEC acquisition
+retry uses the same1259scopedCIKs/cache, currently in progress; its prior stop
+was a transient local usage RPC failure before HTTP. Reviewed monitor repair
+retries only transport RPC errors at mostthree fresh reads; reserve/holdout/
+source-denial guards unchanged. No financial model claimed complete.
+
+Optimization: fixed two-thread training; DuckDB2GiB/two threads/no spill for
+historical/resource joins; cached source bodies and accepted model checkpoints;
+one full resource join after acquisition; at mosttwo concurrent heavy model
+jobs. Old stopped phase tasks and the untested B54 draft remain stopped.
+The sections below are historical checkpoints and do not supersede this one.
+
+## Active dinner continuation
+
+User authorizes completion of remaining pooled runs and maximum feasible SEC/
+institution coverage, using a light delta-only financial audit. Preserve
+accepted first core batch; acquire full B49v3 scoped company histories after
+five-request pilot, reuse annual institutions, finish B52 data and repaired
+B53 optional runs. Do not relax leakage/date/key/holdout guards or invent
+matches/zero-dollar values. User's explicit resource-audit reduction is
+prospectively recorded in ledger. Old stopped B45/B46/B47 tasks stay stopped.
+Pushed checkpoint213bc9c remains valid; new work starts from its verified state.
+
 ## Immediate Git checkpoint requested
 
 User explicitly requests push now without waiting for remaining work.

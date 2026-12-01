@@ -1,19 +1,30 @@
 # Leo/Giannis: Phase-by-Phase Drug Trial Prediction
 
-> **Latest pushed checkpoint:** the first pooled all-trials confirmed-outcome
-> batch completed and passed independent numerical replay. On20,126 known
-> validation outcomes, RF AUC design0.6657→+sponsor0.6832; boosting0.6568→0.6830.
-> Five other core batches, expanded resource downloads/fits and the actual
-> earlier-phase evidence build remain unfinished. The optional earlier-evidence
-> runner has an unresolved approval-gate review failure and must not fit real
-> data yet. See the [explicit completed/pending list](all-trials/README.md).
-> This is an incomplete checkpoint on `leo/giannis`, not main or final results.
+> **Push checkpoint (November 30):** all six core runs (144 models) and six
+> earlier-evidence extensions (72 models) passed independent numerical review.
+> All six resource-only batches have saved their 24 model cells; five have
+> numerical PASS evidence, while the last needs execution-state reconciliation
+> and review. Three of six combined resource/evidence comparisons passed;
+> the final three have not started. No live training process was present at
+> the latest check. This is an unfinished checkpoint, not a completed sweep.
+> The final holdout remains sealed. See [current results](all-trials/README.md).
+> Older running-status notes below describe previous execution checkpoints.
+
+> **Latest local execution:** all six pooled core runs passed independent
+> numerical replay (144models). On20,126 broad confirmed-outcome trials, RF AUC
+> design0.6657→+sponsor0.6832; boosting0.6568→0.6830. On the identical12,324
+> pure-phase validation rows, broad-trained RF+sponsor0.6874 versus pure-trained
+>0.6854. The full earlier-public-evidence dataset passed exhaustive independent
+> review; both full reference earlier-evidence model runs also passed. Full SEC
+> acquisition/resource joins passed; financial-model comparisons are continuing. See the
+> [completed/pending list](all-trials/README.md). No final holdout was opened.
+> Last pushed checkpoint213bc9c predates this continuation; main is unchanged.
 
 > **Current execution: separate pooled all-trials analysis.** Compare112938
 > broad records with68623 purePhase1/2/3 records; confirmedcompletion,
 > unknown-as-zero and3year documentation are distinct targets. Historical
-> trial-data replay and independent audits have run; new pooled model results
-> are not yet accepted. Phase2/3 earlier-public evidence is an additional
+> trial-data replay and independent audits have run; all six pooled core batches
+> are accepted. Phase2/3 earlier-public evidence is an additional
 > separately audited layer. See the [all-trials explanation and live status](all-trials/README.md).
 > Older "running" descriptions below refer to historical checkpoints: B45/B47
 > and earlier interrupted work remain stopped, not silently resumed.

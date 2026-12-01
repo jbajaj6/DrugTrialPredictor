@@ -46,8 +46,18 @@ def pin_base():
 
 def named_independent(value):
     name = value.get("evaluator")
-    identity = re.sub(r"[^a-z0-9]", "", name.rstrip("/").rsplit("/", 1)[-1].casefold()) if isinstance(name, str) else ""
-    return base.named_independent(value) and identity not in {"priorphasepublicb52", "priorphasemodelsb53"}
+    if not isinstance(name, str):
+        return False
+    # Compare known authors as identities, whether supplied as agent names,
+    # filenames, filesystem paths or qualified Python modules/symbols. Do not
+    # inspect parent path components: /root/non_author remains a valid name.
+    basename = name.strip().replace("\\", "/").rstrip("/").rsplit("/", 1)[-1].casefold()
+    if basename.endswith(".py"):
+        basename = basename[:-3]
+    identities = ["".join(c for c in part if c.isalnum()) for part in basename.split(".")]
+    identities = [part for part in identities if part]
+    return bool(identities) and all(base.named_independent({**value, "evaluator": identity})
+        and identity not in {"priorphasepublicb52", "priorphasemodelsb53"} for identity in identities)
 
 
 def inventory(directory, manifest, used=None):

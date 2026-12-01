@@ -5,7 +5,7 @@
 The new [runner](../src/phase_by_phase/prior_phase_models_b53.py) and
 [tests](../tests/test_prior_phase_models_b53.py) implement the optional model
 stage of the prospective [B52 extension](TASK_LEDGER.md), without editing B48
-or B52. They inherit B52's repair budget (repair1/3 used), not a fresh source
+or B52. They inherit B52's repair budget (shared repair2/3 now used), not a fresh source
 budget. No old stopped phase experiment, raw download, NLP/embedding,
 efficacy grader, source repair or Git push is invoked here.
 
@@ -181,7 +181,7 @@ PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=phase-by-phase/src .venv/bin/python \
 Executed checks before the final writer fixtures:24passed11.18s; extended
 three-scope/gate/cancellation/reuse version27passed13.37s. One intervening
 attempt stalled on host import I/O, was terminated143, then the unchanged
-retry passed. No criterion was relaxed. Final exact-source rerun: exit0,
+retry passed. No criterion was relaxed. Initial frozen-source rerun: exit0,
 **29passed in15.27s**, including complete synthetic preparation/dispatch/report/
 hash-manifest writers for core-prior and both resource-baseline groups. Those
 writer tests mock workers (zero fits) and assert full112938key retention,
@@ -219,3 +219,33 @@ no selection by highest AUC. The full final model artifact exists only after
 every supported cell completes and output inventories are written. Partial
 directories are never accepted performance. No real-data fit was run by this
 builder and no self-approval or new model score is claimed.
+
+## Shared extension repair2/3: independent-author alias gate
+
+Independent review of the initial29-test version found a real gate defect:
+known authors written as `prior_phase_models_b53.py`, filesystem paths or
+dotted modules (and the B52 source filename) were accepted as independent
+evaluators. The actual approval-gate probe exited1, despite the focused suite
+passing. Its immutable FAIL evidence SHA is
+`78ce80487df099278fe50dd2782621c0ed9d2afb53f8c26d75663a2d1dc9caa7`.
+No real B53 fit, network request or source approval occurred. That failure
+is preserved, not retroactively replaced by the earlier synthetic pass.
+
+The coordinator authorized a B53-only bounded repair: normalize the final
+filesystem-name component, Python extension and dotted module/symbol
+components before applying the existing known-author exclusions. Windows and
+POSIX paths, case variants and qualified module forms cannot turn the B52/B53
+authors into independent reviewers. The shared `named_independent` helper
+protects both prefit approval and baseline numerical reuse. Named non-author
+reviewers, including `/root/resource_models_b43`, remain eligible; no parent
+directory is mistaken for the reviewer's identity. B48/B52 and every source/
+feature/label/cohort/model/timing criterion are unchanged.
+
+Executed the focused command above after this repair: exit0,
+**41passed in13.85s**. Twelve author filename/path/module variants are exercised
+end-to-end at baseline reuse and within the actual prefit gate; positive
+non-author identities also pass. All existing fixed-estimator missing/unseen,
+xz3/fresh-process portability, exact binding, cancellation and complete
+synthetic writer tests reran. **Shared extension repair budget:2/3 used**.
+Independent evaluator review of these exact new hashes is still required
+before real B53 execution; no builder self-approval or fit is granted.
