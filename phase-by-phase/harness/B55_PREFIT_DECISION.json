@@ -1,0 +1,30 @@
+{
+  "allow_model_fits": true,
+  "approved_group": "resource_regimen_text",
+  "approved_mode": "full",
+  "approved_years": [
+    2016,
+    2017,
+    2018,
+    2019
+  ],
+  "baseline_manifest_sha256": "155722823abfbe7324c6e4fd9579023c938d59647933f7e34dd9090676640e56",
+  "basis": "Exact first-public B11 child versions/date and B48 112938 keys; 40 numeric regimen-only features; B53 accepted exact_probable HGB saved predictions and all chronological fold keys/labels replayed; fixed HGB settings and live B48 resource guard unchanged.",
+  "code_sha256": "d4c607f83c7734ade883f79fdb8b67bfd903f98875ccdef36ce045f9178edfb6",
+  "cohort": "all",
+  "data_manifest_sha256": "f948662f05e048bad2cf0aec09d2437c251d6755995ab7deea3cf39c1e49057a",
+  "decision": "PASS_REAL_DATA_CHECKS",
+  "evaluator": "independent_evaluator",
+  "feature_manifest_sha256": "af62b7a90392b6644f8dbbee748fe0a7b47a4099ca2efda65d290c555748178f",
+  "independent": true,
+  "model": "hist_gradient_boosting",
+  "outcome": "reference",
+  "resource_manifest_sha256": "6d85e2c4f5e95834ce784cd64a0b18a5656709501a597b2f5c3a50e36f18d24e",
+  "restrictions": [
+    "One new B53 exact_probable plus B55 regimen cue/hash model; full development years 2016\u20132019 only.",
+    "No final holdout or generic trial text; no causal or observed dosing claim.",
+    "Prefit approval only; postfit numerical acceptance requires independent replay."
+  ],
+  "task": "B55_PREFIT",
+  "test_sha256": "d0bfde3ec8b1940eda7c0049bc5c7e66a1ca7546ff9f23003045556c0879a48b"
+}
