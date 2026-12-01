@@ -1,16 +1,16 @@
 # Leo/Giannis: Phase-by-Phase Drug Trial Prediction
 
-> **Push checkpoint (November 30):** all six core runs (144 models) and six
-> earlier-evidence extensions (72 models) passed independent numerical review.
-> All six resource-only batches have saved their 24 model cells; five have
-> numerical PASS evidence, while the last needs execution-state reconciliation
-> and review. Three of six combined resource/evidence comparisons passed;
-> the final three have not started. No live training process was present at
-> the latest check. This is an unfinished checkpoint, not a completed sweep.
-> The final holdout remains sealed. See [current results](all-trials/README.md).
-> Older running-status notes below describe previous execution checkpoints.
+> **Current continuation (November 30):** all six core runs (144 models), six
+> earlier-evidence extensions (72 models), and six resource-only batches
+> (144 models) and allsix combined resource/evidence runs (72 models) passed
+> independent numerical review:432completed model cells in this fixed pooled
+> development sweep. Recovery preserved four fits and computed only eight
+> unfinished fits;87originalfiles unchanged. Original failures stay recorded.
+> Final combined code checks:247passed; independent recovery:37distinct checks.
+> Final holdout sealed; see [results, inputs and leakage checks](all-trials/README.md).
+> Older status notes below are historical, not evidence of currently live jobs.
 
-> **Latest local execution:** all six pooled core runs passed independent
+> **Earlier execution checkpoint (superseded above):** all six pooled core runs passed independent
 > numerical replay (144models). On20,126 broad confirmed-outcome trials, RF AUC
 > design0.6657→+sponsor0.6832; boosting0.6568→0.6830. On the identical12,324
 > pure-phase validation rows, broad-trained RF+sponsor0.6874 versus pure-trained
@@ -18,7 +18,7 @@
 > review; both full reference earlier-evidence model runs also passed. Full SEC
 > acquisition/resource joins passed; financial-model comparisons are continuing. See the
 > [completed/pending list](all-trials/README.md). No final holdout was opened.
-> Last pushed checkpoint213bc9c predates this continuation; main is unchanged.
+> Prior pushed checkpoint:da93fc0. Main is unchanged.
 
 > **Current execution: separate pooled all-trials analysis.** Compare112938
 > broad records with68623 purePhase1/2/3 records; confirmedcompletion,

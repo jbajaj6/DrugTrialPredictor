@@ -1,5 +1,104 @@
 # Task ledger
 
+### Publish completed pooled sweep — explicit user push request
+
+User requests Gitpush. Publish seven reviewed modified source/test/doc files
+on leo/giannis only, preserving independent results and247-test evidence.
+Exclude untracked untested all_trials_report_b54.py, ignored data/models and
+credentials. No model rerun, forcepush, main edit or history rewrite. Prior
+remote checkpointda93fc0; actual newcommit/push status verified after execution.
+
+### Final comparison execution recovery and requested leakage regression checks
+
+COMPLETED: final22numericalPASS actualexit0/95.298691s,12models/59718keyed
+probabilities/138hashes, evidence05c6aae0051869e8b1232957bfcd080f0fede2f033c2c1f6ccffdef44128a2f7.
+Targetedoriginal87files/fourreused byte-equalityPASS actualexit0/.076423s;
+binding70fd455d33992bcad1b059d3c2820a6aac0c6ca6eb25920539f60e9a66b09217.
+Original21actualexit1 retained;22actualexit0 accepted in SQLite. Finalcumulative
+1330.619125s<3600. Allsixresourcebaseline/allsixcombined plus previouscore/
+coreprior accepted:432distinctcompletedmodelcells. No pending fits/reviews
+in this fixed pooled sweep. Independent finalrecord in B50_ALL_TRIALS_EVALUATION.md
+SHA d39b5752ef6a6bf7d96d621ae8959785506e24c3ec7a70d9ceacb6cfa4a93d2e.
+Updated phaseREADME/all-trialsREADME/currentstate; final18-point leakage
+checklist explicitly includes residual identity/vintage/entity-reuse limits.
+No new tuning/NLP/sources/finalholdout or Gitpush. Documentation firstpatch
+missed exactcontext, changed nofiles; corrected patch applied successfully.
+
+Final root command exited0:247passed31.24s:
+`PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=phase-by-phase/src:phase-by-phase/harness .venv/bin/python -m pytest phase-by-phase/tests/test_all_trials_b48.py phase-by-phase/tests/test_all_trials_resources_b49.py phase-by-phase/tests/test_prior_phase_public_b52.py phase-by-phase/tests/test_prior_phase_models_b53.py phase-by-phase/tests/test_supervisor.py phase-by-phase/tests/test_run_remaining_execution.py phase-by-phase/tests/test_resume_b53_execution.py -q`.
+This current-source scoped suite includes the repaired recovery helper and
+does not claim the entire historical suite is green; prior B35 failures remain.
+
+Recovery22 finished actualexit0, all12cells complete:4preserved/8new,
+cumulative1330.438164s<original3600s, original21actualexit1 retained. Fresh
+manifest ea9d68a739af18195153e6584f83f1608d3ba0be772b58933338637c6f50b9c2.
+Independent final numerical oracle and narrow87originalfile/fourreused check
+are executing; no training fits remain pending. Do not promote scores until
+those final checks pass. Root finalcombined seven-file regression suite also
+launched against the exact current helper/scientific sources.
+
+Independent review18 accepted141.802851s/12models/102888keyed probabilities;
+19 accepted112.341924s/12models/61260probabilities; supervisor acceptances
+recorded. Final21 independently authenticated87files/60inputs/4completecells.
+Auditor37distinct synthetic/adversarial checks passed (builder31PASS8.47s;
+two reviewer-added global-order fixtures corrected to protocol keyed equality,
+not a source criterion waiver). Exact gate33a2442db55548c87f63c7d93774e25d0a86bdecea43093ab6e5a751a17927b8
+in b50_b53_prior_execution_recovery_2026-11-30_v1/resume_approval.json;
+evaluation053b41271ab888714bbbea9ad411a23f744f946995af8e5472264000d0f65e76.
+Helper1f95aeba19325e30e0284fefcf02cead55a26e1d60572c919236058c84cd41ca,
+tests87059bf3836da47daa8282d2fde3ab4389766950770a4bdd0a0c32087d7f9c53.
+Root launched reviewed run_remaining_execution.py with exact pins and helper
+CLI `--original .../b53_three_year_pure123_resource_prior_models_2026-11-30_v1 --recovery-approval .../b50_b53_prior_execution_recovery_2026-11-30_v1/resume_approval.json --out .../b53_three_year_pure123_resource_prior_models_2026-11-30_resume1`.
+Detachedouter88363, supervised22/model88379 actuallyrunning; outerlog
+three_year_pure123_resource_prior_recovery_outer1.log. Fresh quota/disk guards,
+originaldeadline1796100300.601151, originalfailed21exit1 unchanged. No source
+or baseline refit; numerical final/reused-original review still required.
+
+Root executed `PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=phase-by-phase/src:phase-by-phase/harness .venv/bin/python -m pytest phase-by-phase/tests/test_all_trials_b48.py phase-by-phase/tests/test_all_trials_resources_b49.py phase-by-phase/tests/test_prior_phase_public_b52.py phase-by-phase/tests/test_prior_phase_models_b53.py -q`:
+exit0,198passed18.22s. Synthetic/adversarial checks only, not a new real-data
+audit or model-performance acceptance. Input categories and exact tested
+boundaries are documented in all-trials/README.md with residual retrospective
+identity/vintage limitations. No frozen scientific source changed.
+
+Continuation observed attempts18/19 completed with actual exit0 (831.206584s/
+796.049715s), awaiting independent numerical acceptance. Attempt21 final
+three_year/pure123 resource_prior exited1 after281.716007s on
+`supervisor.GateError: App Server rate-limit request failed`; preserve this
+failure and its four completed-cell artifacts. No score-driven scientific
+change is authorized. Builder may extend the existing execution-only resume
+helper/tests from resource_baseline to the frozen prior scopes, retaining
+exact hashes/groups/inputs, unused output, independent gate and the original
+3600second wall deadline including downtime. Preserve actual original exit1,
+not an invented success or unknown. At most three execution repairs, without
+resetting scientific source budgets. Auditor independently checks/tests the
+helper and original checkpoint before recovery fits. Evaluator continues
+unchanged numerical replay of18/19 and eventual recovered21. Existing accepted
+data/models remain untouched, holdout sealed. Root runs the four existing
+B48/B49/B52/B53 focused suites to answer the user's requested code/leakage
+evaluation; these synthetic checks do not replace full-data/model evidence.
+
+### Finish the three remaining comparisons — explicit user authorization
+
+User requests finish now and show preliminary results. Resume only the three
+unchanged combined tasks from the pushed da93fc0 checkpoint; no data rebuild,
+new feature/model/tuning or holdout access. Unknown_zero/pure123 and
+three_year/all have exact independent gates and unused output paths, so run
+these two immediately using the unchanged reviewed launcher. Start the last
+three_year/pure123 comparison only after its missing baseline review/gate and
+a free training slot. Keep fresh usage/disk guards, fixed per-task caps and
+two heavy jobs maximum. Launch outer wrappers in separate process sessions
+with explicit logs/PIDs, so a chat-status response is not the queue lifetime.
+Do not claim continuation without checking actual processes.
+
+Last resource-only attempt17 has a completed24cell/rootmanifest artifact but
+lost launcher status, no observed exit. Preserve17 interrupted/exitNULL after
+PID absence check; independent evaluator must execute the existing unchanged
+numerical oracle as a separate supervised600s verification task with its own
+actual exit. Numerical acceptance of the artifact is not a fabricated exit0
+for original17 and does not refit any model. Issue its baseline reuse/prior
+gate only after this review. Existing15/16 independent PASS acceptances can
+be recorded without re-audits. No new scientific source change authorized.
+
 ### Immediate user-requested push: honest unfinished checkpoint
 
 User requests Gitpush now, not after further model work. Read-only check:

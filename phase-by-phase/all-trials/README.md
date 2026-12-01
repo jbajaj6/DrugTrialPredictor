@@ -4,17 +4,122 @@
 
 - **Core:** six runs / 144 models independently replayed.
 - **Earlier-phase extension:** six runs / 72 additional models independently replayed.
-- **Resources only:** all six batches saved 24 model cells each; five have
-  independent numerical PASS evidence. The last needs launcher-state
-  reconciliation and its numerical review.
-- **Resources + earlier evidence:** three completed comparisons independently
-  passed; three planned comparisons have not started.
-- **Execution:** no live training process at the latest check. Saved outputs
-  are retained; pending jobs must resume from that state, not repeat finished fits.
+- **Resources only:** all six batches independently passed numerical review.
+  One lost original launcher exit remains unknown; a separate supervised
+  verification exited zero. This does not invent an original successful exit.
+- **Resources + earlier evidence:** allsix comparisons independently accepted
+  (72models). Final recovery22 exitedzero, preserved four fits and fitted only
+  eight unfinished plans; all87originalfiles unchanged. Numerical replay
+  passed12models/59,718keyed probabilities in95.30s. Original21failedexit1
+  remains recorded; original3600s deadline was not reset.
+- **Development sweep complete:** 432distinct completed model cells across
+  core, prior-only, resources and combined groups. No training or numerical
+  review remains pending for this fixed pooled sweep. This is not completion
+  of every older phase-specific, NLP or final-test task.
 - **Final holdout:** sealed; no final-test performance claim.
 
-This push is a transparent partial checkpoint. Older descriptions of active
+This is a completed development checkpoint. Older descriptions of active
 queues below are historical, not evidence that those processes remain alive.
+
+### Final three-year completion results
+
+These are matched within each cohort and concern documented completion
+within three calendar years, not eventual clinical success.
+
+| Inputs | Broad RF | Broad boosting | Pure1/2/3 RF | Pure1/2/3 boosting |
+| --- | ---: | ---: | ---: | ---: |
+| Design + sponsor history | .7881 | .7854 | .8412 | .8411 |
+| + earlier-phase evidence | .7871 | .7858 | .8409 | .8406 |
+| + resources instead | .7843 | .7838 | .8391 | .8405 |
+| + resources + earlier evidence | .7833 | .7857 | .8384 | .8409 |
+
+**Conclusion:** no consistent added-information ranking improvement under
+these fixed specifications. More matching coverage is not automatically more
+predictive value. Do not tune against the sealed final holdout to reverse a
+negative finding. RF1000trees/HGB200iterations and all input definitions stayed
+fixed; recovery changed execution mechanics only.
+
+## Executed code evaluations and leakage checks
+
+The final combined current-source regression command exited zero:
+**247 passed in31.24s**, including the monitoring and repaired recovery code.
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=phase-by-phase/src:phase-by-phase/harness .venv/bin/python -m pytest phase-by-phase/tests/test_all_trials_b48.py phase-by-phase/tests/test_all_trials_resources_b49.py phase-by-phase/tests/test_prior_phase_public_b52.py phase-by-phase/tests/test_prior_phase_models_b53.py phase-by-phase/tests/test_supervisor.py phase-by-phase/tests/test_run_remaining_execution.py phase-by-phase/tests/test_resume_b53_execution.py -q
+```
+
+The latest focused regression command exited zero: **198 passed in18.22s**.
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=phase-by-phase/src:phase-by-phase/harness .venv/bin/python -m pytest phase-by-phase/tests/test_all_trials_b48.py phase-by-phase/tests/test_all_trials_resources_b49.py phase-by-phase/tests/test_prior_phase_public_b52.py phase-by-phase/tests/test_prior_phase_models_b53.py -q
+```
+
+These are synthetic/adversarial code checks, including actual DuckDB queries
+on fixtures and real estimator fits on synthetic missing/unseen categories:
+
+| Check | What must happen |
+| --- | --- |
+| Historical outcome cutoff | A completion first public on/after a training cutoff is not already-known training success. |
+| Already-known outcomes | A target already terminal at its checkpoint cannot masquerade as a new forecast. |
+| Calendar horizon | Three-year maturity handles leap days, anniversaries, reopened records and contradictory statuses explicitly. |
+| Final holdout | Status projections reject 2024+ outcome rows and out-of-scope trial IDs. |
+| Sponsor track record | Only past available outcomes contribute; no future global prior is fitted. |
+| Version/child joins | Trial/version keys must match; earlier evidence must be strictly before the target checkpoint. |
+| No stale results | Select the latest whole earlier-trial version; removed fields cannot survive from an older version. |
+| Treatment attribution | Exclude controls/ambiguous combination attribution; preserve unknowns and valid safety denominators. |
+| Financial availability | Filing must precede the checkpoint; exact/probable branches replace rather than duplicate amounts. |
+| Institution/unit policy | Date-boundary rules apply; NIH dollars and NSF thousands remain separate measures. |
+| Source integrity | Tampered bodies, metadata, URLs, hashes and missing journal bindings fail closed; unattempted downloads are not invented 404s. |
+| Predictor firewall | Only declared columns enter fitting; own future status/results, identifiers and audit text cannot become predictors. |
+| Fair comparison | Duplicate/missing keys, changed labels, wrong cohort/year/group and incomplete baselines are rejected. |
+| Train-only preprocessing | Imputation/encoding/scaling fit on training rows; unknown validation categories remain supported. |
+| Saved-model execution | Fixed estimators fit, serialize, reload in a fresh process and reproduce predictions. |
+| Independent acceptance | A generic data pass or the author's own approval cannot authorize baseline/model reuse. |
+
+Separate **real-data audits** authenticated the full trial/resource/prior
+artifacts; the prior audit rederived all33 numeric evidence columns. Separate
+**numerical model reviews** reload completed models, replay saved validation
+probabilities, check exact keys/labels/settings and recompute AUC, average
+precision, Brier score and log loss. Passing synthetic tests alone is not a
+real-data audit or evidence that resources improve predictions.
+
+### What actually enters the estimators
+
+**44 design fields → +3 sponsor-history fields → +45 resource fields →
+optionally +33 earlier-phase evidence fields.** The richest fixed comparison
+has125 inputs; core has47. Exact-only and exact-plus-probable resource
+matching are alternative branches, not90 resource fields stacked together.
+
+- **Design:** first-public study type, phase, randomization/allocation,
+  masking, intervention model/purpose, sponsor class, planned enrollment,
+  arm/intervention/link counts, age/sex/healthy-volunteer eligibility,
+  comparator flags, condition/outcome counts and explicit missingness.
+- **Sponsor:** previously finished-trial count, smoothed prior stopping rate,
+  and first-trial indicator, constructed from already-public history.
+- **Resources:** observed flags, signed-log amounts and ages for company
+  cash/assets/liabilities/R&D/operating cash flow/revenue; cash-to-assets and
+  R&D-to-assets; NIH award counts/funding and NSF higher-education R&D
+  categories, with their observation flags and ages.
+- **Earlier phases:** eligible trial/arm/regimen/design-pattern counts,
+  available enrollment and completion/stopping summaries, primary-reporting
+  coverage and valid-denominator serious-adverse-event summaries. A count of
+  reported p-values is coverage, not an efficacy grade. Phase2 gets eligible
+  Phase1 history; Phase3 gets eligible Phase1/2 history. Missing history does
+  not remove the target trial.
+
+**Not inputs:** the target's own eventual completion/results/stopping reason,
+later revised enrollment, future Phase3 evidence, raw names/NCT IDs, or free
+text/embeddings. Later target records supply labels only. Rich raw/cleaned
+child tables remain available for later separately declared text work.
+
+**Remaining scientific limits:** current company identities, probable
+associations, hospital/university affiliations and revised annual institution
+vintages are retrospective sensitivity assumptions. These tests do not prove
+historical legal identity or original publication vintage. Same-name drug
+links remain candidate associations, not verified ingredient/indication
+matches. Time-split validation allows recurring sponsors/drugs and is not a
+claim about entirely unseen organizations or drugs. Repeated development
+comparisons have already been seen; the final holdout remains sealed.
 
 The exact push-checkpoint test command passed **81 tests in 31.81 seconds**:
 `PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=phase-by-phase/src:phase-by-phase/harness .venv/bin/python -m pytest phase-by-phase/tests/test_prior_phase_models_b53.py phase-by-phase/tests/test_supervisor.py phase-by-phase/tests/test_run_remaining_execution.py phase-by-phase/tests/test_resume_b53_execution.py -q`.
@@ -144,7 +249,14 @@ scores, not percent accuracy or evidence of efficacy.
 These rows answer different questions and sometimes evaluate different
 populations. The0.8412does **not** replace the0.6832eventual-completion score:
 it concerns three-year documentation in pure-phase trials. AUC is ranking,
-not percent correct. Unknown-as-zero has poor calibration: broad RF logloss
+not percent correct. In the same reviewed three-year artifacts, a training-only
+phase-category-rate baseline has AUC0.5894broad/0.6402pure, versus
+RF0.7881/0.8412. Pure-phase RF AUC by validation year is0.8292(2016),
+0.8357(2017),0.8421(2018),0.8584(2019); the pooled score is therefore not
+solely an across-year aggregation effect. These checks do not establish that
+all timing/identity assumptions are correct, or that a later-year rise is
+caused by model improvement rather than a changing trial population.
+Unknown-as-zero has poor calibration: broad RF logloss
 1.0332 and Brier0.3409; boosting logloss2.1510/Brier0.4319. Earlier training
 cutoffs contain unresolved trials that later mature, making the blanket
 negative assumption especially problematic. This is a sensitivity result,
@@ -261,7 +373,37 @@ RF core/exact/probable AUC0.6710/0.6745/0.6739; boosting0.6565/0.6575/0.6551;
 logistic0.6642/0.6602/0.6529 on the same35,140NCTs. Mixed small changes do not
 fix the unknown-as-zero label/calibration problem described above.
 
-### Current continuation after the pushed checkpoint
+### Additional independently verified comparisons
+
+Allsix resource-only batches passed. The remaining resource-only RF results
+are three-year broad0.7881→0.7843, three-year pure0.8412→0.8391 and
+unknown-zero pure0.7092→0.7119 (core→exact/probable resources).
+
+Combined unknown-zero/pure and three-year/broad runs then passed independent
+replay of12models each:61,260 and102,888keyed probability rows respectively.
+
+| Same-key target/cohort | Model | Resources AUC | Resources + earlier evidence AUC |
+| --- | --- | ---: | ---: |
+| Unknown-zero / pure1/2/3 | RF | 0.7119 | 0.7116 |
+| Unknown-zero / pure1/2/3 | Boosting | 0.6989 | 0.7013 |
+| Unknown-zero / pure1/2/3 | Logistic | 0.6801 | 0.6790 |
+| Three-year / broad | RF | 0.7843 | 0.7833 |
+| Three-year / broad | Boosting | 0.7838 | 0.7857 |
+| Three-year / broad | Logistic | 0.7608 | 0.7597 |
+
+Unknown-zero/pure RF paired delta-AUC interval[-.002187,.001498] includes
+zero; Brier improves.3328→.3234 but calibration remains poor. Broad three-year
+RF paired delta interval[-.001839,-.000026] is slightly negative; Brier
+worsens.158175→.158554. These are200-draw pointwise sponsor-cluster bootstrap
+intervals, not multiplicity-adjusted discovery claims. Small mixed changes
+are not evidence of a generally superior added-information model. The final
+three-year/pure combined run also independently passed:
+RF.839102→.838409, boosting.840452→.840950, logistic.818725→.816384.
+RF paired delta-AUC interval[-.001693,.000195] and boosting interval
+[-.000190,.001263] include zero; RF Brier.145022→.145514 is slightly worse.
+Allsix combined comparisons are now numerically accepted.
+
+### Earlier execution history (superseded by the completed checkpoint above)
 
 - Both confirmed-outcome core runs passed independent model/prediction/metric
   replay. On the identical12,324 pure-phase validation rows, broad-trained
@@ -637,3 +779,66 @@ See the [prospective task ledger](../harness/TASK_LEDGER.md),
 Underlying registry records: ClinicalTrials.gov. Historical versions:
 Anamnesis Data, CC BY-NC 4.0; retain the dataset attribution and full citation
 in the [parent project README](../README.md).
+
+## Final leakage-prevention checklist
+
+These are implemented and tested controls, not a guarantee of zero leakage:
+
+1. **Freeze the question:** completion, unknown-as-zero and three-year
+   documentation are separate targets; do not relabel them as efficacy.
+2. **Freeze the checkpoint:** target design comes from its first public
+   version, not today's revised record. First public is not necessarily
+   before enrollment or the sponsor's internal decision.
+3. **Join the correct version:** trial/version/child keys must agree;
+   one-to-one model joins reject duplicate, missing or mismatched keys.
+4. **Keep the target's future out:** own later status, results, actual
+   enrollment and stopping reason supply no predictor values.
+5. **Date earlier evidence:** earlier-trial public versions must strictly
+   precede the target checkpoint; exclude self-links and do not carry forward
+   results deleted from a newer selected whole record.
+6. **Respect treatment attribution:** controls and ambiguous combination
+   attribution remain excluded/unknown, with original arms/denominators kept.
+7. **Date sponsor history:** only already-public prior outcomes contribute;
+   no future full-dataset success-rate prior or target outcome is inserted.
+8. **Date labels at each training cutoff:** eventual outcomes cannot become
+   known training answers before their public availability. Handle reopened,
+   contradictory and imprecisely dated status records explicitly.
+9. **Require horizon maturity:** three-year labels need their full calendar
+   observation window; unresolved lifetime outcomes are not confirmed failure.
+   The separately requested unknown-zero sensitivity explicitly marks its
+   assumed negatives and reports poor calibration.
+10. **Validate forward in time:** rolling2016–19 trials are predicted from
+    earlier eligible training data, not a random mix of past/future trials.
+11. **Date finances:** eligible filings precede checkpoints; period end may
+    not be after filing. Fiscal-year names alone do not establish availability.
+12. **Separate institution policies:** apply annual release cutoffs, keep
+    NIH/NSF units distinct and avoid parent/child double-counting. Original
+    annual publication vintage is not verified for every value.
+13. **Use an explicit predictor allowlist:** identifiers, raw sponsor/drug
+    names, audit metadata and unprocessed/free-text result reports are not
+    silently passed into estimators. NLP was not added in this sweep.
+14. **Fit preprocessing on training only:** medians, missing indicators,
+    scaling and category vocabularies are independently checked against the
+    saved training rows, never learned from validation rows.
+15. **Compare identical outcomes and rows:** feature ladders use the same
+    validation keys/labels/years; accepted baseline probabilities are reused,
+    not opportunistically refitted or compared on favorable subsets.
+16. **Freeze settings and preserve failures:** source/input/model hashes and
+    RF/HGB settings stay fixed; recovery reuses complete fits without tuning
+    after an unfavorable score or erasing failed attempts.
+17. **Seal the final holdout:** 2024+ final outcomes remain unavailable to
+    development; these are adaptive development comparisons, not final-test
+    evidence or multiplicity-adjusted discoveries.
+18. **Independently reproduce outputs:** authenticate artifacts, reload saved
+    models, reproduce probabilities and recompute metrics before acceptance;
+    passing unit tests alone is insufficient.
+
+**Remaining risks, not solved by these checks:** contemporary company matches
+can encode future identity/survival, probable institution affiliations can be
+wrong, revised annual tables can contain later corrections, and candidate
+drug-name links need not identify the same ingredient/indication. Missing
+results are selective. Sponsors/drugs may recur across chronological folds,
+so this is not unseen-entity generalization. High AUC does not remove these
+limitations; original-vintage/identity-strict and unseen-entity validation
+would be separately declared sensitivity work, not an excuse to tune the
+sealed holdout. No claim of perfect leakage prevention is made.

@@ -1,5 +1,85 @@
 # Current verified project state
 
+## Fixed pooled development sweep COMPLETE and independently accepted
+
+Allsix core144models, sixcore-prior72, sixresourcebaseline144 and sixcombined
+resource-prior72 now independently accepted:432distinct completedmodelcells.
+No further fits or numerical reviews remain for this scope. Older stopped
+phase-specific tasks/NLP/finalholdout remain separate, not silently completed.
+Finalrecovery22actualexit0 accepted, manifest ea9d68a739af18195153e6584f83f1608d3ba0be772b58933338637c6f50b9c2;
+12models/59718probabilities/138hashes independentlyreplayed95.298691s,
+evidence05c6aae0051869e8b1232957bfcd080f0fede2f033c2c1f6ccffdef44128a2f7.
+Targetedoriginal87files/4reused unchanged;8new only; original21failedexit1
+retained; binding70fd455d33992bcad1b059d3c2820a6aac0c6ca6eb25920539f60e9a66b09217.
+Finalcumulative1330.619125s<original3600s. Supervisor22accepted.
+
+Root finalcurrent-source7file suite247PASS31.24s. Not a historicalfullsuite
+claim (oldB35failures unresolved). All-trialsREADME now has executedcommand,
+inputgroups/featurecounts, detailed leakagetesttable, exactcompletedresults,
+and current-identity/revisedannualvintage/candidate-link limitations.
+Finalthree-year RF core→resources→combined: broad.788127→.784280→.783326;
+pure.841239→.839102→.838409. No consistent added-information rankinggain.
+Finalpureboostingresource.840452→combined.840950; bothRF/boosting paired
+delta-AUC intervals includezero. Holdoutsealed; no new tuning/source work.
+User now requests publishing this completed checkpoint on leo/giannis only;
+prior pushed checkpointda93fc0. Verify actual push outcome separately.
+Older running/pending sections below are historical and superseded.
+
+## Current continuation and leakage regression evidence
+
+Attempts18/19 completed actualexit0/831.206584s and796.049715s. Independent
+review19 passed12models/61260keyedpredictions in112.341924s; supervisor19 now
+accepted. Unknown-zero/pure RF resourcebaseline .711887791→combined
+.711639983; poor calibration and assumed-negative target caveat remain.
+Review18 continues. Allsix resourcebaseline batches passed independently.
+
+Final21 failed actualexit1 on fresh usageRPCGateError; four complete cells,
+eight unfinished plans, all60frozen inputfiles/87originalfiles authenticated.
+Originaldeadline1796100300.601151 includes downtime. Builder execution-only
+helperextension1f95aeba…/tests87059bf3… passed31tests8.47s; independent auditor
+review/gate required before preserve4/fit8 fresh resume1. No source/model/
+feature/scientific definition change; originalfailure preserved.
+
+Root B48/B49/B52/B53 focused regression command exited0:198passed18.22s.
+Actual inputgroups and leakage-boundary evaluation table added at front of
+all-trials/README.md, including explicit current-identity/revisedannualvintage
+and candidate druglink limitations. Synthetic passes are not independent
+data/model evidence. Finalholdout sealed; new request asks final checklist
+of verified leakage guards plus unresolved scientific assumptions.
+
+## Finishing the three missing combined comparisons
+
+User explicitly requests finish now and preliminary results. No new scientific
+settings/data/models are being designed. Two actual combined jobs started:
+attempt18 three_year/all (modelPID81673, detached outer81639) and attempt19
+unknown_zero/pure123 (modelPID81674, detached outer81638). Both were observed
+with live fit-workers and completed-cell progress. Original source/approval
+pins unchanged. Exact outputs retain original planned v1 names, unknown-zero
+pure baseline points to the accepted fresh resume1 artifact.
+
+All six resource baselines now independently passed. Last artifact911c0ad5…
+passed separate supervised verification20:actualexit0/160.599833s, numerical
+156.181182s,253hashes/24models/119436saved probabilities. Evidence7015b056…,
+explicit original-exit provenancea6a2580c…. Original17 remains interrupted/
+exitNULL; no fabricated successful model exit. Verification20 accepted;15/16
+existing independent acceptances also recorded. Exact finalpure prior gate
+7b2e18ee…/reuse7abf48cf… issued.
+
+Final three_year/pure123 combined task is queued in detached PID81909, log
+b53_supervisor_2026-11-30_v1/three_year_pure123_combined_queue_detached1.log.
+It requires that exact independent gate/reuse and fewer than two running
+training tasks; live usage/disk controls and bounded3600s wait. Outer model
+launchers use separate sessions/logs so chat-response lifetime is not their
+queue lifetime. Confirm actual processes on subsequent status questions.
+Independent resource_models_b43 watches/replays the final three completed
+artifacts once each, ≤600s. Root records their acceptance and final tables.
+No further fits/source audits needed after those three; holdout sealed.
+
+Preliminary same-key broad reference RF AUC:design .6657,+sponsor .6832,
++resources .6858,+resources+prior .6838. Three-year RF resources decline
+.7881→.7843broad/.8412→.8391pure; more data is not automatic ranking gain.
+All scores are development evidence, not accuracy/efficacy/final-test claims.
+
 ## Immediate requested branch push checkpoint
 
 Latest read-only process check found NO live training process. Last pure
