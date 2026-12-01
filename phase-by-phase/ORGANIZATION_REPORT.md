@@ -61,5 +61,30 @@ Post-edit verification:
   the observed DuckDB version made explicit because the legacy requirements file
   does not declare that imported dependency.
 
-The final commit, push, and branch-synchronization evidence will be added after
-those operations complete.
+The ORG1 record ended before its final commit, push, and branch-synchronization
+evidence was added. That sentence describes the historical ORG1 checkpoint,
+not an active operation in this ORG2 pass.
+
+## ORG2 navigation pass — 2026-12-01
+
+This is a later, separate organization pass. Jai's repository was not edited;
+no model, dataset, accepted run, or historical evaluation was changed.
+
+- Added `results/`, `sql/`, and `evaluations/` indexes and a source-code map.
+- Added a visualization source-to-output index and grouped three previously
+  untracked presentation builders under `visualizations/code/`. Their output
+  names and destination remain unchanged.
+- Updated the newcomer overview with the accepted 432-cell pooled sweep and
+  identified older results as historical. Uncommitted B54/B55 work remains
+  local and outside this organization publication.
+- Fixed the repository-map link to the current results page and added a short
+  navigation bar to the detailed research README.
+- Preserved all accepted path-sensitive source, datasets, outputs, tests,
+  manifests, and independent evaluations.
+
+Verification: 342 local links in 12 navigation/status documents checked with
+zero missing; `git diff --check` and the existing harness check exited zero.
+The three moved builders imported with repository and output paths intact.
+A separate blind newcomer review found four navigation defects, and its
+read-only recheck confirmed all four fixes. The earlier ORG1 test counts above
+are historical evidence, not a claim that a new whole-suite run occurred here.

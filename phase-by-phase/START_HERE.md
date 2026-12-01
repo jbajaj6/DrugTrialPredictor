@@ -14,14 +14,16 @@ efficacy, regulatory approval, or verified drug-program success.
 
 ## Recommended reading order
 
-1. **This page** — scope, workflow, strongest findings, and limitations.
-2. [Repository map](REPOSITORY_MAP.md) — where code, tests, evidence, and data live.
-3. [Reproduction guide](REPRODUCING.md) — the shortest path to validate the work.
-4. [Detailed research record](README.md) — executed experiments and methods in
+1. **This page** — scope, workflow, current result, and current blockers.
+2. [Results and run order](results/README.md) — accepted results, run families,
+   and unfinished work.
+3. [Repository map](REPOSITORY_MAP.md) — where code, SQL, figures, and evidence live.
+4. [Reproduction guide](REPRODUCING.md) — the shortest path to validate the work.
+5. [Detailed research record](README.md) — executed experiments and methods in
    reverse chronological order.
-5. [Task ledger](harness/TASK_LEDGER.md) — preregistration, acceptance criteria,
+6. [Task ledger](harness/TASK_LEDGER.md) — preregistration, acceptance criteria,
    exact commands, and independent evaluation evidence.
-6. [Historical data decisions](HISTORICAL_DATA_DECISIONS.md) and the
+7. [Historical data decisions](HISTORICAL_DATA_DECISIONS.md) and the
    [cleaned-data schema](HISTORICAL_CLEANED_SCHEMA.md) — provenance and field rules.
 
 The dated [November 19 status](STATUS.md) and [November 19 results](RESULTS.md)
@@ -48,7 +50,15 @@ Future outcome fields are labels only. They never become checkpoint features.
 Missing data remains unknown rather than being silently converted to failure.
 The 2024+ final outcome holdout remains sealed.
 
-## Best supported results so far
+## Current result and status
+
+| Area | Latest verified state | Detail |
+| --- | --- | --- |
+| Fixed pooled development sweep | 432 model cells independently accepted across core, earlier-evidence, resources-only, and combined inputs | [Results and run order](results/README.md) |
+| B35 operations/text | Blocked under its existing repair budget | [B35 evaluation](harness/B35_INDEPENDENT_EVALUATION.md) |
+| Final outcome holdout | Sealed | [Execution rules](harness/EXECUTION_RULES.md) |
+
+## Earlier independently checked results
 
 These are development-set findings, not final-holdout performance:
 
@@ -58,8 +68,11 @@ These are development-set findings, not final-holdout performance:
 | Later same-name next-phase registration | Histogram gradient boosting, design-only vs. earlier registration history | Broad pooled ROC-AUC **0.675 to 0.689** on 4,750 validation name/phase indices | Stricter connected-component sensitivity fell from **0.637 to 0.629**; names are not verified drug programs. |
 | Free historical finance source | Filing-date-safe SEC Company Facts staging | 4,127 direct-name candidates; 2,636 had eligible cash data | Source feasibility only; no accepted performance improvement, and issuer cash is not a trial budget. |
 
-No accepted experiment reached the aspirational 0.80 development AUC threshold.
-The exact evaluated outputs and limitations are in the
+The earlier phase-specific comparisons in this table did not reach the
+aspirational 0.80 AUC threshold. The later three-year pure-phase completion
+analysis is a **different target and cohort** and has AUC above 0.80; see the
+[current results table](results/README.md#current-verified-checkpoint).
+The earlier evaluated outputs and limitations are in the
 [B33 completion evaluation](harness/B33_INDEPENDENT_EVALUATION.md),
 [B34 progression evaluation](harness/B34_INDEPENDENT_EVALUATION.md), and
 [B36 finance evaluation](harness/B36_INDEPENDENT_EVALUATION.md).
@@ -70,9 +83,11 @@ The exact evaluated outputs and limitations are in the
   version-history release identified in the detailed README.
 - The accepted completion and progression comparisons are development-adaptive.
   The final holdout has not been opened.
-- The B35 operations/text experiment is blocked after its bounded repair rounds.
-  The current branch baseline has **760 passing tests and 2 known B35 failures**;
-  the organization work intentionally does not repair or bypass that gate.
+- The B35 operations/text experiment remains blocked after its bounded repair
+  rounds. The last recorded whole-suite run had **978 passing tests and two
+  known B35 failures**; the later **247-pass focused suite** is a different
+  check, not a new full-suite pass. See [past evaluations](evaluations/README.md).
+- The two B55 paths are blocked before fit. Their status is not a model result.
 - Raw and processed datasets are local and Git-ignored. Code, tests, schemas,
   task evidence, and small visualizations are repository deliverables.
 

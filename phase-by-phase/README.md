@@ -1,12 +1,24 @@
 # Leo/Giannis: Phase-by-Phase Drug Trial Prediction
 
+**Start here:** [overview](START_HERE.md) · [results and run order](results/README.md)
+· [source-code map](src/phase_by_phase/README.md) · [SQL index](sql/README.md)
+· [visualizations](visualizations/README.md) · [past evaluations](evaluations/README.md)
+· [reproduction guide](REPRODUCING.md).
+
+This is the detailed research history. The linked pages above give the current
+status and a short reading path. Dated entries below preserve what was known
+at their checkpoints; wording such as “running” in an older entry is not a
+live-process status. The [current state](harness/CURRENT_STATE.md) records the
+latest execution checkpoint.
+
 > **Current continuation (November 30):** all six core runs (144 models), six
 > earlier-evidence extensions (72 models), and six resource-only batches
-> (144 models) and allsix combined resource/evidence runs (72 models) passed
-> independent numerical review:432completed model cells in this fixed pooled
-> development sweep. Recovery preserved four fits and computed only eight
-> unfinished fits;87originalfiles unchanged. Original failures stay recorded.
-> Final combined code checks:247passed; independent recovery:37distinct checks.
+> (144 models) and all six combined resource/evidence runs (72 models) passed
+> independent numerical review: **432 completed model cells** in this fixed
+> pooled development sweep. Recovery preserved four fits and computed only
+> eight unfinished fits; 87 original files remained unchanged. Original
+> failures stay recorded. Final focused code checks: 247 passed; independent
+> recovery: 37 distinct checks.
 > Final holdout sealed; see [results, inputs and leakage checks](all-trials/README.md).
 > Older status notes below are historical, not evidence of currently live jobs.
 
@@ -50,19 +62,21 @@
 > not newly trained cross-phase completion models. The clarified next matrix
 > is Phase1→completion of1/2/3, Phase2→completion of2/3, Phase3→completion of3.
 > The new historical trial-pair dataset is built and independently approved;
-> Phase1→Phase3 is verified above and the other five cells are running.
+> Phase 1→Phase 3 is verified above. Other matrix cells require their own
+> completed-run evidence; see the [current status](results/README.md#separate-or-unfinished-work).
 > Registration is not completion, and missing later trials are not failures.
 
 > **New user-authorized SEC sensitivity:** a separate current-company-identity
-> (retrospective) run has completed for SEC; the combined run is being retried,
+> (retrospective) run has completed for SEC; the combined run had an interrupted attempt,
 > with the current match flag allowed. Independent SEC numerical replay passed:
 > RF baseline0.669743→SECvalues0.668940; HGB0.671986→0.670770. No ranking gain.
 > This does not overturn the strict historical no-fit decision below. Source
 > gaps, pre-incorporation match counterexamples and original-vintage caveats
 > remain visible. Its first combined attempt stopped after three completed fits
 > when the live usage-reader failed; the monitor is retained and the partial
-> outputs are preserved. Combined scores are pending completed execution and independent
-> numerical checks. See [prospective B45/B46 protocols](harness/TASK_LEDGER.md).
+> outputs are preserved. Do not treat that historical combined attempt as an
+> accepted result. See [prospective B45/B46 protocols](harness/TASK_LEDGER.md)
+> and the [current status](harness/CURRENT_STATE.md).
 
 > **Open the full resource-expansion page:** [coverage, added columns, source
 > gaps and actual model comparisons](visualizations/resource-expansion-2026-11-30.html).

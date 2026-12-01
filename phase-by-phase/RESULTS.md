@@ -132,5 +132,6 @@ Final local outputs:
 
 These data/output links work in the local checkout; generated data are deliberately
 Git-ignored and are not included on GitHub. The source files and this summary
-are repository documents. Follow the [README commands](README.md#run-it) to
-reproduce the outputs. Use a fresh output directory; retain previous runs.
+are repository documents. Follow the [reproduction guide](REPRODUCING.md) and
+the historical [task ledger](harness/TASK_LEDGER.md) for the relevant commands.
+Use a fresh output directory; retain previous runs.

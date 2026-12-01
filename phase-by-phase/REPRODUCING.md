@@ -44,6 +44,10 @@ At the start of the organization-only task on 2026-11-30, the exact baseline
 was **760 passed, 2 failed, 5 warnings**. Both failures are the already documented
 B35 `checkpoint_audit` helper-name collision. The cleanup does not repair code,
 change tests, or treat those failures as passes.
+Later recorded whole-suite evidence is **978 passed, two known B35 failures**.
+The **247-pass focused** B48/B49/B52/B53/recovery suite is separate; it is not
+a whole-suite pass. See [current results](results/README.md) and
+[past evaluations](evaluations/README.md) for the associated checkpoints.
 
 ## 4. Data requirements
 
@@ -77,6 +81,13 @@ The organization report records the result of a standard-library path check over
 relative Markdown file links. Generated local data links can legitimately be
 absent from a fresh Git clone; repository documentation and source links must
 resolve.
+
+For the current navigation use [results and run order](results/README.md),
+[source-code map](src/phase_by_phase/README.md), [SQL index](sql/README.md),
+[visualization index](visualizations/README.md), and
+[past evaluations](evaluations/README.md). The three standalone presentation
+builders live in `visualizations/code/`; they write figures into the existing
+`visualizations/` output location and do not fit models.
 
 ## 7. Reading results responsibly
 
